@@ -1,0 +1,28 @@
+Custom scalar functions
+-----------------------
+
+Custom aggregate functions
+--------------------------
+
+### Qt scripts
+
+-   [`cnt()`](Qt_script_count "wikilink") - replicates standard count(\*) function from SQL - it's a simple example of how to implement aggregate function
+-   [`any()`](Qt_script_any "wikilink") - it will select randomly one value from entire set of aggregated values of the passed column
+
+Custom collation scripts
+------------------------
+
+Custom SQL function scripts
+---------------------------
+
+See [Custom SQL functions chapter in User Manual](User_Manual#Custom_SQL_functions "wikilink") for instructions how to use Custom SQL function scripts.
+
+### Qt scripts
+
+-   [Display execution context](Display_execution_context "wikilink") - if you're not sure what variables do you have available in your QtScript function, check it with this function
+
+### Tcl scripts
+
+-   [find string](Tcl_script_find "wikilink") - finds occurrence of given string in all tables in the database
+-   [save to file](Tcl_script_saveToFile "wikilink") - creates a file for each data row
+-   [evaluate Tcl code](Tcl_script_eval "wikilink") - runs any Tcl code passed in first argument to the function
