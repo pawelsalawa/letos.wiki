@@ -36,7 +36,7 @@ You can create new database in three ways:
 1.  Click on toolbar button:
     ![](images/Adddb_toolbar.png)
 2.  Click on main menu entry:
-    ![](images/Adddb menu.png)
+    ![](images/Adddb_menu.png)
 3.  Right-click on database list and pick entry from context menu:
     ![](images/Adddb_contextmenu.png)
 
@@ -50,7 +50,7 @@ Click on the browse button:
 
 You will see filesystem browsing dialog (this may look different on various operating systems):
 
-<img src="Db browse.png" title="Db browse.png" alt="Db browse.png" width="400" />
+![](images/Db_browse.png)
 
 In this dialog go to directory where you want to create your database and type in the file name for your database (on the image above it's "test.db"). Click "Save". Now the database dialog has file name and database name filled in. You can change the name to whatever you want (in which case you have to disable the checkbox on the right hand side), or just leave it as it is.
 
@@ -62,11 +62,11 @@ If there was any problem, the red icon will appear.
 
 You can now press "Ok" to create the database. You will see it in the databases list on the left:
 
-<img src="Db added.png" title="Db added.png" alt="Db added.png" width="200" />
+![](images/Db_added.png)
 
 Double-click to open it:
 
-<img src="Db connected.png" title="Db connected.png" alt="Db connected.png" width="200" />
+![](images/Db_connected.png)
 
 ### Permanent vs transient database
 
@@ -93,11 +93,11 @@ Then you click (just like before) on browse button:
 
 In the file browsing dialog pick an existing database file:
 
-<img src="Pick existing db file.png" title="Pick existing db file.png" alt="Pick existing db file.png" width="400" />
+![](images/Pick_existing_db_file.png)
 
 Then click "Save" and "Ok" in next dialog and your database will be added to the list. You can double-click on it to open it:
 
-<img src="Added existing db.png" title="Added existing db.png" alt="Added existing db.png" width="400" />
+![](images/Added_existing_db.png)
 
 Alternatively you can use drag&drop mechanism: drag database file from your file manager and drop it onto the database list, then confirm the database dialog.
 
@@ -169,14 +169,14 @@ And in the result you get 3 tabs in the editor, instead of 2:
 
 -   1st button (![](images/Exec_query.png)) executes query the you typed in the query text field below.
 -   2nd button (![](images/Explain_query.png)) executes **`EXPLAIN`** statement for the query below.
--   3rd button (![](images/Format sql.png "fig:Format_sql.png"))_uses_currently_configured_[SqlFormatterPlugin](SqlFormatterPlugin) to format queries typed below.
--   4th button (![](images/Clear history.png)) clears query execution history (available in the last tab_of_the_SQL_Editor_window).
--   5th button (![](images/Table export.png_"fig:Table_export.png"))_opens_[Export_dialog](User_Manual#Exporting_schema_and_data) for exporting results from query typed below.
+-   3rd button (![](images/Format_sql.png_"fig:Format_sql.png"))_uses_currently_configured_[SqlFormatterPlugin](SqlFormatterPlugin) to format queries typed below.
+-   4th button (![](images/Clear history.png)) clears query execution history (available in_the_last_tab_of_the_SQL_Editor_window).
+-   5th button (![](images/Table_export.png_"fig:Table_export.png"))_opens_[Export_dialog](User_Manual#Exporting_schema_and_data) for exporting results from query typed below.
 -   6th button (![](images/Createviewfromquery.png)) creates view from the **`SELECT`** query typed below.
 -   7th button (![](images/Save_sql_file.png) saves contents of the query text field below into the file.
 -   8th button (![](images/Open_sql_file.png)) loads contents of selected file into the query edit field below.
 -   9th position is a combo box, where you can pick current working database for the SQL Editor window. All queries are executed on database selected in this combobox.
--   10th and 11th buttons (![](images/Results in tab.png_"fig:Results_in_tab.png")_![](Results_below.png)) are a shortcut to configure SQL Editor results presentation mode - in separate tab, or below the query field.
+-   10th and 11th buttons (![](images/Results_in_tab.png_"fig:Results_in_tab.png")_![](Results_below.png)) are a shortcut to configure SQL Editor results presentation mode - in separate tab, or below the query field.
 
 The list may differ if any plugin adds its own buttons to the toolbar.
 
@@ -184,75 +184,75 @@ The list may differ if any plugin adds its own buttons to the toolbar.
 
 When you type SQL query in the editor, it will highlight SQL syntax, but also if you type the correct name of any object (that is existing table, index, trigger, view, database or column name), the name gets highlighted with blue color (by default, it's configurable):
 
-<img src="Shot33.png" title="Shot33.png" alt="Shot33.png" width="400" />
+![](images/Shot33.png)
 
 If you use incorrect SQL syntax, the problematic part will be underlined with wavy line:
 
-<img src="Shot34.png" title="Shot34.png" alt="Shot34.png" width="400" />
+![](images/Shot34.png)
 
-To execute the query, use toolbar button ![](images/Exec query.png), or keyboard shortcut_"F9"_(the_shortcut_is_configurable).
+To execute the query, use toolbar button ![](images/Exec query.png),_or_keyboard_shortcut_"F9"_(the_shortcut_is_configurable).
 
 Even SQLiteStudio claims that the syntax is incorrect, you can still try to execute the query:
 
-<img src="Shot35.png" title="Shot35.png" alt="Shot35.png" width="800" />
+![](images/Shot35.png)
 
 In this case, the query was invalid, obviously.
 
 Now, let's get back to correct query (remove the "qqq" from it) and also switch the results presentation mode, so results are displayed below query, not in separate tab:
 
-<img src="Shot36.png" title="Shot36.png" alt="Shot36.png" width="400" />
+![](images/Shot36.png)
 
 Execute the query:
 
-<img src="Shot37.png" title="Shot37.png" alt="Shot37.png" width="800" />
+![](images/Shot37.png)
 
 The results appeared in the view below the query and the proper execution status message appeared in the bottom status area.
 
 You can type multiple queries, one after another, just separate them with semicolon. In this case SQLiteStudio will execute all queries types in the editor, but will present only results from the last query:
 
-<img src="Shot38.png" title="Shot38.png" alt="Shot38.png" width="400" />
+![](images/Shot38.png)
 
 If you want to execute only one query (even more queries are typed in), select that query and then press "Execute":
 
-<img src="Shot39.png" title="Shot39.png" alt="Shot39.png" width="400" />
+![](images/Shot39.png)
 
 The behaviour of executing all queries typed in is a default, but you can change it, so only query which the input cursor is currently at is executed. To do so, open [configuration dialog](User_Manual#Configuration_dialog "wikilink") (button ![](images/Configure.png)_on_main_toolbar), go to "General" page and enable this option:
 
-<img src="Shot42.png" title="Shot42.png" alt="Shot42.png" width="400" />
+![](images/Shot42.png)
 
 From now on whenever you hit "Execute" in SQL Editor, only one query will be executed, the one under input cursor:
 
-<img src="Shot43.png" title="Shot43.png" alt="Shot43.png" width="200" />
+![](images/Shot43.png)
 
 In this mode, after you execute current query, that entire query will be selected, so you can be sure what query exactly was executed:
 
-<img src="Shot44.png" title="Shot44.png" alt="Shot44.png" width="300" />
+![](images/Shot44.png)
 
 ### Code completion
 
 SQLiteStudio provides code assistant, so it can help you with the SQL syntax. When you hit *Ctrl+Space* (it's a configurable shortcut), it will show you all possible values for the current cursor position. Let say you typed "`SELECT` `c`" and hit *Ctrl+Space*:
 
-<img src="Shot61.png" title="Shot61.png" alt="Shot61.png" width="300" />
+![](images/Shot61.png)
 
 You can see it shows only valid entries that start with the letter "c". Let's pick "`ccc`", then ask the assistant about next suggestions:
 
-<img src="Shot60.png" title="Shot60.png" alt="Shot60.png" width="300" />
+![](images/Shot60.png)
 
 First position (with a bullet icon) is a pseudo value, which tells you that you can put an alias name for table or column here. You typed "ccc" before, which is a column name, so here you could type an alias name for it. We won't do that. Instead we pick "`FROM`" and add "`tab` `where`" and ask the assistant again:
 
-<img src="Shot62.png" title="Shot62.png" alt="Shot62.png" width="400" />
+![](images/Shot62.png)
 
 The assistant proposes several columns which you can use in your "where" clause, but notice, that columns from "tab" table are listed at the begining, as you use that table in the query already. This is how the assistant tries to be smart with proposing values - when they are more likely to be used in the context, it will list them at the top.
 
 The assistant is triggered manually by the keyboard shortcut mentioned above, but it also triggers automatically when you type "`name.`", where the name is name of existing database or table. In following example I didn't use keyboard shortcut, this just appeared after I types "`wikidb.`":
 
-<img src="Shot63.png" title="Shot63.png" alt="Shot63.png" width="400" />
+![](images/Shot63.png)
 
 ### Query execution history
 
 SQL history tab keeps the history of SQL queries you have ever executed. The number of queries kept in history is configurable in [Configuration dialog](Configuration_dialog "wikilink") and defaults 1000 entries. When that limit is exceeded, the oldest entry gets deleted.
 
-<img src="SQLHistory.PNG" title="SQLHistory.PNG" alt="SQLHistory.PNG" width="600" />
+![](images/SQLHistory.PNG)
 
 You can browse and preview queries from the history. Double-click on the entry to automatically copy it into SQL editor, so you can re-execute it.
 
@@ -320,15 +320,15 @@ If the column edited is of "`BLOB`" type, a separate value editor dialog will op
 
 The same data editors/views are used on the **Form view**, so if you plan to edit all column using the value editor, you may just as good switch to the Form view.
 
-Value editor can be configured, so it uses certain editor/view modes for the certain column datatype. To do so, use an icon on the right side of the editor view: <img src="Valueeditor.PNG" title="fig:Valueeditor.PNG" alt="Valueeditor.PNG" width="300" />
+Value editor can be configured, so it uses certain editor/view modes for the certain column datatype. To do so, use an icon on the right side of the editor view: ![](images/Valueeditor.PNG)
 
-On the left side of the configuration you see the list of datatypes recognized by value editor, where you can select the datatype you want to configure. On top-right area you can see list of all available editor widgets (they are provided by plugins, so the list depends on what plugins you have currently loaded, but many plugins are already built into application). On bottom-right area you have a sample of how your current configuration for selected datatype look like. You can also drag&drop editor tabs to change their order. The left-most editor is a default editor for that datatype (which means that the left tab is always open first for that datatype). <img src="Value editor cfg.PNG" title="fig:Value editor cfg.PNG" alt="Value editor cfg.PNG" width="400" />
+On the left side of the configuration you see the list of datatypes recognized by value editor, where you can select the datatype you want to configure. On top-right area you can see list of all available editor widgets (they are provided by plugins, so the list depends on what plugins you have currently loaded, but many plugins are already built into application). On bottom-right area you have a sample of how your current configuration for selected datatype look like. You can also drag&drop editor tabs to change their order. The left-most editor is a default editor for that datatype (which means that the left tab is always open first for that datatype). ![](images/Value_editor_cfg.PNG)
 
 If there's a datatype not specified in the configuration list and you step into that type somewhere in your database, SQLiteStudio will pick default editors (Text and Hex).
 
 ### Transparent database attaching
 
-Transparent attaching feature in SQLiteStudio is an ability of calling `ATTACH` and `DETACH` automatically by SQLiteStudio whenever it's necessary. You can enter your SQL query in SQL editor using tables from several different databases, using database names as presented on databases list: <img src="Trans attach.PNG" title="fig:Trans attach.PNG" alt="Trans attach.PNG" width="600" />
+Transparent attaching feature in SQLiteStudio is an ability of calling `ATTACH` and `DETACH` automatically by SQLiteStudio whenever it's necessary. You can enter your SQL query in SQL editor using tables from several different databases, using database names as presented on databases list: ![](images/Trans_attach.PNG)
 
 Since transparent attaching calls `ATTACH` and `DETACH` internally, it's affected by all limitations that apply to those statements. That is no support for attaching databases of different type. It means that you cannot mix SQLite 2 and SQLite 3 databases in the single query, or any other database type mix ups.
 
