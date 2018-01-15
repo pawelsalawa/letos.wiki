@@ -1,7 +1,36 @@
-**NOTOC** == SQLiteStudio usage == \* '''\[\[User Manual\]\]''' \* \[\[FAQ\]\] - Frequently Asked Questions \* \[\[Official plugins\]\] - list with description for each plugin \* \[\[3rd party plugins\]\] \* \[\[Scripts repository\]\] \* \[\[Tips & Tricks\]\] \* \[\[Compiling application from sources\]\]
+\_\_NOTOC\_\_
 
-== SQLiteStudio development == \* \[\[Preparing development environment\]\] \* \[\[Developers manual\]\] \* \[\[Writting plugins\]\] - tutorials, examples \* \[\[Writting patches to the application\]\] - tutorial, examples \* \[\[Application architecture\]\] \* \[http://sqlitestudio.pl/docs/online/ C++ API documentation\] \* \[\[Browse source code online\]\] \* \[\[Language translations\]\]
+SQLiteStudio usage
+------------------
 
-== Advocacy == \* \[\[SQLiteStudio\]\] - history of the project \* \[\[Project statistics\]\]
+-   **[User Manual](User_Manual "wikilink")**
+-   [FAQ](FAQ "wikilink") - Frequently Asked Questions
+-   [Official plugins](Official_plugins "wikilink") - list with description for each plugin
+-   [3rd party plugins](3rd_party_plugins "wikilink")
+-   [Scripts repository](Scripts_repository "wikilink")
+-   [Tips & Tricks](Tips_&_Tricks "wikilink")
+-   [Compiling application from sources](Compiling_application_from_sources "wikilink")
 
-== Legacy SQLiteStudio version (2.1.x) == \* \[\[SQLiteStudio 2.1.x\]\] \* \[http://sqlitestudio.pl/files/free/stable/ Download\]
+SQLiteStudio development
+------------------------
+
+-   [Preparing development environment](Preparing_development_environment "wikilink")
+-   [Developers manual](Developers_manual "wikilink")
+-   [Writting plugins](Writting_plugins "wikilink") - tutorials, examples
+-   [Writting patches to the application](Writting_patches_to_the_application "wikilink") - tutorial, examples
+-   [Application architecture](Application_architecture "wikilink")
+-   [C++ API documentation](http://sqlitestudio.pl/docs/online/)
+-   [Browse source code online](Browse_source_code_online "wikilink")
+-   [Language translations](Language_translations "wikilink")
+
+Advocacy
+--------
+
+-   [SQLiteStudio](SQLiteStudio "wikilink") - history of the project
+-   [Project statistics](Project_statistics "wikilink")
+
+Legacy SQLiteStudio version (2.1.x)
+-----------------------------------
+
+-   [SQLiteStudio 2.1.x](SQLiteStudio_2.1.x "wikilink")
+-   [Download](http://sqlitestudio.pl/files/free/stable/)
