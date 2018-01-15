@@ -45,17 +45,11 @@ What you need
 
 **[All additional dependencies can be downloaded by clicking here.](http://sqlitestudio.pl/files/depends/win32_deps.zip)** Just copy contents of `lib` and `include` directories accordingly (to learn how, please see [source code layout](#Source_code_layout "wikilink") later at this page).
 
-<div class="toccolours mw-collapsible mw-collapsed" style="width:800px">
-To see what dependencies are included in the package, expand this box.
-
-<div class="mw-collapsible-content">
 -   **readline** - for [Command Line Interface only](CLI "wikilink"). Compilation of [CLI](CLI "wikilink") can be disabled. [Click here for more details](Disabling_CLI_compilation "wikilink"). Homepage of a readline replacement for Windows is <http://mingweditline.sourceforge.net/>.
 -   **quazip** - unzipping support (for automatic updates). The source code is available at For source code of [this link](http://sourceforge.net/projects/quazip/), but you don't need them for compiling SQLiteStudio.
 -   **zlib** - dependency for **quazip**.
 -   **tcl** - dependency for [ScriptingTcl](ScriptingTcl "wikilink") plugin (optional - you can disable compiling [ScriptingTcl](ScriptingTcl "wikilink") by editing the `Plugins.pro` file).
 
-</div>
-</div>
 The package above contains also files for SQLite3, but if you want to compile and use more recent SQLite3 version, then you can download it from:
 
 -   [SQLite](http://sqlite.org/) - get `sqlite3.dll` and `sqlite3.h` from <http://sqlite.org>. (grab 32-bit DLL and for `sqlite3.h` download the `sqlite-autoconf-*.tar.gz` and get it from there)
