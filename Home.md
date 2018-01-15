@@ -1,5 +1,3 @@
-\_\_NOTOC\_\_
-
 SQLiteStudio usage
 ------------------
 
