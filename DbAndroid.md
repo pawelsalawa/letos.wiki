@@ -3,6 +3,8 @@ Brief
 
 This plugin enables SQLiteStudio to connect directly to a database on Android device. A direct connection means that SQLiteStudio does not download/upload database file. It operates directly on the database that is located on your Android device.
 
+**The DbAndroid plugin will help you to manage databases of the application you're developing. It won't be able to access just any database on your device. Only those that belong to your application, or any application that was installed as "debuggable" version (not the "release" version).**
+
 ### Usage - a short version
 
 1.  [Add jar file](DbAndroid#Setup_of_the_jar_file "wikilink") and 2 lines of code to your application (not required for ["sqlite3 command" connection type](DbAndroid#USB_cable_-_sqlite3_command "wikilink")),
