@@ -54,6 +54,8 @@ You will see filesystem browsing dialog (this may look different on various oper
 
 In this dialog go to directory where you want to create your database and type in the file name for your database (on the image above it's "test.db"). Click "Save". Now the database dialog has file name and database name filled in. You can change the name to whatever you want (in which case you have to disable the checkbox on the right hand side), or just leave it as it is.
 
+**The database name is just symbolic name, an alias used by SQLiteStudio to present database in the list. You can pick any name you want, it just has be be unique in context of databases already added to SQLiteStudio.**
+
 You can press "Test connection" to make sure that your database file can be created in specified localisation (in regards of directory permissions, free space, etc). If everything is okay, than you will see green icon next to it:
 
 ![](images/Test_db_connection.png)
@@ -109,6 +111,8 @@ Managing database list
 You can edit database details at any moment. Just right-click on it and pick "Edit database" from context menu. The standard database dialog will appear.
 
 Changing database's name is allowed as far, as the new name is unique across all databases being currently on the list.
+
+**The database name is just symbolic name, an alias used by SQLiteStudio to present database in the list.**
 
 When changing database file path, it will mean that under the same name you will access the new database file. **It will not copy nor move the old database file to new location.**
 
@@ -190,7 +194,10 @@ If you use incorrect SQL syntax, the problematic part will be underlined with wa
 
 ![](images/Shot34.png)
 
-To execute the query, use toolbar button ![](images/Exec query.png),_or_keyboard_shortcut_"F9"_(the_shortcut_is_configurable).
+To execute the query, use toolbar button ![](images/Exec_query.png), or keyboard shortcut "F9"
+ (the shortcut is configurable).
+
+**Error handling is done by static syntax analysis, therefore there's a chance that some errors are detected by mistake. If you think that the marked error is not really the error, you can execute query and SQLiteStudio will not analyze it. Instead it will put query directly to SQLite driver to execute it. If it was indeed correct, then it will return data, but for such cases SQLiteStudio is unable to extract metadata from query and results will not be editable. Only queries that were not marked with error marker will return full metadata and results will be editable. This limitation also affects transparent database attaching.**
 
 Even SQLiteStudio claims that the syntax is incorrect, you can still try to execute the query:
 
@@ -248,6 +255,8 @@ The assistant is triggered manually by the keyboard shortcut mentioned above, bu
 
 ![](images/Shot63.png)
 
+**There's a small problem with the assistant on Linux with KWin composition enabled, which causes the assistant to show up with a small delay (about half a second). The root cause of this problem is not yet identified. If it bothers you, disabling composition in KWin fixes this issue.**
+
 ### Query execution history
 
 SQL history tab keeps the history of SQL queries you have ever executed. The number of queries kept in history is configurable in [Configuration dialog](Configuration_dialog "wikilink") and defaults 1000 entries. When that limit is exceeded, the oldest entry gets deleted.
@@ -261,6 +270,8 @@ You can erase entire SQL queries history by clicking on "Erase history" toolbar 
 ### Built-in SQL functions
 
 SQLiteStudio defines several SQL functions in databases that it connects to, so you can use them as long as you execute queries from withing SQLiteStudio.
+
+**Functions registered by SQLiteStudio are available only from SQLiteStudio. They will not be available in other applications connecting to the database, unless those applications define such functions by themself**
 
 | Function                                      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 |-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -436,9 +447,13 @@ Automatic updates perform:
 -   updates downloading,
 -   updates installing.
 
+**Automatic updates work only for a Portable distribution. If the application was installed from Linux's package manager, it's the responsibility of that package manager to update the application.**
+
 The updates availability check is always performed at application startup, but it can be disabled by the user (and re-enabled in configuration dialog). It can also be manually triggered by the user from menu *Help* / *Check for updates*. User is always asked for confirmation before downloading updates.
 
 Installation of updates might require administrator privileges. If so, SQLiteStudio will ask user for password (on Linux and MacOS X), or for confirmation of privileged operation (on Windows).
+
+**HTTP proxy is not supported as for now, so if your HTTP connection requires proxy to be configured, then automatic updates will not work for you. Support for proxy configuration is planned in future versions.**
 
 ### Manual
 
@@ -500,6 +515,8 @@ In the functions editor you need to define few of things:
     3.  Final step code - it's executed after last "per step" code. You can calculate the final result and releasy any resources you acquired. This code must return the result of the aggregate function.
 
 Arguments passed to function are available in the code as a variables, whose names depend on certain implementation language you chose. For Tcl arguments are available in "`$argv`". For QtScript they're in "`arguments`" array. To learn how to handle input arguments in certain language, read about the specific plugin that provides support for that language. Offical plugins are described at [Scripting languages plugins page](Official_plugins#Scripting_languages_plugins "wikilink")).
+
+**Custom SQL functions created in SQLiteStudio exist only in context of SQLiteStudio. Functions are not persisted in database, it's just not how SQLite databases work. If you want to use some function in your own application, you have to register that function in SQLite from your application.**
 
 Custom collations
 -----------------
@@ -564,6 +581,8 @@ You can also ask for help on [forum.sqlitestudio.pl](http://forum.sqlitestudio.p
 
 I have saved binary data into SQLite 2 database, but now it's damaged, empty or truncated!
 ------------------------------------------------------------------------------------------
+
+**The following applies to SQLite 2 only.**
 
 **Long story short:** The old SQLite 2 library is very limited in regards of data types, especially when it comes to binary data. It's better to use regular text columns and store base64-encoded data.
 
