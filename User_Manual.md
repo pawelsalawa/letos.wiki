@@ -173,14 +173,14 @@ And in the result you get 3 tabs in the editor, instead of 2:
 
 -   1st button (![](images/Exec_query.png)) executes query the you typed in the query text field below.
 -   2nd button (![](images/Explain_query.png)) executes **`EXPLAIN`** statement for the query below.
--   3rd button (![](images/Format_sql.png_"fig:Format_sql.png"))_uses_currently_configured_[SqlFormatterPlugin](SqlFormatterPlugin) to format queries typed below.
--   4th button (![](images/Clear history.png)) clears query execution history (available in_the_last_tab_of_the_SQL_Editor_window).
--   5th button (![](images/Table_export.png_"fig:Table_export.png"))_opens_[Export_dialog](User_Manual#Exporting_schema_and_data) for exporting results from query typed below.
+-   3rd button (![](images/Format_sql.png)) uses currently configured [SqlFormatterPlugin](SqlFormatterPlugin) to format queries typed below.
+-   4th button (![](images/Clear_history.png)) clears query execution history (available in the last tab of the SQL Editor window).
+-   5th button (![](images/Table_export.png)) opens [Export_dialog](User_Manual#Exporting_schema_and_data) for exporting results from query typed below.
 -   6th button (![](images/Createviewfromquery.png)) creates view from the **`SELECT`** query typed below.
 -   7th button (![](images/Save_sql_file.png) saves contents of the query text field below into the file.
 -   8th button (![](images/Open_sql_file.png)) loads contents of selected file into the query edit field below.
 -   9th position is a combo box, where you can pick current working database for the SQL Editor window. All queries are executed on database selected in this combobox.
--   10th and 11th buttons (![](images/Results_in_tab.png_"fig:Results_in_tab.png")_![](Results_below.png)) are a shortcut to configure SQL Editor results presentation mode - in separate tab, or below the query field.
+-   10th and 11th buttons (![](images/Results_in_tab.png) ![](Results_below.png)) are a shortcut to configure SQL Editor results presentation mode - in separate tab, or below the query field.
 
 The list may differ if any plugin adds its own buttons to the toolbar.
 
