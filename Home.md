@@ -12,7 +12,7 @@ SQLiteStudio usage
 SQLiteStudio development
 ------------------------
 
--   [Preparing development environment]
+-   [Preparing development environment](Preparing development environment)
 -   [Developers manual](Developers_manual "wikilink")
 -   [Writting plugins](Writting_plugins "wikilink") - tutorials, examples
 -   [Writting patches to the application](Writting_patches_to_the_application "wikilink") - tutorial, examples
