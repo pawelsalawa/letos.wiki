@@ -114,7 +114,11 @@ For example we will add and then remove action from the `EditorWindow`:
     // Now remove:
     ExtActionContainer::removeAction<EditorWindow>(action, EditorWindow::TOOLBAR_MAIN);
 
+**The ExtActionPrototype is a special prototype for QAction that can be copied as QAction and inserted to different action containers (and this actually what's being done by the ExtActionContainer), while each action calls back the ExtActionPrototype when triggered. This ways the ExtActionPrototype knows which action (from which container) called it and so it emits signal with information which container exactly requested the action. See list of signals emitted by ExtActionPrototype below to learn more.**
+
 Adding action this way causes action to be added to all currently existing `EditorWindow` instances and also to every `EditorWindow` that will be open by the user in future.
+
+**This is important that when adding/removing action with ExtActionContainer methods you use toolbar enums from the same class that you specify as a template parameter to insertAction/removeAction, otherwise action might be added to wrong toolbar, or even worse - application can crash.**
 
 Some classes (and the `EditorWindow` is an example of it) have those static methods overloaded, so they don't require template parameter, `Action` and `ToolBar` enums are explicitly declared, instead of implict cast to integer. This makes above calls more human friendly and protects you from making a mistake with wrong toolbar type or wrong action type used (as in the warning above), because compiler will check those types:
 
