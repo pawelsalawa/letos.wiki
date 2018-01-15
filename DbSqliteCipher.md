@@ -12,7 +12,8 @@ SQLCipher is an open source extension to SQLite providing AES encryption of data
 How it looks and works?
 -----------------------
 
-The plugin adds a new database type to the Database dialog, called "SQLCipher": <img src="Sqlcipher overview.png" title="fig:Sqlcipher overview.png" alt="Sqlcipher overview.png" width="600" />
+The plugin adds a new database type to the Database dialog, called "SQLCipher":
+[[https://github.com/pawelsalawa/sqlitestudio/blob/master/sqlcipher.png]]
 
 When the new type is selected, also additional settings are presented to the user. All encryption parameters available in SQLCipher are available in the Database dialog, with defaults pre-entered. The "Test connection" will indicate whether the parameters are correct for opening given database file.
 
