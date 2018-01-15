@@ -34,19 +34,19 @@ Creating new database
 You can create new database in three ways:
 
 1.  Click on toolbar button:
-    <img src="Adddb toolbar.png" title="fig:Adddb toolbar.png" alt="Adddb toolbar.png" width="300" />
+    ![](images/Adddb_toolbar.png)
 2.  Click on main menu entry:
-    <img src="Adddb menu.png" title="fig:Adddb menu.png" alt="Adddb menu.png" width="300" />
+    ![](images/Adddb menu.png)
 3.  Right-click on database list and pick entry from context menu:
-    <img src="Adddb contextmenu.png" title="fig:Adddb contextmenu.png" alt="Adddb contextmenu.png" width="350" />
+    ![](images/Adddb_contextmenu.png)
 
 Then the database dialog will appear:
 
-![](Db_dialog.png)
+![](images/Db_dialog.png)
 
 Click on the browse button:
 
-![](Db_dialog_browse.png)
+![](images/Db_dialog_browse.png)
 
 You will see filesystem browsing dialog (this may look different on various operating systems):
 
@@ -56,7 +56,7 @@ In this dialog go to directory where you want to create your database and type i
 
 You can press "Test connection" to make sure that your database file can be created in specified localisation (in regards of directory permissions, free space, etc). If everything is okay, than you will see green icon next to it:
 
-![](Test_db_connection.png)
+![](images/Test_db_connection.png)
 
 If there was any problem, the red icon will appear.
 
@@ -72,7 +72,7 @@ Double-click to open it:
 
 You may have noticed the "Permanent" check in the database dialog:
 
-![](Db_dialog_perm.png)
+![](images/Db_dialog_perm.png)
 
 When this option is checked, then the database is added permanently to SQLiteStudio. This means that when you close SQLiteStudio and start it again, the database will remain on the list.
 
@@ -85,11 +85,11 @@ Adding an existing database to the list is very similar to creating new database
 
 Repeat steps from above, util you see database dialog:
 
-![](Db_dialog.png)
+![](images/Db_dialog.png)
 
 Then you click (just like before) on browse button:
 
-![](Db_dialog_browse.png)
+![](images/Db_dialog_browse.png)
 
 In the file browsing dialog pick an existing database file:
 
@@ -120,8 +120,8 @@ You can move databases up and down with mouse "drag & drop". You can create virt
 
 To create a group, right-click on the databases group and pick "Grouping" → "Create group". Then you can drag & drop databases into that group:
 
-![](Db_dnd_in_progress.png)
-![](Db_in_group.png)
+![](images/Db_dnd_in_progress.png)
+![](images/Db_in_group.png)
 
 Groups can be nested.
 
@@ -145,38 +145,38 @@ Executing SQL queries
 
 To execute any SQL queries on SQLite database you have to open SQL Editor window:
 
-![](Sqleditor_button.png)
+![](images/Sqleditor_button.png)
 
 You can find it also in the "Tools" menu:
 
-![](Sqleditor_menuentry.png)
+![](images/Sqleditor_menuentry.png)
 
 It's also available under keyboard shortcut "Alt+e" (by default, can be changed).
 
 The SQL editor has a upper text edit for entering SQL queries and lower view for displaying results of the query:
 
-![](Shot29.png)
+![](images/Shot29.png)
 
 If you prefer to have query edit field on one page and results on another page, you can switch it very quickly from toolbar:
 
-![](Sqleditor_switchview.png)
+![](images/Sqleditor_switchview.png)
 
 And in the result you get 3 tabs in the editor, instead of 2:
 
-![](Sqleditor_3tabsmode.png)
+![](images/Sqleditor_3tabsmode.png)
 
 ### Buttons on toolbar
 
--   1st button (![](Exec_query.png)) executes query the you typed in the query text field below.
--   2nd button (![](Explain_query.png)) executes **`EXPLAIN`** statement for the query below.
--   3rd button (![](Format sql.png "fig:Format_sql.png"))_uses_currently_configured_[SqlFormatterPlugin](SqlFormatterPlugin) to format queries typed below.
--   4th button (![](Clear history.png)) clears query execution history (available in the last tab_of_the_SQL_Editor_window).
--   5th button (![](Table export.png_"fig:Table_export.png"))_opens_[Export_dialog](User_Manual#Exporting_schema_and_data) for exporting results from query typed below.
--   6th button (![](Createviewfromquery.png)) creates view from the **`SELECT`** query typed below.
--   7th button (![](Save_sql_file.png) saves contents of the query text field below into the file.
--   8th button (![](Open_sql_file.png)) loads contents of selected file into the query edit field below.
+-   1st button (![](images/Exec_query.png)) executes query the you typed in the query text field below.
+-   2nd button (![](images/Explain_query.png)) executes **`EXPLAIN`** statement for the query below.
+-   3rd button (![](images/Format sql.png "fig:Format_sql.png"))_uses_currently_configured_[SqlFormatterPlugin](SqlFormatterPlugin) to format queries typed below.
+-   4th button (![](images/Clear history.png)) clears query execution history (available in the last tab_of_the_SQL_Editor_window).
+-   5th button (![](images/Table export.png_"fig:Table_export.png"))_opens_[Export_dialog](User_Manual#Exporting_schema_and_data) for exporting results from query typed below.
+-   6th button (![](images/Createviewfromquery.png)) creates view from the **`SELECT`** query typed below.
+-   7th button (![](images/Save_sql_file.png) saves contents of the query text field below into the file.
+-   8th button (![](images/Open_sql_file.png)) loads contents of selected file into the query edit field below.
 -   9th position is a combo box, where you can pick current working database for the SQL Editor window. All queries are executed on database selected in this combobox.
--   10th and 11th buttons (![](Results in tab.png_"fig:Results_in_tab.png")_![](Results_below.png)) are a shortcut to configure SQL Editor results presentation mode - in separate tab, or below the query field.
+-   10th and 11th buttons (![](images/Results in tab.png_"fig:Results_in_tab.png")_![](Results_below.png)) are a shortcut to configure SQL Editor results presentation mode - in separate tab, or below the query field.
 
 The list may differ if any plugin adds its own buttons to the toolbar.
 
@@ -190,7 +190,7 @@ If you use incorrect SQL syntax, the problematic part will be underlined with wa
 
 <img src="Shot34.png" title="Shot34.png" alt="Shot34.png" width="400" />
 
-To execute the query, use toolbar button ![](Exec query.png), or keyboard shortcut_"F9"_(the_shortcut_is_configurable).
+To execute the query, use toolbar button ![](images/Exec query.png), or keyboard shortcut_"F9"_(the_shortcut_is_configurable).
 
 Even SQLiteStudio claims that the syntax is incorrect, you can still try to execute the query:
 
@@ -216,7 +216,7 @@ If you want to execute only one query (even more queries are typed in), select t
 
 <img src="Shot39.png" title="Shot39.png" alt="Shot39.png" width="400" />
 
-The behaviour of executing all queries typed in is a default, but you can change it, so only query which the input cursor is currently at is executed. To do so, open [configuration dialog](User_Manual#Configuration_dialog "wikilink") (button ![](Configure.png)_on_main_toolbar), go to "General" page and enable this option:
+The behaviour of executing all queries typed in is a default, but you can change it, so only query which the input cursor is currently at is executed. To do so, open [configuration dialog](User_Manual#Configuration_dialog "wikilink") (button ![](images/Configure.png)_on_main_toolbar), go to "General" page and enable this option:
 
 <img src="Shot42.png" title="Shot42.png" alt="Shot42.png" width="400" />
 
@@ -481,7 +481,7 @@ Other use case is when you want to simplify some database maintanance tasks. Cre
 SELECT functionName(input_arguments);
 ```
 
-To create/edit/delete SQL functions, open Custom SQL Functions editor: ![](Tools_functions.png)
+To create/edit/delete SQL functions, open Custom SQL Functions editor: ![](images/Tools_functions.png)
 
 In the functions editor you need to define few of things:
 
@@ -504,7 +504,7 @@ Arguments passed to function are available in the code as a variables, whose nam
 Custom collations
 -----------------
 
-To add/edit/delete user's custom collation sequence, open Collations editor: ![](Tools_collations.png)
+To add/edit/delete user's custom collation sequence, open Collations editor: ![](images/Tools_collations.png)
 
 Collation sequence is an algorithm definition that is used by SQLite to compare two values and find out if one is less/greater/equal to another. Collations can be used in several contexts by SQLite - for example table's column can be defined with a specific collation, which will affect how is sorting done for that column, how is grouping by that column done, etc. See [SQLite documentation](https://www.sqlite.org/datatype3.html#collation) for more details.
 
@@ -540,7 +540,7 @@ That's where the DDL history window comes in. It keeps history of any DDL change
 
 Together with SQL history from [SQL Editor](User_Manual#SQL_Editor "wikilink"), DDL history window makes any changes made to any database from SQLiteStudio reproducible.
 
-To open DDL history window, click on "DDL history" button on toolbar: ![](Tools_ddl_history.png)
+To open DDL history window, click on "DDL history" button on toolbar: ![](images/Tools_ddl_history.png)
 
 Converting SQLite database version
 ----------------------------------
