@@ -180,7 +180,7 @@ And in the result you get 3 tabs in the editor, instead of 2:
 -   7th button (![](images/Save_sql_file.png) saves contents of the query text field below into the file.
 -   8th button (![](images/Open_sql_file.png)) loads contents of selected file into the query edit field below.
 -   9th position is a combo box, where you can pick current working database for the SQL Editor window. All queries are executed on database selected in this combobox.
--   10th and 11th buttons (![](images/Results_in_tab.png) ![](Results_below.png)) are a shortcut to configure SQL Editor results presentation mode - in separate tab, or below the query field.
+-   10th and 11th buttons (![](images/Results_in_tab.png) ![](images/Results_below.png)) are a shortcut to configure SQL Editor results presentation mode - in separate tab, or below the query field.
 
 The list may differ if any plugin adds its own buttons to the toolbar.
 
