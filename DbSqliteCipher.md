@@ -7,7 +7,7 @@ SQLCipher is an open source extension to SQLite providing AES encryption of data
 
 ### Video presentation
 
-{{\#evt:service=youtube |id=<https://www.youtube.com/watch?v=8-02YRvKBOs> |dimensions=600 |alignment=center}}
+[Youtube video](https://www.youtube.com/watch?v=8-02YRvKBOs)
 
 How it looks and works?
 -----------------------
