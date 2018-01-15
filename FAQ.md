@@ -33,7 +33,7 @@ By default SQLiteStudio executes only a single query - the one in which the inse
 
 -   Go to configuration dialog and uncheck this option:
 
-![](images/Execute%20current.png)
+![](images/Execute_current.png)
 
 -   Leave the configuration as it was, but instead select entire contents of the editor and then execute. SQL Editor window always executes the selected contents. If no contents is selected, then the option shown on picture above decides what's executed.
 
@@ -41,7 +41,7 @@ By default SQLiteStudio executes only a single query - the one in which the inse
 
 SQL Editor window has s "working database" selected in its toolbar (marked as number 2 on the picture):
 
-![](images/Selected%20db.png)
+![](images/Selected_db.png)
 
 Whichever database is selected in that combo box will be used to execute the query in this editor.
 
