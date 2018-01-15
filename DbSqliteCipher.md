@@ -13,7 +13,7 @@ How it looks and works?
 -----------------------
 
 The plugin adds a new database type to the Database dialog, called "SQLCipher":
-[[img/sqlcipher.png]]
+[[/images/sqlcipher.png]]
 
 When the new type is selected, also additional settings are presented to the user. All encryption parameters available in SQLCipher are available in the Database dialog, with defaults pre-entered. The "Test connection" will indicate whether the parameters are correct for opening given database file.
 
