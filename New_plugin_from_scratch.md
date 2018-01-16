@@ -1,3 +1,16 @@
+Table of Contents
+=================
+
+* [Brief](#brief)
+* [Short instruction](#short-instruction)
+* [Full instructions](#full-instructions)
+   * [Create new project](#create-new-project)
+   * [Include "pri" files](#include-pri-files)
+   * [Add GUI dependency if necessary](#add-gui-dependency-if-necessary)
+   * [Remove redundant statements](#remove-redundant-statements)
+   * [Plugin class](#plugin-class)
+
+
 Brief
 -----
 
