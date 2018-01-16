@@ -1,6 +1,5 @@
 Table of Contents
 =================
-
       * [Prerequisites](#prerequisites)
       * [Brief](#brief)
       * [Defining paths for compiler and linker](#defining-paths-for-compiler-and-linker)
@@ -10,8 +9,6 @@ Table of Contents
       * [More advanced dependency definitions](#more-advanced-dependency-definitions)
       * [Conflicts](#conflicts)
          * [Declaring a conflict](#declaring-a-conflict)
-
-
 
 Prerequisites
 -------------
