@@ -180,7 +180,7 @@ Changing database's name is allowed as far, as the new name is unique across all
 
 When changing database file path, it will mean that under the same name you will access the new database file. **It will not copy nor move the old database file to new location.**
 
-When editing database details it's not possible to change it's type (SQLite2, SQLite3, or any other), because this is allowed only when creating new datababase. If you want to convert one SQLite version into another, use [database conversion dialog](User_Manual#Converting_SQLite_database_version "wikilink").
+When editing database details it's not possible to change it's type (SQLite2, SQLite3, or any other), because this is allowed only when creating new datababase. If you want to convert one SQLite version into another, use [database conversion dialog](User_Manual#converting-sqlite-database-version "wikilink").
 
 ### Organizing database list
 
@@ -239,7 +239,7 @@ And in the result you get 3 tabs in the editor, instead of 2:
 -   2nd button (![](images/Explain_query.png)) executes **`EXPLAIN`** statement for the query below.
 -   3rd button (![](images/Format_sql.png)) uses currently configured [SqlFormatterPlugin](SqlFormatterPlugin) to format queries typed below.
 -   4th button (![](images/Clear_history.png)) clears query execution history (available in the last tab of the SQL Editor window).
--   5th button (![](images/Table_export.png)) opens [Export_dialog](User_Manual#Exporting_schema_and_data) for exporting results from query typed below.
+-   5th button (![](images/Table_export.png)) opens [Export_dialog](User_Manual#exporting-schema-and-data) for exporting results from query typed below.
 -   6th button (![](images/Createviewfromquery.png)) creates view from the **`SELECT`** query typed below.
 -   7th button (![](images/Save_sql_file.png) saves contents of the query text field below into the file.
 -   8th button (![](images/Open_sql_file.png)) loads contents of selected file into the query edit field below.
@@ -287,7 +287,7 @@ If you want to execute only one query (even more queries are typed in), select t
 
 ![](images/Shot39.png)
 
-The behaviour of executing all queries typed in is a default, but you can change it, so only query which the input cursor is currently at is executed. To do so, open [configuration dialog](User_Manual#Configuration_dialog "wikilink") (button ![](images/Configure.png)_on_main_toolbar), go to "General" page and enable this option:
+The behaviour of executing all queries typed in is a default, but you can change it, so only query which the input cursor is currently at is executed. To do so, open [configuration dialog](User_Manual#configuration-dialog "wikilink") (button ![](images/Configure.png)_on_main_toolbar), go to "General" page and enable this option:
 
 ![](images/Shot42.png)
 
@@ -344,7 +344,7 @@ SQLiteStudio defines several SQL functions in databases that it connects to, so 
 | readfile(file)                                | Reads given *file* as binary file and returns bytes from it.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | writefile(file, data)                         | Writes given *data* bytes into given *file*. Returns number of bytes actually written.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | langs()                                       | Returns list of scripting languages available in SQLiteStudio at the moment (this depends on what [scripting language plugins](Official_plugins#Scripting_languages_plugins "wikilink") are currently loaded).                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| script(language, code)                        | Evaluates given *code* using [scripting plugin](Official_plugins#Scripting_languages_plugins "wikilink") that supports given *language* and returns result of the evaluation. Use **langs()** function to learn supported languages.                                                                                                                                                                                                                                                                                                                                                                                                         |
+| script(language, code)                        | Evaluates given *code* using [scripting plugin](Official_plugins#scripting-languages-plugins "wikilink") that supports given *language* and returns result of the evaluation. Use **langs()** function to learn supported languages.                                                                                                                                                                                                                                                                                                                                                                                                         |
 | charsets()                                    | Returns list of charsets supported by SQLiteStudio (to be used for example in arguments for `import()` function)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | import\_formats()                             | Returns list of importing formats supported by SQLiteStudio (depends on import plugins being loaded)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 | import\_options(format)                       | Returns list of currently used importing settings for certain **format** (the **format** must be one of formats returned from `import_formats()`). Each setting in a separate line. Each line is a `setting_name=setting_value`                                                                                                                                                                                                                                                                                                                                                                                                              |
@@ -578,7 +578,7 @@ In the functions editor you need to define few of things:
     2.  Per step code - this code is executed for each data row from the results. Each iteration uses the same context, which means all variables are shared across all steps.
     3.  Final step code - it's executed after last "per step" code. You can calculate the final result and releasy any resources you acquired. This code must return the result of the aggregate function.
 
-Arguments passed to function are available in the code as a variables, whose names depend on certain implementation language you chose. For Tcl arguments are available in "`$argv`". For QtScript they're in "`arguments`" array. To learn how to handle input arguments in certain language, read about the specific plugin that provides support for that language. Offical plugins are described at [Scripting languages plugins page](Official_plugins#Scripting_languages_plugins "wikilink")).
+Arguments passed to function are available in the code as a variables, whose names depend on certain implementation language you chose. For Tcl arguments are available in "`$argv`". For QtScript they're in "`arguments`" array. To learn how to handle input arguments in certain language, read about the specific plugin that provides support for that language. Offical plugins are described at [Scripting languages plugins page](Official_plugins#scripting-languages-plugins "wikilink")).
 
 **Custom SQL functions created in SQLiteStudio exist only in context of SQLiteStudio. Functions are not persisted in database, it's just not how SQLite databases work. If you want to use some function in your own application, you have to register that function in SQLite from your application.**
 
@@ -589,7 +589,7 @@ To add/edit/delete user's custom collation sequence, open Collations editor: ![]
 
 Collation sequence is an algorithm definition that is used by SQLite to compare two values and find out if one is less/greater/equal to another. Collations can be used in several contexts by SQLite - for example table's column can be defined with a specific collation, which will affect how is sorting done for that column, how is grouping by that column done, etc. See [SQLite documentation](https://www.sqlite.org/datatype3.html#collation) for more details.
 
-Collation implementation is like writting [custom SQL function](User_Manual#Custom_SQL_functions "wikilink") implementation with 2 rules:
+Collation implementation is like writting [custom SQL function](User_Manual#custom-sql-functions "wikilink") implementation with 2 rules:
 
 -   The collation function will always be provided with exactly 2 arguments - values to compare.
 -   The collation function has to return -1, 0, or 1, when first argument is less then, equal or greater than second argument.
@@ -601,14 +601,14 @@ See [SQLite documentation](http://sqlite.org/loadext.html) for details on what a
 
 SQLite extensions are supported only in SQLite 3.
 
-Currently SQLiteStudio supports extension loading only through [load\_extension()](http://sqlite.org/lang_corefunc.html) SQL function executed in SQL editor. Future versions will have a manager and editor windows for extensions, just like for [Custom collations](User_Manual#Custom_collations "wikilink") and [Custom SQL functions](User_Manual#Custom_SQL_functions "wikilink").
+Currently SQLiteStudio supports extension loading only through [load\_extension()](http://sqlite.org/lang_corefunc.html) SQL function executed in SQL editor. Future versions will have a manager and editor windows for extensions, just like for [Custom collations](User_Manual#custom-collations "wikilink") and [Custom SQL functions](User_Manual#custom-sql-functions "wikilink").
 
 Populating tables
 -----------------
 
 Populating tables feature is a way to insert lots of data into tables, basing on some rules, in order to have some test data to work with. It automates inserting lots of data that have predictible values, like sequence o numbers, random numbers, random text, random numbers, etc, etc.
 
-Populating is done using rules that are defined by [Populating plugins](Official_plugins#Populating_plugins "wikilink"). Each plugin has its own input arguments (like minimum/maximum values, etc) and produces set of values basing on input arguments and internal algorithms.
+Populating is done using rules that are defined by [Populating plugins](Official_plugins#populating-plugins "wikilink"). Each plugin has its own input arguments (like minimum/maximum values, etc) and produces set of values basing on input arguments and internal algorithms.
 
 To populate table with data, click on "Populate table" button on Table window's toolbar. In the Populate dialog you will be able to define how many rows of data you want to produce and select which columns should be populated. Unselected columns will be populated with their default values. When selecting columns to populate, you need to pick a plugin used for populating - this determinates what data will be inserted into that column. Most plugins also have configuration available to specify some details of data production.
 
@@ -619,7 +619,7 @@ When managing numerous databases and doing lots of schema changes, it's useful t
 
 That's where the DDL history window comes in. It keeps history of any DDL changes (CREATE statements, DROP statements and any other statements related to changes of database objects), regardless of DDL preview dialog being enabled or not. It keeps information about date and time of execution and database on which the DDL was executed.
 
-Together with SQL history from [SQL Editor](User_Manual#SQL_Editor "wikilink"), DDL history window makes any changes made to any database from SQLiteStudio reproducible.
+Together with SQL history from [SQL Editor](User_Manual#sql-editor "wikilink"), DDL history window makes any changes made to any database from SQLiteStudio reproducible.
 
 To open DDL history window, click on "DDL history" button on toolbar: ![](images/Tools_ddl_history.png)
 
@@ -629,7 +629,7 @@ Converting SQLite database version
 Command line interface (CLI)
 ============================
 
-If you're looking for command line options for running main SQLiteStudio application, see [Command line options](User_Manual#Command_line_options "wikilink").
+If you're looking for command line options for running main SQLiteStudio application, see [Command line options](User_Manual#command-line-options "wikilink").
 
 CLI is a separate, text-only console application. See [Command line interface](CLI "wikilink") for more details.
 
