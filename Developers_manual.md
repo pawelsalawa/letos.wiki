@@ -87,12 +87,12 @@ Database list/tree
 Binding UI form (widgets) to the configuration container
 --------------------------------------------------------
 
-See the [Model-view binding](Developers_manual#Model-view_binding "wikilink") section above.
+See the [Model-view binding](Developers_manual#model-view-binding "wikilink") section above.
 
 Shortcuts binding
 -----------------
 
-Using SQLiteStudio's shortcuts binding solution makes any defined action shortcuts automatically available in the [configuration dialog](User_Manual#Configuration_dialog "wikilink"), including saving modified values into configuration file.
+Using SQLiteStudio's shortcuts binding solution makes any defined action shortcuts automatically available in the [configuration dialog](User_Manual#configuration-dialog "wikilink"), including saving modified values into configuration file.
 
 See [Shortcuts binding](Shortcuts_binding "wikilink") for more details.
 
