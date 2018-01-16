@@ -24,7 +24,6 @@ Advocacy
 --------
 
 -   [SQLiteStudio](SQLiteStudio "wikilink") - history of the project
--   [Project statistics](Project_statistics "wikilink")
 
 Legacy SQLiteStudio version (2.1.x)
 -----------------------------------
