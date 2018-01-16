@@ -1,3 +1,42 @@
+Table of Contents
+=================
+
+   * [General purpose plugins](#general-purpose-plugins)
+   * [Database plugins](#database-plugins)
+      * [DbSqlite3 (built-in)](#dbsqlite3-built-in)
+      * [DbSqlite2](#dbsqlite2)
+      * [DbSqliteCipher](#dbsqlitecipher)
+      * [DbAndroid](#dbandroid)
+   * [SQL formatter plugins](#sql-formatter-plugins)
+      * [SimpleFormatter](#simpleformatter)
+   * [Scripting languages plugins](#scripting-languages-plugins)
+      * [QtScript (built-in)](#qtscript-built-in)
+      * [SQL (built-in)](#sql-built-in)
+      * [Tcl](#tcl)
+   * [Exporting plugins](#exporting-plugins)
+      * [SQL](#sql)
+      * [CSV](#csv)
+      * [PDF](#pdf)
+      * [HTML](#html)
+      * [JSON](#json)
+      * [XML](#xml)
+   * [Importing plugins](#importing-plugins)
+      * [CSV](#csv-1)
+      * [RegExp](#regexp)
+   * [Populating plugins](#populating-plugins)
+      * [Constant (built-in)](#constant-built-in)
+      * [Random (built-in)](#random-built-in)
+      * [Random text (built-in)](#random-text-built-in)
+      * [Sequence (built-in)](#sequence-built-in)
+      * [Script (built-in)](#script-built-in)
+      * [Dictionary (built-in)](#dictionary-built-in)
+   * [Syntax highlighter plugins](#syntax-highlighter-plugins)
+      * [SqliteHighlighter (built-in)](#sqlitehighlighter-built-in)
+      * [QtScriptHighlighter (built-in)](#qtscripthighlighter-built-in)
+   * [Data editor plugins](#data-editor-plugins)
+   * [Custom config widget plugins](#custom-config-widget-plugins)
+
+
 General purpose plugins
 =======================
 
