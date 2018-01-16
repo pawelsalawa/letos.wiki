@@ -1,3 +1,18 @@
+Table of Contents
+=================
+
+      * [Prerequisites](#prerequisites)
+      * [Brief](#brief)
+      * [Defining paths for compiler and linker](#defining-paths-for-compiler-and-linker)
+         * [The usual configuration](#the-usual-configuration)
+         * [Custom directory for the plugin (not recommended)](#custom-directory-for-the-plugin-not-recommended)
+      * [Plugin's code](#plugins-code)
+      * [More advanced dependency definitions](#more-advanced-dependency-definitions)
+      * [Conflicts](#conflicts)
+         * [Declaring a conflict](#declaring-a-conflict)
+
+
+
 Prerequisites
 -------------
 
