@@ -58,7 +58,7 @@ Database manager
 Configuration manager
 ---------------------
 
-You will rarely use configuration manager explicitly. Instead you should use [configuration containers created with model-view binding](Developers_manual#Model-view_binding "wikilink"), namely [CFG\_CORE](CFG_CORE "wikilink"), [CFG\_UI](CFG_UI "wikilink") and [CFG\_CLI](CFG_CLI "wikilink"). Nevertheless, sometimes you will want to manage SQL queries history, or add new functionality to the configuration manager, so here's how it works.
+You will rarely use configuration manager explicitly. Instead you should use [configuration containers created with model-view binding](Developers_manual#model-view-binding "wikilink"), namely [CFG\_CORE](CFG_CORE "wikilink"), [CFG\_UI](CFG_UI "wikilink") and [CFG\_CLI](CFG_CLI "wikilink"). Nevertheless, sometimes you will want to manage SQL queries history, or add new functionality to the configuration manager, so here's how it works.
 
 Plugin manager
 --------------
