@@ -1,1 +1,1 @@
-Language translation process is changing and will be described on this page as soon as possible.
+Translation process for application localization is changing and will be described on this page as soon as possible.
