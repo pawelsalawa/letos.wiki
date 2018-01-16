@@ -1,3 +1,29 @@
+Table of Contents
+=================
+
+   * [Code conventions](#code-conventions)
+      * [switch-case with all cases explicit](#switch-case-with-all-cases-explicit)
+   * [Application core (shared library)](#application-core-shared-library)
+      * [SQLiteStudio singleton](#sqlitestudio-singleton)
+      * [Database manager](#database-manager)
+      * [Configuration manager](#configuration-manager)
+      * [Plugin manager](#plugin-manager)
+         * [Querying plugins](#querying-plugins)
+         * [Registering new plugin type](#registering-new-plugin-type)
+         * [Registering built-in plugin](#registering-built-in-plugin)
+      * [Model-view binding](#model-view-binding)
+   * [GUI application](#gui-application)
+      * [Database list/tree](#database-listtree)
+      * [Binding UI form (widgets) to the configuration container](#binding-ui-form-widgets-to-the-configuration-container)
+      * [Shortcuts binding](#shortcuts-binding)
+      * [Icons](#icons)
+      * [Dynamically loadable UI forms](#dynamically-loadable-ui-forms)
+      * [Adding action to menu and toolbars](#adding-action-to-menu-and-toolbars)
+         * [Adding to main menu](#adding-to-main-menu)
+         * [Adding to toolbars](#adding-to-toolbars)
+            * [MDI window toolbars](#mdi-window-toolbars)
+   * [Console application (CLI)](#console-application-cli)
+
 This page describes aspects of SQLiteStudio core application development. Learning this will also help you with developing plugins.
 
 Code conventions
