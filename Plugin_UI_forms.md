@@ -1,3 +1,21 @@
+Table of Contents
+=================
+
+* [Plugin forms for Configuration Dialog](#plugin-forms-for-configuration-dialog)
+  * [Global/local, persistable/transient](#globallocal-persistabletransient)
+  * [Config model](#config-model)
+  * [UI form](#ui-form)
+  * [Telling ConfigDialog about the form](#telling-configdialog-about-the-form)
+  * [Using configured values](#using-configured-values)
+* [Plugin forms for specific usage](#plugin-forms-for-specific-usage)
+   * [Global/local, persistable/transient](#globallocal-persistabletransient-1)
+   * [Config model](#config-model-1)
+   * [UI form](#ui-form-1)
+   * [Telling ExportDialog about the form](#telling-exportdialog-about-the-form)
+  * [What about other plugins?](#what-about-other-plugins)
+* [See also](#see-also)
+
+
 All plugins can provide a `*.ui` file to SQLiteStudio, so they can be configurable in the [ConfigDialog](ConfigDialog "wikilink"). There are also some plugin types, that support additional forms, like for example [ExportPlugin](ExportPlugin "wikilink"), which supports form file for configuring individual exporting process (the form is displayed in the export dialog).
 
 Plugin forms for Configuration Dialog
