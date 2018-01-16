@@ -24,9 +24,3 @@ Advocacy
 --------
 
 -   [SQLiteStudio](SQLiteStudio "wikilink") - history of the project
-
-Legacy SQLiteStudio version (2.1.x)
------------------------------------
-
--   [SQLiteStudio 2.1.x](SQLiteStudio_2.1.x "wikilink")
--   [Download](http://sqlitestudio.pl/files/free/stable/)
