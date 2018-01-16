@@ -18,7 +18,6 @@ SQLiteStudio development
 -   [Writting patches to the application](Writting_patches_to_the_application "wikilink") - tutorial, examples
 -   [Application architecture](Application_architecture "wikilink")
 -   [C++ API documentation](http://sqlitestudio.pl/docs/online/)
--   [Browse source code online](Browse_source_code_online "wikilink")
 -   [Language translations](Language_translations "wikilink")
 
 Advocacy
