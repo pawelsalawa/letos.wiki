@@ -15,7 +15,7 @@ Custom collation scripts
 Custom SQL function scripts
 ---------------------------
 
-See [Custom SQL functions chapter in User Manual](User_Manual#Custom_SQL_functions "wikilink") for instructions how to use Custom SQL function scripts.
+See [Custom SQL functions chapter in User Manual](User_Manual#custom-sql-functions "wikilink") for instructions how to use Custom SQL function scripts.
 
 ### Qt scripts
 
