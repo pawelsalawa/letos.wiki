@@ -6,9 +6,9 @@ In case of problems
 Automatic compilation (recommended)
 ===================================
 
--   You will need all the dependencies as described at [what you need](#What_you_need "wikilink"), below.
--   Then you need to download source code, as described at [downloading source code](#Downloading_source_code "wikilink")
--   Your source code after unpacking should look like described at [source code layout](#Source_code_layout "wikilink")
+-   You will need all the dependencies as described at [what you need](#what-you-need "wikilink"), below.
+-   Then you need to download source code, as described at [downloading source code](#downloading-source-code "wikilink")
+-   Your source code after unpacking should look like described at [source code layout](#source-code-layout "wikilink")
 -   `cd` `/home/user/projects/sqlitestudio/scripts/linux`
 -   `compile.sh`
     -   If you want to use your custom Qt version (not the default one used by straing 'qmake' command), then pass the full path to your custom `qmake` as an argument to `compile.sh` script, like: `compile.sh` `/opt/Qt/5.x.x/bin/qmake`
@@ -28,8 +28,8 @@ Manual compilation - short description
 ======================================
 
 -   Get a Qt library
--   Download SQLiteStudio sources and plugins, see [downloading source code](#Downloading_source_code "wikilink").
--   Setup source directories like described here: [source code layout](#Source_code_layout "wikilink")
+-   Download SQLiteStudio sources and plugins, see [downloading source code](#downloading-source-code "wikilink").
+-   Setup source directories like described here: [source code layout](#source-code-layout "wikilink")
 -   Create and go to directory where you want the output files to be created and call: `qmake` `path/to/SQLiteStudio3/project/directory`
 -   Then call: `make`
 -   Repeat 2 previous steps for Plugins directory.
@@ -296,7 +296,7 @@ When compiling [Unix-like application distribution](Unix-like_application_distri
 qmake LIBDIR=/opt/lib BINDIR=/opt/bin
 ```
 
-By changing `LIBDIR` you are also changing a default path for `PLUGINS_DIR` defined at [Compile-time directories definition](Compiling_application_from_sources#Compile-time_directories_definition "wikilink"), so the plugins dir will be a `sqlitestudio` subdirectory in `LIBDIR`, unless you overwrite `PLUGINS_DIR` by your custom path.
+By changing `LIBDIR` you are also changing a default path for `PLUGINS_DIR` defined at [Compile-time directories definition](Compiling_application_from_sources#compile-time-directories-definition "wikilink"), so the plugins dir will be a `sqlitestudio` subdirectory in `LIBDIR`, unless you overwrite `PLUGINS_DIR` by your custom path.
 
 Troubleshooting
 ===============
