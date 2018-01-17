@@ -6,9 +6,9 @@ In case of problems
 Automatic compilation (recommended)
 ===================================
 
--   You will need all the dependencies as described at [what you need](#What_you_need "wikilink"), below.
--   Then you need to download source code, as described at [downloading source code](#Downloading_source_code "wikilink")
--   Your source code after unpacking should look like described at [source code layout](#Source_code_layout "wikilink")
+-   You will need all the dependencies as described at [what you need](#what-you-need "wikilink"), below.
+-   Then you need to download source code, as described at [downloading source code](#downloading-source-code "wikilink")
+-   Your source code after unpacking should look like described at [source code layout](#source-code-layout "wikilink")
 -   Run `cmd`.
 -   `cd` `/Users/user/projects/sqlitestudio/scripts/macosx`
 -   `./compile_build_bundle.sh`
