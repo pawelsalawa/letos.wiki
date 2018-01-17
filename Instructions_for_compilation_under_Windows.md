@@ -6,9 +6,9 @@ In case of problems
 Automatic compilation (recommended)
 ===================================
 
--   You will need all the dependencies as described at [what you need](#What_you_need "wikilink"), below.
--   Then you need to download source code, as described at [downloading source code](#Downloading_source_code "wikilink")
--   Your source code after unpacking should look like described at [source code layout](#Source_code_layout "wikilink")
+-   You will need all the dependencies as described at [what you need](#what-you-need "wikilink"), below.
+-   Then you need to download source code, as described at [downloading source code](#downloading-source-code "wikilink")
+-   Your source code after unpacking should look like described at [source code layout](#source-code-layout "wikilink")
 -   Run `cmd`.
 -   `cd` `C:\projects\sqlitestudio\scripts\win32`
 -   `compile.bat`
@@ -27,8 +27,8 @@ Manual compilation - short description
 ======================================
 
 -   Get a Qt library
--   Download SQLiteStudio sources and plugins, see [downloading source code](#Downloading_source_code "wikilink").
--   Setup source directories like described here: [source code layout](#Source_code_layout "wikilink")
+-   Download SQLiteStudio sources and plugins, see [downloading source code](#downloading-source-code "wikilink").
+-   Setup source directories like described here: [source code layout](#source-code-layout "wikilink")
 -   Create and go to directory where you want the output files to be created and call: `qmake` `path\to\SQLiteStudio3`
 -   Then call: `mingw32-make`
 -   Repeat 2 previous steps for Plugins directory.
@@ -43,7 +43,7 @@ What you need
 -   **[Qt 5.3 or later](http://qt-project.org/downloads)** (required Qt modules: core, gui, widgets, script, network, xml, svg, uitools, printsupport). Download Qt for MinGW, not for VS.
 -   [MinGW](http://www.mingw.org/) The MinGW can be installed using Qt installator (downloaded from above). It is available under "Tools" branch of Qt packages. Or you can install it from [this link](http://www.mingw.org/).
 
-**[All additional dependencies can be downloaded by clicking here.](http://sqlitestudio.pl/files/depends/win32_deps.zip)** Just copy contents of `lib` and `include` directories accordingly (to learn how, please see [source code layout](#Source_code_layout "wikilink") later at this page). This package includes following:
+**[All additional dependencies can be downloaded by clicking here.](http://sqlitestudio.pl/files/depends/win32_deps.zip)** Just copy contents of `lib` and `include` directories accordingly (to learn how, please see [source code layout](#source-code-layout "wikilink") later at this page). This package includes following:
 
 -   **readline** - for [Command Line Interface only](CLI "wikilink"). Compilation of [CLI](CLI "wikilink") can be disabled. [Click here for more details](Disabling_CLI_compilation "wikilink"). Homepage of a readline replacement for Windows is <http://mingweditline.sourceforge.net/>.
 -   **quazip** - unzipping support (for automatic updates). The source code is available at For source code of [this link](http://sourceforge.net/projects/quazip/), but you don't need them for compiling SQLiteStudio.
