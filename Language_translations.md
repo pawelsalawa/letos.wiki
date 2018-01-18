@@ -1,5 +1,5 @@
 ### What you need?
-* GitHub account.
+* GitHub account (not mandatory, but recommended).
 * Qt Linguist.
   * Windows and MacOSX installers: https://github.com/lelegard/qtlinguist-installers/releases
   * Linux: your distribution should have it in its repository. It may be installed together with Qt, or separately.
