@@ -55,11 +55,11 @@ Put checkbox and lineedit on your form - they will be used for "SomeKey1" and "S
 
 Select checkbox and add dynamic property of type `String`:
 
-![](AddStringProp.png "AddStringProp.png")
+![](images/AddStringProp.png "AddStringProp.png")
 
 Enter name of the property: "`cfg`". New property has appeared at the bottom of properties for checkbox.
 
-![](CfgKey1.png "CfgKey1.png")
+![](images/CfgKey1.png "CfgKey1.png")
 
 Put the value of the property: `SomeCategory.SomeKey1`
 
