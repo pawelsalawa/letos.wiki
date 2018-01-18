@@ -12,6 +12,7 @@ SQLiteStudio usage
 SQLiteStudio development
 ------------------------
 
+-   [How can I contribute?](How_can_I_contribute? "wikilink")
 -   [Preparing development environment](Preparing_development_environment "wikilink")
 -   [Developers manual](Developers_manual "wikilink")
 -   [Writting plugins](Writting_plugins "wikilink") - tutorials, examples
