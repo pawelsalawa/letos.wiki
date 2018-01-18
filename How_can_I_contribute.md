@@ -1,7 +1,7 @@
 ## What can you help with?
 * Obviously source code - patches, as well as completely new files, or entire plugins. I (pawelsalawa), as project owner, am happy to help with this. I can answer questions and provide support for working with SQLiteStudio code as much as I have time.
 * [Language translations](Language_Translations "wikilink") - create new language localization, become maintainer or co-maintainer of certain localization, or just send small fixes for current translation.
-* Grapthics / art work - in order to create High DPI resolution support for SQLiteStudio, SVG icon set is required. It's very difficult to find suitable SVG icon sets that would fit all requirements of SQLiteStudio - it uses quite numerous icons.
+* Graphics / art work - in order to create High DPI resolution support for SQLiteStudio, SVG icon set is required. It's very difficult to find suitable SVG icon sets that would fit all requirements of SQLiteStudio - it uses quite numerous icons.
 
 ## How can you share your contribution?
 There are several ways for that too:
