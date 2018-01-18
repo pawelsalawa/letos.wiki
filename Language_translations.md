@@ -6,4 +6,36 @@
   * Alternatively you can install whole Qt package. The is a free distribution of Qt available at https://qt.io
 
 ### How?
-_To be continued_
+There is several ways you can contribute your translations:
+
+#### 1. If you do not have GitHub account and you don't want to create one
+You can download source code as ZIP file, unpack it and work on *.ts files directly in your local copy. Then send updated translation files to support@sqlitestudio.pl
+
+While this is simple, it has to be manually processed by project maintainer, therefore can be a subject for delay.
+
+#### 2. If you have GitHub account - the fork way
+This is the usual GitHub way - you fork the project, do your changes and do a pull request. There is plenty guides on how to do it.
+
+One of examples from the internet:
+
+    # Example workflow for contributing to a project:
+    $ git clone github/hub
+    $ cd hub
+    # create a topic branch
+    $ git checkout -b feature
+    # ( making changes ... )
+    $ git commit -m "done with feature"
+    
+    # It's time to fork the repo!
+    $ git fork
+    # (forking repo on GitHub...)
+    # git remote add YOUR_USER git://github.com/YOUR_USER/hub.git
+    
+    # push the changes to your new remote
+    $ git push YOUR_USER feature
+    # open a pull request for the topic branch you've just pushed
+    $ git pull-request
+    # (opens a text editor for your pull request message)
+
+#### 3. If you have GitHub account - joining the team, without forking
+If you prove yourself to be a trusted person (by contributing first in one of previous ways for some time), you may be granted with permissions to access the repository as member of a team, pushing directly to this repo.
