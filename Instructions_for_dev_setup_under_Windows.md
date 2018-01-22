@@ -32,7 +32,7 @@ Files to be copied include:
 1. Another set of files will be copied from your Qt installation directory (`C:\Qt\x.x.x\mingwxx_32\bin`). Files will be: `Qt5Core.dll Qt5Cored.dll Qt5Guid.dll Qt5Gui.dll Qt5Networkd.dll Qt5Network.dll Qt5PrintSupportd.dll Qt5PrintSupport.dll Qt5Scriptd.dll Qt5Script.dll Qt5Svgd.dll Qt5Svg.dll Qt5Widgetsd.dll Qt5Widgets.dll Qt5Xmld.dll Qt5Xml.dll libgcc_s_dw2-1.dll libstdc++-6.dll libwinpthread-1.dll`
 1. Last set of files to be copied are Qt plugins. Thei are in `C:\Qt\x.x.x\mingwxx_32\plugins`.
     * Copy entire directory `C:\Qt\x.x.x\mingwxx_32\plugins\iconengines` to `C:\projects\sqlitestudio\output\SQLiteStudio\iconengines`
-    * Then do the same for remaining plugin directories: `imageformats`, `platforms`, `printsupport`.
+    * Then do the same for remaining plugin directories: `imageformats`, `platforms`, `printsupport` and `styles` (the last one is for more recent Qt versions, it was absent in older).
 
 ### That's it!
 
