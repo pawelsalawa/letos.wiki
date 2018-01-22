@@ -1,3 +1,5 @@
+### Initial project configuration in QtCreator
+
 Let's assume that you have "SQLiteStudio3" project placed in `C:\projects\sqlitestudio`.
 
 Open SQLiteStudio.pro file from the application source code (do it by right-clicking on the projects list area and selecting "**Load Project**", note that you need to have **qmake projects plugin loaded in QtCreator**). QtCreator will ask you to "configure" the project. There is only one important thing to do - define the build path (you need to expand the "Details"). Set it to the following (for both Debug and Release configurations):
