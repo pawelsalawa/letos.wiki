@@ -118,7 +118,7 @@ You will see filesystem browsing dialog (this may look different on various oper
 
 In this dialog go to directory where you want to create your database and type in the file name for your database (on the image above it's "test.db"). Click "Save". Now the database dialog has file name and database name filled in. You can change the name to whatever you want (in which case you have to disable the checkbox on the right hand side), or just leave it as it is.
 
-**The database name is just symbolic name, an alias used by SQLiteStudio to present database in the list. You can pick any name you want, it just has be be unique in context of databases already added to SQLiteStudio.**
+**The database name is just symbolic name, an alias used by SQLiteStudio to present database in the list. You can pick any name you want, it just has be unique in context of databases already added to SQLiteStudio.**
 
 You can press "Test connection" to make sure that your database file can be created in specified localisation (in regards of directory permissions, free space, etc). If everything is okay, than you will see green icon next to it:
 
@@ -532,7 +532,7 @@ Entering valid, true e-mail address is strongly suggested.
 
 **The address will not be shared to anyone. It will be visible and used only by the SQLiteStudio project maintainer for the purpose described below:**
 
-The address is used strictly for contacting reporter in case there are any questions regarding his report. It will also it be used to notify reporter when the issue was resolved.
+The address is used strictly for contacting reporter in case there are any questions regarding his report. It will also be used to notify reporter when the issue was resolved.
 
 ### Reporter user and password
 
