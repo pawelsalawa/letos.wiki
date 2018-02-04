@@ -67,7 +67,7 @@ Alternatively you can download a current development source code from GitHub.
 
 -   Git URL for main source code (the application) and standard plugins all together:
 
-    https://github.com/pawelsalawa/sqlitestudio.git
+`https://github.com/pawelsalawa/sqlitestudio.git`
 
 **Remember, that this is unstable code, being developed per daily basis.**
 
