@@ -63,13 +63,13 @@ The source code can be downloaded from the official download page: **<http://sql
 
 ### Downloading from GitHub
 
-Alternatively you can download a current (**and possibly unstable!**) development source code from GitHub.
+Alternatively you can download a current development source code from GitHub.
 
--   Main source code (the application) and standard plugins (using TortoiseGit):
+-   Git URL for main source code (the application) and standard plugins all together:
 
-![](Windows-src-checkout.png "Windows-src-checkout.png")
+    https://github.com/pawelsalawa/sqlitestudio.git
 
-Remember, that this is unstable code, being developed per daily basis.
+**Remember, that this is unstable code, being developed per daily basis.**
 
 Preparing source code
 ---------------------
