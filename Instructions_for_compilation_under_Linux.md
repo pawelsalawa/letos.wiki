@@ -53,7 +53,7 @@ If you're running Linux like Ubuntu, Fedora, Mint, or similar, be aware that all
 Downloading source code
 -----------------------
 
-### Downloading source code tar.gz package
+### Downloading source code tar.gz package (recommended)
 
 The source code can be downloaded from the official download page: **<http://sqlitestudio.pl/?act=download>**
 
