@@ -58,7 +58,7 @@ Alternatively you can download a current development source code from GitHub.
 
 **Remember, that this is unstable code, being developed per daily basis.**
 
-Preparing source code
+Source code layout
 ---------------------
 
 MacOS X the directory structure is almost the same as for Linux, except we also use the `lib` and `include` directories for some extra dependencies (like under Windows):
