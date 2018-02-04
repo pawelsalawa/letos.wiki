@@ -57,15 +57,15 @@ The package above contains also files for SQLite3, but if you want to compile an
 Downloading source code
 -----------------------
 
-### Downloading source code zip package
+### Downloading source code zip package (recommended)
 
 The source code can be downloaded from the official download page: **<http://sqlitestudio.pl/?act=download>**
 
-### Downloading from subversion
+### Downloading from GitHub
 
-Alternatively you can download a current development source code from subversion, but the recommended option is to download stable version from the above download page.
+Alternatively you can download a current (**and possibly unstable!**) development source code from GitHub.
 
--   Main source code (the application) and standard plugins (using TortoiseSVN):
+-   Main source code (the application) and standard plugins (using TortoiseGit):
 
 ![](Windows-src-checkout.png "Windows-src-checkout.png")
 
