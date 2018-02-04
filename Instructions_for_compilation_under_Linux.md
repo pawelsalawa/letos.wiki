@@ -57,15 +57,13 @@ Downloading source code
 
 The source code can be downloaded from the official download page: **<http://sqlitestudio.pl/?act=download>**
 
-### Downloading from subversion
+### Downloading from GitHub
 
-Alternatively you can download a current development source code from subversion, but the recommended option is to download stable version from the above download page.
+Alternatively you can download a current development source code from GitHub..
 
 -   Main source code (the application) and standard plugins:
 
-<!-- -->
-
-    svn co svn://sqlitestudio.pl/sqlitestudio3/trunk sqlitestudio
+`git clone https://github.com/pawelsalawa/sqlitestudio.git sqlitestudio`
 
 Remember, that this is unstable code, being developed per daily basis.
 
