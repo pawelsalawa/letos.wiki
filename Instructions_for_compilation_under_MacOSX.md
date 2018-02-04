@@ -21,8 +21,8 @@ Manual compilation - short description
 ======================================
 
 -   Get a Qt library
--   Download SQLiteStudio sources and plugins, see [Getting source code](Getting_source_code "wikilink").
--   Setup source directories like described here: [Setting up directory hierarchy for compilation](Setting_up_directory_hierarchy_for_compilation "wikilink")
+-   Download SQLiteStudio sources and plugins, see [downloading source code](#downloading-source-code "wikilink").
+-   Setup source directories like described here: [source code layout](#source-code-layout "wikilink")(Setting_up_directory_hierarchy_for_compilation "wikilink")
 -   Create and go to directory where you want the output files to be created and call: `qmake` `path/to/SQLiteStudio3/project/directory`
 -   Then call: `make`
 -   Repeat 2 previous steps for Plugins directory.
