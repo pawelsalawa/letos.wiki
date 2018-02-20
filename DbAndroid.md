@@ -20,6 +20,8 @@ The JAR file
 
 Starting with plugin version 1.2.0 (shipped with SQLiteStudio 3.0.8 or newer) you can get jar file by simply selecting from menu **"Tools" -&gt; "Get android connector JAR file"** - you will be asked for directory where to store the jar file. That's it. You can grab it and add to your Android project.
 
+Source code for the Jar (GPLv3) can found at: https://github.com/pawelsalawa/sqlitestudio-android
+
 *Below statement is obsolete and applies only to plugin version 1.1.x (shipped with SQLiteStudio 3.0.7 and older):*
 
 ~~The jar file that is mentioned several times in this document can be downloaded from following link: <http://sqlitestudio.pl/files/depends/SQLiteStudioRemote.jar>~~
