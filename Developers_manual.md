@@ -23,6 +23,7 @@ Table of Contents
          * [Adding to toolbars](#adding-to-toolbars)
             * [MDI window toolbars](#mdi-window-toolbars)
    * [Console application (CLI)](#console-application-cli)
+   * [New release routine](#new-release-routine)
 
 This page describes aspects of SQLiteStudio core application development. Learning this will also help you with developing plugins.
 
@@ -168,3 +169,14 @@ Other `ExtActionPrototype` signals will tell you when the action prototype is co
 
 Console application (CLI)
 =========================
+
+New release routine
+=========================
+1. Check unit tests.
+1. Update translations (lupdate, translate, lrelease)
+1. Compile on all 3 platforms.
+1. Upload new app packages.
+1. Upload update repositories.
+1. Update Changelog on homepage.
+1. Post release news at homepage
+1. Post release news at social media
