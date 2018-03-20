@@ -1,0 +1,35 @@
+# Where is SQLiteStudio configuration stored?
+
+SQLiteStudio stores it's whole configuration in a single file, which is SQLite3 database. Below are locations of that file, depending on operating system.
+
+There's also possibility of using portable configuration directory (that can be moved together with application files onto USB drive, etc). This case is described at the very end of this page.
+
+## Windows
+
+    %APPDATA%\sqlitestudio\settings3
+
+For example:
+
+    C:\Users\my_user\AppData\Roaming\sqlitestudio\settings3
+
+## Linux
+
+    $HOME/.config/sqlitestudio
+
+For example:
+
+    /home/my_user/.config/sqlitestudio
+
+## MacOSX
+
+    $HOME/.config/sqlitestudio
+
+For example:
+
+    /home/my_user/.config/sqlitestudio
+
+# Portable configuration
+
+If - during start of SQLiteStudio - there is a directory called `sqlitestudio-cfg` in the same directory where SQLiteStudio executable is located, then SQLiteStudio will use `sqlitestudio-cfg` for storing configuration. It will create file at location:
+
+    sqlitestudio-cfg/settings3
