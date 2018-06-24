@@ -597,11 +597,21 @@ Collation implementation is like writting [custom SQL function](User_Manual#cust
 SQLite extensions
 -----------------
 
-See [SQLite documentation](http://sqlite.org/loadext.html) for details on what are SQLite runtime loadable extensions.
+SQLite extensions are supported only in SQLite 3. [SQLite documentation](http://sqlite.org/loadext.html) for details on what are SQLite runtime loadable extensions.
 
-SQLite extensions are supported only in SQLite 3.
+To load SQLite extension into SQliteStudio database connections, open Extension Manager: ![](images/Extension_manager_button.png)
 
-Currently SQLiteStudio supports extension loading only through [load\_extension()](http://sqlite.org/lang_corefunc.html) SQL function executed in SQL editor. Future versions will have a manager and editor windows for extensions, just like for [Custom collations](User_Manual#custom-collations "wikilink") and [Custom SQL functions](User_Manual#custom-sql-functions "wikilink").
+Extension manager window is similar to Collation editor window. On the left side it has list (2) of extensions already registered in the application, which are loaded for defined set (or all) of databases. At the top (1) there is a toolbar, where you can add/remove extensions and commit/rollback any changes made in the manager window. Also in that toolbar there is a help button pointing to this User Manual secion.
+
+![](images/Extension_manager_window.png)
+
+The main part (3, 4, 5, 6) of the Extension manager window will become enabled/disabled according to your current selection in the list (2) - if there is nothing selected in the list, the main part will stay disabled. When you add/edit certain extension, you need to provide path to the library file, which delivers the extension. This is what you do in the first field (3). You can use file dialog (4) to make it easier.
+
+The initialization function field (5) is optional and should be used if SQLite was unable to initialize an extension, due to missing initialization function. As you may have read in the [SQLite documentation](http://sqlite.org/loadext.html), the initialization function name is predicted basing on the library/extension file name, so if the file name does not match initialization function accordingly, you may need to provide the initialization function manually and that's what you can do in the field (5). Otherwise you can leave it empty.
+
+List of databases in area (6) is just like in Collations editor and Functions editor. You can define there whether certain extension should be loaded for all databases (for SQLite version 3 only) used in the application, or should it be loaded for preselected set of databases.
+
+SQLiteStudio version 3.1.x and older supports extension loading only through [load\_extension()](http://sqlite.org/lang_corefunc.html) SQL function executed in SQL editor.
 
 Populating tables
 -----------------
