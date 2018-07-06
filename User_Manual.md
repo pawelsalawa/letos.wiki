@@ -45,9 +45,6 @@ Table of Contents
       * [SQLiteStudio updates](#sqlitestudio-updates)
          * [Automatic](#automatic)
          * [Manual](#manual)
-      * [Reporting a bug, or suggesting a new feature](#reporting-a-bug-or-suggesting-a-new-feature)
-         * [Reporter email address](#reporter-email-address)
-         * [Reporter user and password](#reporter-user-and-password)
    * [Advanced usage](#advanced-usage)
       * [Custom SQL functions](#custom-sql-functions)
       * [Custom collations](#custom-collations)
@@ -522,23 +519,6 @@ Installation of updates might require administrator privileges. If so, SQLiteStu
 ### Manual
 
 Manual update is simply about downloading the fresh version from the [download page](http://sqlitestudio.pl/?act=download) and replacing old version with it.
-
-Reporting a bug, or suggesting a new feature
---------------------------------------------
-
-### Reporter email address
-
-Entering valid, true e-mail address is strongly suggested.
-
-**The address will not be shared to anyone. It will be visible and used only by the SQLiteStudio project maintainer for the purpose described below:**
-
-The address is used strictly for contacting reporter in case there are any questions regarding his report. It will also be used to notify reporter when the issue was resolved.
-
-### Reporter user and password
-
-As an alternative to e-mail address, you can set up an account on [the bug tracker](http://bugs.sqlitestudio.pl) and use that account for every report you make.
-
-The user and login for bug reporting/feature suggestions should be obtained at [<http://bugs.sqlitestudio.pl>](http://bugs.sqlitestudio.pl) (register yourself as a new user). After you've registered on [bug tracker](http://bugs.sqlitestudio.pl), you can use your login and password in SQLiteStudio's bug report dialog and from now on you will report bugs from the application using your [bug tracker](http://bugs.sqlitestudio.pl) account.
 
 Advanced usage
 ==============
