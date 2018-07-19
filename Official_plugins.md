@@ -47,12 +47,14 @@ Database plugins
 
 Database plugins provide support for various SQLite database formats.
 
-| Database plugin | Custom SQL functions | Custom collations | SQLite extensions | Encryption | BLOB support |
-|-----------------|----------------------|-------------------|-------------------|------------|--------------|
-| DbSqlite3       | yes                  | yes               | yes               | no         | yes          |
-| DbSqlite2       | no                   | no                | no                | no         | yes (\*)     |
-| DbSqliteCipher  | yes                  | yes               | yes               | yes        | yes          |
-| DbAndroid       | no                   | no                | no                | no         | yes          |
+| Database plugin    | Custom SQL functions | Custom collations | SQLite extensions | Encryption | BLOB support |
+|--------------------|----------------------|-------------------|-------------------|------------|--------------|
+| DbSqlite3          | yes                  | yes               | yes               | no         | yes          |
+| DbSqlite2          | no                   | no                | no                | no         | yes (\*)     |
+| DbSqliteCipher     | yes                  | yes               | yes               | yes        | yes          |
+| DbSqliteWx         | yes                  | yes               | yes               | yes        | yes          |
+| DbSqliteSystemData | yes                  | yes               | yes               | yes        | yes          |
+| DbAndroid          | no                   | no                | no                | no         | yes          |
 
 -   (\*) - BLOB support in SQLite 2 is limited, see [possible issues](User_Manual#I_have_saved_binary_data_into_SQLite_2_database.2C_but_now_it.27s_damaged.2C_empty_or_truncated.21 "wikilink").
 
