@@ -301,6 +301,7 @@ By changing `LIBDIR` you are also changing a default path for `PLUGINS_DIR` defi
 It's possible to link DbSqliteCipher and DbSqliteWx plugins with appropriate SQLCipher and wxSQLite3 libraries provided by system. This is a common practive under unix systems to re-use shared libraries.
 
 **DbSqliteCipher**
+
 To link dynamically with system-provided SQLCipher use qmake like this, when executing it for Plugins.pro:
 
 `/path/to/qmake "SQLCIPHER_LIB=-lsqlcipher" path/to/Plugins.pro`
@@ -308,6 +309,7 @@ To link dynamically with system-provided SQLCipher use qmake like this, when exe
 This will exclude sqlcipher.c from compilation and will link against system library.
 
 **DbSqliteWx**
+
 To link dynamically with system-provided wxsqlite3 use qmake like this, when executing it for Plugins.pro:
 
 `/path/to/qmake "WXSQLITE_LIB=-lwxcode_gtk2u_wxsqlite3-3.0" path/to/Plugins.pro`
