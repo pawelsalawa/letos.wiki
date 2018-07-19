@@ -6,6 +6,8 @@ Table of Contents
       * [DbSqlite3 (built-in)](#dbsqlite3-built-in)
       * [DbSqlite2](#dbsqlite2)
       * [DbSqliteCipher](#dbsqlitecipher)
+      * [DbSqliteWx](#dbsqlitewx)
+      * [DbSqliteSystemData](#dbsqlitesystemdata)
       * [DbAndroid](#dbandroid)
    * [SQL formatter plugins](#sql-formatter-plugins)
       * [SimpleFormatter](#simpleformatter)
@@ -78,6 +80,14 @@ DbSqliteCipher
 It enables support for [SQLCipher](https://www.zetetic.net/sqlcipher/) databases in SQLiteStudio.
 
 More details [here](DbSqliteCipher "wikilink").
+
+DbSqliteWx
+----------
+Enables support for wxSQLite3 databases (part of wxWidgets). Home page of wxSQLite3: https://github.com/utelle/wxsqlite3.
+
+DbSqliteSystemData
+------------------
+Enables support for System.Data.SQLite databases. This plugin is available only under Windows, because it relies on Windows API. Home page of System.Data.SQLite is https://system.data.sqlite.org/index.html/doc/trunk/www/index.wiki
 
 DbAndroid
 ---------
