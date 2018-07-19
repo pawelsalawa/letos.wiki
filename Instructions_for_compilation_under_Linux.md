@@ -302,12 +302,16 @@ It's possible to link DbSqliteCipher and DbSqliteWx plugins with appropriate SQL
 
 **DbSqliteCipher**
 To link dynamically with system-provided SQLCipher use qmake like this, when executing it for Plugins.pro:
+
 `/path/to/qmake "SQLCIPHER_LIB=-lsqlcipher" path/to/Plugins.pro`
+
 This will exclude sqlcipher.c from compilation and will link against system library.
 
 **DbSqliteWx**
 To link dynamically with system-provided wxsqlite3 use qmake like this, when executing it for Plugins.pro:
+
 `/path/to/qmake "WXSQLITE_LIB=-lwxcode_gtk2u_wxsqlite3-3.0" path/to/Plugins.pro`
+
 This will exclude wxsqlite3.c (and other generic wxsqlite code) from compilation and will link against system library.
 
 Troubleshooting
