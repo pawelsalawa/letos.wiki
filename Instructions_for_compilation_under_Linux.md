@@ -296,6 +296,20 @@ qmake LIBDIR=/opt/lib BINDIR=/opt/bin
 
 By changing `LIBDIR` you are also changing a default path for `PLUGINS_DIR` defined at [Compile-time directories definition](Compiling_application_from_sources#compile-time-directories-definition "wikilink"), so the plugins dir will be a `sqlitestudio` subdirectory in `LIBDIR`, unless you overwrite `PLUGINS_DIR` by your custom path.
 
+### Linking with system-provided libraries
+
+It's possible to link DbSqliteCipher and DbSqliteWx plugins with appropriate SQLCipher and wxSQLite3 libraries provided by system. This is a common practive under unix systems to re-use shared libraries.
+
+**DbSqliteCipher**
+To link dynamically with system-provided SQLCipher use qmake like this, when executing it for Plugins.pro:
+`/path/to/qmake "SQLCIPHER_LIB=-lsqlcipher" path/to/Plugins.pro`
+This will exclude sqlcipher.c from compilation and will link against system library.
+
+**DbSqliteWx**
+To link dynamically with system-provided wxsqlite3 use qmake like this, when executing it for Plugins.pro:
+`/path/to/qmake "WXSQLITE_LIB=-lwxcode_gtk2u_wxsqlite3-3.0" path/to/Plugins.pro`
+This will exclude wxsqlite3.c (and other generic wxsqlite code) from compilation and will link against system library.
+
 Troubleshooting
 ===============
 
