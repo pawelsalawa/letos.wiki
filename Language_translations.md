@@ -46,3 +46,16 @@ One of examples from the internet:
 
 #### 3. If you have GitHub account - joining the team, without forking
 If you prove yourself to be a trusted person (by contributing first in one of previous ways for some time), you may be granted with permissions to access the repository as member of a team, pushing directly to this repo.
+
+### Testing your translations
+Before you publish your work you may want to test it. You can easly make your translation files available to SQLiteStudio. Here are steps:
+
+1. If your translation is for language already included in SQLiteStudio, please change the *.ts file name, so the language code is unique (not overlapping with existing), for example `coreSQLiteStudio_xy.ts` and also do the same with language code in header of the *.ts file: `<TS version="2.1" language="xy">`. If your translation is for language that was not in SQLiteStudio yet, you can skip this step and proceed with next one.
+1. Releasing the *.ts file (with lrelease application from Qt distribution) - this will produce *.qm file
+1. In SQLiteStudio directory create (if doesn't exist) directory called "translations" or "msg" (either one will work)
+1. Copy *.qm files to this created directoyry.
+1. Run or restart SQLiteStudio.
+1. Go to settings, go to `Look & Feel` section and there you can pick your new language from the drop down list.
+1. You need to restart SQLiteStudio for language change to take effect.
+
+Your files will be available immediately to you.
