@@ -51,7 +51,7 @@ If you prove yourself to be a trusted person (by contributing first in one of pr
 Before you publish your work you may want to test it. You can easly make your translation files available to SQLiteStudio. Here are steps:
 
 1. If your translation is for language already included in SQLiteStudio, please change the *.ts file name, so the language code is unique (not overlapping with existing), for example `coreSQLiteStudio_xy.ts` and also do the same with language code in header of the *.ts file: `<TS version="2.1" language="xy">`. If your translation is for language that was not in SQLiteStudio yet, you can skip this step and proceed with next one.
-1. Releasing the *.ts file (with lrelease application from Qt distribution) - this will produce *.qm file
+1. Release the *.ts file (with lrelease application from Qt distribution) - this will produce *.qm file
 1. In SQLiteStudio directory create (if doesn't exist) directory called "translations" or "msg" (either one will work)
 1. Copy *.qm files to this created directoyry.
 1. Run or restart SQLiteStudio.
