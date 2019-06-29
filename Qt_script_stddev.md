@@ -9,7 +9,6 @@ Definition
 | Function usage:      | SELECT stddev(colName) from tableName |
 | Description:         | SQLite offers an "Average" function, but no "Standard Deviation" function. This is easy to build using the Function Editor as an "Aggregate Function" by the name of StdDev.                                                            
 | Author:              | JrgMyr |
-|
 
 Code
 ----
