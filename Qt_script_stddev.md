@@ -7,7 +7,9 @@ Definition
 | How to use:          | Create [custom SQL function](User_Manual#Custom_SQL_function "wikilink"), set it to "aggregate" type. Suggested name: stddev |
 | Function arguments   | Keep undefined                                                                                                            |
 | Function usage:      | SELECT stddev(colName) from tableName |
-| Description:         | SQLite offers an "Average" function, but no "Standard Deviation" function. This is easy to build using the Function Editor as an "Aggregate Function" by the name of StdDev.                                                            |
+| Description:         | SQLite offers an "Average" function, but no "Standard Deviation" function. This is easy to build using the Function Editor as an "Aggregate Function" by the name of StdDev.                                                            
+| Author:              | @JrgMyr |
+|
 
 Code
 ----
