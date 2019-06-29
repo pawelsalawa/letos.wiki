@@ -8,6 +8,8 @@ Custom aggregate functions
 
 -   [`cnt()`](Qt_script_count "wikilink") - replicates standard count(\*) function from SQL - it's a simple example of how to implement aggregate function
 -   [`any()`](Qt_script_any "wikilink") - it will select randomly one value from entire set of aggregated values of the passed column
+-   [`stddev()`](Qt_script_stddev "wikilink") - "Standard Deviation" function
+
 
 Custom collation scripts
 ------------------------
