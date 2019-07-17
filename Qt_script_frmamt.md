@@ -7,7 +7,7 @@ Definition
 | How to use:          | Create [custom SQL function](User_Manual#Custom_SQL_function "wikilink"), set it to "scalar" type. Suggested name: fmtAmt |
 | Function arguments   | Keep undefined                                                                                                            |
 | Function usage:      | SELECT fmtAmt(colName) from tableName |
-| Description:         | Formats numbers like "123456789" into "123.456.789,00" or "23434,68" to "23.434,68".                                                            
+| Description:         | Formats numbers like "123456789" into "123.456.789,00" or "23434.68" to "23.434,68". When using frmAmt() it is useful to change the character font for database results to a fixed width font such as "Lucida Sans Typewriter" or similar.                                                           
 | Author:              | JrgMyr |
 
 Code
@@ -45,4 +45,10 @@ if (t > -9E11 && t < 1E12) {
 }
 
 return t;
+```
+
+**Example usage:**
+
+``` sql
+SELECT Company, Year, frmInt(COUNT(*)) AS LineItems, frmAmt(SUM(amount)) AS TotalAmount FROM datatable GROUP BY Company, Year;
 ```
