@@ -4,7 +4,7 @@ Definition
 | Language:            | Tcl                                                                                                                |
 |----------------------|--------------------------------------------------------------------------------------------------------------------|
 | Plugin for language: | [ScriptingTcl](ScriptingTcl "wikilink")                                                                            |
-| How to use:          | Create [custom SQL function](User_Manual#Custom_SQL_function "wikilink"). Type: Scalar. Suggested name: resequence                      |
+| How to use:          | Create [custom SQL function](User_Manual#custom-sql-functions "wikilink"). Type: Scalar. Suggested name: resequence                      |
 | Function arguments   | table, column                                                                                                               |
 | Function usage:      | SELECT resequence('tableName', 'idColumnName');                                                               |
 | Description:         | For table column that has sequence of ID numbers, but with gaps (due to deletions, etc), this function re-sequences values, so the numbers are subsequent and do not have gaps. It automatically detects any foreign tables referencing to this updated column and updated foreign column values too. As result returns how many IDs were resequenced and in which tables did it update them. |
