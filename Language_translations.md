@@ -1,3 +1,19 @@
+# New way
+Since November 2019 SQLiteStudio integrated all translation files with an excellent online platform for translations & projects: Crowdin
+
+Therefore it's recommended to use it: https://crwd.in/sqlitestudio
+This link will redirect you directly to SQLiteStudio's translation project on Crowdin. You can register as translator and begin translating immediately!
+
+It's pretty straight forward, but if you need any help:
+* here is an overview of Crowdin for translators: https://support.crowdin.com/crowdin-intro/
+* and here is guide on how to use translation interface: https://support.crowdin.com/online-editor/
+
+If - for some reason - you don't want to use Crowdin, you can go old way, as below.
+
+# Old way
+
+The old way involves installation of QtLinguist application on your computer and creating github pull requests, or patch files, that includes results of your translations.
+
 ### What you need?
 * GitHub account (not mandatory, but recommended).
 * Qt Linguist.
