@@ -26,7 +26,7 @@ After 2.1.0 release I started realizing how hard it is to fix bugs and that I ne
 
 The application was repeatedly crashing under Mac OS X, the overall performance was too low for big databases and... well, the application didn't look nice, even after "Tk lifting" from Tcl/Tk 8.5 and 8.6.
 
-I made a decision to move to C++ and Qt library. There's a [post on forum](http://forum.sqlitestudio.pl/viewtopic.php?f=16&t=334) which describes this subject in more details.
+I made a decision to move to C++ and Qt library. There's a post on forum (link is no longer valid) which describes this subject in more details.
 
 After release of 2.1.2 I started working on version 3.0.0 in C++ and Qt. This was March 2013. I estimated that rewriting everything in C++ and Qt would take me a year of hard work. I must admit it was a pretty optimistic estimation, but I really wanted to put lots of effort to make it real and I didn't mean to rewrite absolutely everything - just a set of "must have" features.
 
