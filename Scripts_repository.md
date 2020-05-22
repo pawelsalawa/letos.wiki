@@ -31,3 +31,4 @@ See [Custom SQL functions chapter in User Manual](User_Manual#custom-sql-functio
 -   [save to file](Tcl_script_saveToFile "wikilink") - creates a file for each data row
 -   [evaluate Tcl code](Tcl_script_eval "wikilink") - runs any Tcl code passed in first argument to the function
 -   [re-sequence table ID](Tcl_script_reindex "wikilink") - regenerates IDs in table's column, so it does not have gaps. Handles foreign tables too.
+-   [isLatin1()](Tcl_script_is_latin_1 "wikilink") - checks if passed string contains only a Latin-1 characters
