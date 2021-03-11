@@ -40,7 +40,7 @@ Manual compilation - more detailed description
 What you need
 -------------
 
--   **[Qt 5.3 or later](http://qt-project.org/downloads)** (required Qt modules: core, gui, widgets, script, network, xml, svg, uitools, printsupport). Download Qt for MinGW, not for VS.
+-   **[Qt 5.12 or later](http://qt-project.org/downloads)** (required Qt modules: core, gui, widgets, script, network, xml, svg, uitools, printsupport). Download Qt for MinGW, not for VS.
 -   [MinGW](http://www.mingw.org/) The MinGW can be installed using Qt installator (downloaded from above). It is available under "Tools" branch of Qt packages. Or you can install it from [this link](http://www.mingw.org/).
 
 **All additional dependencies can be downloaded by clicking [here (32-bit)](https://www.dropbox.com/s/q4krormuq1e35li/win32_deps.zip?dl=1) or [here (64-bit)](https://www.dropbox.com/s/9ulp1w82826966i/win64_deps.zip?dl=1)** Just copy contents of `lib` and `include` directories accordingly (to learn how, please see [source code layout](#source-code-layout "wikilink") later at this page). This package includes following:
