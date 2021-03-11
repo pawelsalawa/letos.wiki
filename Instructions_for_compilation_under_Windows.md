@@ -1,7 +1,7 @@
 In case of problems
 ===================
 
-**You can always ask for help at [forum](http://forum.sqlitestudio.pl/viewforum.php?f=10).**
+**You can always ask for help at [discussions](https://github.com/pawelsalawa/sqlitestudio/discussions).**
 
 Automatic compilation (recommended)
 ===================================
