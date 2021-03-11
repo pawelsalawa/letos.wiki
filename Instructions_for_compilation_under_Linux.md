@@ -1,7 +1,7 @@
 In case of problems
 ===================
 
-**You can always ask for help at [forum](http://forum.sqlitestudio.pl/viewforum.php?f=10).**
+**You can always ask for help at [discussions](https://github.com/pawelsalawa/sqlitestudio/discussions).**
 
 Automatic compilation (recommended)
 ===================================
@@ -44,9 +44,7 @@ What you need
 If you're running Linux like Ubuntu, Fedora, Mint, or similar, be aware that all dependencies will require a \*-dev package, obviously, so C/C++ headers are available for compilation.
 
 -   **gcc** - 4.8 or later (SQLiteStudio project uses C++11 standard) - all Linux distributions provide it.
--   **[Qt 5.3 or later](http://qt-project.org/downloads)** (required Qt modules: core, gui, widgets, script, network, xml, svg, uitools, printsupport) - it's usually installed in most of popular Linux distributions, just make sure to have at least version 5.3 (`qmake` `--version`)
--   [SQLite3](http://sqlite.org/) - it's usually available in the Linux distribution. Just make sure to have quiet recent version
--   SQLite 2 - this is an optional dependency, required to (of course) support SQLite 2 databases. [Here is a source code](http://sqlitestudio.pl/files/depends/sqlite-2.8.17.tar.gz) (if your distro doesn't provide SQLite 2 packages).
+-   **[Qt 5.12 or later](http://qt-project.org/downloads)** (required Qt modules: core, gui, widgets, script, network, xml, svg, uitools, printsupport) - it's usually installed in most of popular Linux distributions, just make sure to have at least version 5.3 (`qmake` `--version`)
 -   **readline** - for [Command Line Interface only](CLI "wikilink"). This is available in most Linuxes. Compilation of [CLI](CLI "wikilink") can be disabled. [Click here for more details](Disabling_CLI_compilation "wikilink").
 -   **tcl** - dependency for [ScriptingTcl](ScriptingTcl "wikilink") plugin (optional - you can disable compiling [ScriptingTcl](ScriptingTcl "wikilink") by editing the `Plugins.pro` file). You get it in most distributions by default, or you can install the [ActiveTcl distribution](http://www.activestate.com/activetcl).
 
