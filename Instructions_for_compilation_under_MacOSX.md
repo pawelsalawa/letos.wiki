@@ -1,7 +1,7 @@
 In case of problems
 ===================
 
-**You can always ask for help at [forum](http://forum.sqlitestudio.pl/viewforum.php?f=10).**
+**You can always ask for help at [discussions](https://github.com/pawelsalawa/sqlitestudio/discussions).**
 
 Automatic compilation (recommended)
 ===================================
@@ -36,9 +36,7 @@ What you need
 -------------
 
 -   XCode command line tools.
--   **[Qt 5.3 or later](http://qt-project.org/downloads)** (required Qt modules: core, gui, widgets, script, network, xml, svg, uitools, printsupport)
--   [SQLite 3](http://sqlite.org/) - MacOSX usually does not come with the most recent version. Please compile the most recent version from its homepage, then put `libsqlite3.dylib` into the `lib` directory ([the one described here](Setting_up_directory_hierarchy_for_compilation "wikilink")). Then put `sqlite3.h` into `include` directory that is next to the `lib` directory.
--   SQLite 2 - this is an optional dependency, required to (of course) support SQLite 2 databases. [Here is a source code](http://sqlitestudio.pl/files/depends/sqlite-2.8.17.tar.gz), compile it and put the `libsqlite.a` file into the `lib` directory ([the one described here](Setting_up_directory_hierarchy_for_compilation "wikilink")). Then put `sqlite.h` into `include` directory, that is next to `lib` directory.
+-   **[Qt 5.12 or later](http://qt-project.org/downloads)** (required Qt modules: core, gui, widgets, script, network, xml, svg, uitools, printsupport)
 -   **tcl** - dependency for [ScriptingTcl](ScriptingTcl "wikilink") plugin (optional - you can disable compiling [ScriptingTcl](ScriptingTcl "wikilink") by editing the `Plugins.pro` file). You get Tcl by default with the system (with xcode SDK you also get required headers), or you can install the [ActiveTcl distribution](http://www.activestate.com/activetcl).
 
 Downloading source code
