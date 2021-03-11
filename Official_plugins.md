@@ -72,6 +72,8 @@ SQLiteStudio uses this plugin to store its own configuration.
 DbSqlite2
 ---------
 
+**DEPRECATED!** It is deprecated as of SQLiteStudio 3.3.0. For accessing SQLite 2 please use older SQLiteStudio versions.
+
 Enables support for an old SQLite 2. It comes with SQLite 2.8.17 on board.
 
 Compilation notes: If you're compiling this plugin by yourself, be aware that it assumes that the SQLite 2 library was compiled with UTF-8 support.
@@ -85,15 +87,19 @@ More details [here](DbSqliteCipher "wikilink").
 
 DbSqliteWx
 ----------
+
 Enables support for wxSQLite3 databases (part of wxWidgets). Home page of wxSQLite3: https://github.com/utelle/wxsqlite3.
+
+Since version 3.3.0 of SQLiteStudio the plugin makes use of [SQLite3MultipleCiphers](https://github.com/utelle/SQLite3MultipleCiphers) for implementing support to all wxSQLite3, System.Data.SQLite and SQLCipher databases.
 
 DbSqliteSystemData
 ------------------
+**DEPRECATED!** This plugin is deprecated as of SQLiteStudio 3.3.0. Accessing System.Data.SQLite databases is now provided by the DbSqliteWx plugin.
+
 Enables support for System.Data.SQLite databases. This plugin is available only under Windows, because it relies on Windows API. Home page of System.Data.SQLite is https://system.data.sqlite.org/index.html/doc/trunk/www/index.wiki
 
 DbAndroid
 ---------
-
 It enables SQLiteStudio to access SQLite databases directly on the Android device. No need to pull and push database files. All queries and changes are executed directly on the device.
 
 More details [here](DbAndroid "wikilink").
