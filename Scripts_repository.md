@@ -11,6 +11,8 @@ Custom aggregate functions
 -   [`stddev()`](Qt_script_stddev "wikilink") - "Standard Deviation" function
 -   [`frmInt()`](Qt_script_frmint "wikilink") - Formats integer numbers with separators every three digits
 -   [`frmAmt()`](Qt_script_frmamt "wikilink") - Formats decimal numbers with separators every three digits and comma with two digits following at the end.
+-   [`ip2int()`](Qt_script_ip2int "wikilink") - Converts IPv4 to integer
+-   [`int2ip()`](Qt_script_int2ip "wikilink") - Converts integer to IPv4
 
 
 Custom collation scripts
