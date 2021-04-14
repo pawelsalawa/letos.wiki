@@ -562,6 +562,9 @@ Arguments passed to function are available in the code as a variables, whose nam
 
 **Custom SQL functions created in SQLiteStudio exist only in context of SQLiteStudio. Functions are not persisted in database, it's just not how SQLite databases work. If you want to use some function in your own application, you have to register that function in SQLite from your application.**
 
+### Custom scripts repository
+There is a collection of useful scripts maintained here on the wiki: https://github.com/pawelsalawa/sqlitestudio/wiki/Scripts_repository
+
 Custom collations
 -----------------
 
