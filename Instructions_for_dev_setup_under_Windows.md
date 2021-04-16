@@ -22,17 +22,16 @@ and so on...
 
 ### Qt dependencies
 
-To run compiled binaries you will need to copy all dependency dll files into the sime directory where SQLiteStudio.exe will be created, that is to:
+To run compiled binaries you can either:
 
-    C:\projects\sqlitestudio\output\SQLiteStudio
+1. Add `C:\projects\sqlitestudio\output\SQLiteStudio` to `PATH` environment variable (and restart QtCreator if it was already running).
+2. Alternatively you can copy all dependency dll files into the sime directory where SQLiteStudio.exe will be created, that is to: `C:\projects\sqlitestudio\output\SQLiteStudio`. Files to be copied include:
 
-Files to be copied include:
-
-1. All `*.dll` files from `C:\projects\lib` (this directory and its contents were described in [Compiling application from sources](Compiling_application_from_sources "wikilink"))
-1. Another set of files will be copied from your Qt installation directory (`C:\Qt\x.x.x\mingwxx_32\bin`). Files will be: `Qt5Core.dll Qt5Cored.dll Qt5Guid.dll Qt5Gui.dll Qt5Networkd.dll Qt5Network.dll Qt5PrintSupportd.dll Qt5PrintSupport.dll Qt5Scriptd.dll Qt5Script.dll Qt5Svgd.dll Qt5Svg.dll Qt5Widgetsd.dll Qt5Widgets.dll Qt5Xmld.dll Qt5Xml.dll libgcc_s_dw2-1.dll libstdc++-6.dll libwinpthread-1.dll`
-1. Last set of files to be copied are Qt plugins. Thei are in `C:\Qt\x.x.x\mingwxx_32\plugins`.
-    * Copy entire directory `C:\Qt\x.x.x\mingwxx_32\plugins\iconengines` to `C:\projects\sqlitestudio\output\SQLiteStudio\iconengines`
-    * Then do the same for remaining plugin directories: `imageformats`, `platforms`, `printsupport` and `styles` (the last one is for more recent Qt versions, it was absent in older).
+    - All `*.dll` files from `C:\projects\lib` (this directory and its contents were described in [Compiling application from sources](Compiling_application_from_sources "wikilink"))
+    - Another set of files will be copied from your Qt installation directory (`C:\Qt\x.x.x\mingwxx_32\bin`). Files will be: `Qt5Core.dll Qt5Cored.dll Qt5Guid.dll Qt5Gui.dll Qt5Networkd.dll Qt5Network.dll Qt5PrintSupportd.dll Qt5PrintSupport.dll Qt5Scriptd.dll Qt5Script.dll Qt5Svgd.dll Qt5Svg.dll Qt5Widgetsd.dll Qt5Widgets.dll Qt5Xmld.dll Qt5Xml.dll libgcc_s_dw2-1.dll libstdc++-6.dll libwinpthread-1.dll`
+    - Last set of files to be copied are Qt plugins. Thei are in `C:\Qt\x.x.x\mingwxx_32\plugins`.
+        * Copy entire directory `C:\Qt\x.x.x\mingwxx_32\plugins\iconengines` to `C:\projects\sqlitestudio\output\SQLiteStudio\iconengines`
+        * Then do the same for remaining plugin directories: `imageformats`, `platforms`, `printsupport` and `styles` (the last one is for more recent Qt versions, it was absent in older).
 
 ### That's it!
 
