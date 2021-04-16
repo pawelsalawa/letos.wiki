@@ -1,20 +1,3 @@
-Custom scalar functions
------------------------
-
-Custom aggregate functions
---------------------------
-
-### Qt scripts
-
--   [`cnt()`](Qt_script_count "wikilink") - replicates standard count(\*) function from SQL - it's a simple example of how to implement aggregate function
--   [`any()`](Qt_script_any "wikilink") - it will select randomly one value from entire set of aggregated values of the passed column
--   [`stddev()`](Qt_script_stddev "wikilink") - "Standard Deviation" function
--   [`frmInt()`](Qt_script_frmint "wikilink") - Formats integer numbers with separators every three digits
--   [`frmAmt()`](Qt_script_frmamt "wikilink") - Formats decimal numbers with separators every three digits and comma with two digits following at the end.
--   [`ip2int()`](Qt_script_ip2int "wikilink") - Converts IPv4 to integer
--   [`int2ip()`](Qt_script_int2ip "wikilink") - Converts integer to IPv4
-
-
 Custom collation scripts
 ------------------------
 
@@ -25,6 +8,15 @@ See [Custom SQL functions chapter in User Manual](User_Manual#custom-sql-functio
 
 ### Qt scripts
 
+### Qt scripts
+
+-   [`cnt()`](Qt_script_count "wikilink") - replicates standard count(\*) function from SQL - it's a simple example of how to implement aggregate function
+-   [`any()`](Qt_script_any "wikilink") - it will select randomly one value from entire set of aggregated values of the passed column
+-   [`stddev()`](Qt_script_stddev "wikilink") - "Standard Deviation" function
+-   [`frmInt()`](Qt_script_frmint "wikilink") - Formats integer numbers with separators every three digits
+-   [`frmAmt()`](Qt_script_frmamt "wikilink") - Formats decimal numbers with separators every three digits and comma with two digits following at the end.
+-   [`ip2int()`](Qt_script_ip2int "wikilink") - Converts IPv4 to integer
+-   [`int2ip()`](Qt_script_int2ip "wikilink") - Converts integer to IPv4
 -   [displayContext()](Display_execution_context "wikilink") - if you're not sure what variables do you have available in your QtScript function, check it with this function
 
 ### Tcl scripts
