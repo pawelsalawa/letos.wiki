@@ -3,6 +3,8 @@ Description
 
 QtScript implements ECMAScript language, which is pretty much what JavaScript is.
 
+It is historically named "QtScript", because in versions 3.2.x and older, the the Qt module providing this implementation was names QtScript. Nevertheless, it provides JavaScript support.
+
 This plugin executes any scripts by putting the script as a body of anonymous function that is immediately executed. Result of the function is captured and returned by the plugin to SQLiteStudio.
 
 Scripts are pre-compiled and cached in memory, so executing same script multiple times benefits from it. Cache size is for 5 scripts at the time.
