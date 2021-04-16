@@ -12,7 +12,7 @@ Table of Contents
    * [SQL formatter plugins](#sql-formatter-plugins)
       * [SimpleFormatter](#simpleformatter)
    * [Scripting languages plugins](#scripting-languages-plugins)
-      * [QtScript (built-in)](#qtscript-built-in)
+      * [QtScript (built-in)](#qtscript-built-in) (aka JavaScript)
       * [SQL (built-in)](#sql-built-in)
       * [Tcl](#tcl)
    * [Exporting plugins](#exporting-plugins)
@@ -34,7 +34,7 @@ Table of Contents
       * [Dictionary (built-in)](#dictionary-built-in)
    * [Syntax highlighter plugins](#syntax-highlighter-plugins)
       * [SqliteHighlighter (built-in)](#sqlitehighlighter-built-in)
-      * [QtScriptHighlighter (built-in)](#qtscripthighlighter-built-in)
+      * [QtScriptHighlighter (built-in)](#qtscripthighlighter-built-in) (aka JavaScript highlighter)
    * [Data editor plugins](#data-editor-plugins)
    * [Custom config widget plugins](#custom-config-widget-plugins)
 
