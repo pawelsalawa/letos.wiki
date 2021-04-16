@@ -7,7 +7,7 @@ Table of Contents
       * [DbSqlite2](#dbsqlite2)
       * [DbSqliteCipher](#dbsqlitecipher)
       * [DbSqliteWx](#dbsqlitewx)
-      * [DbSqliteSystemData](#dbsqlitesystemdata)
+      * ~~[DbSqliteSystemData](#dbsqlitesystemdata)~~
       * [DbAndroid](#dbandroid)
    * [SQL formatter plugins](#sql-formatter-plugins)
       * [SimpleFormatter](#simpleformatter)
