@@ -1,7 +1,7 @@
 Description
 ===========
 
-QtScript implements ECMAScript language, which is pretty much what JavaScript is. You can read more about QtScript language in Qt documentation.
+QtScript implements ECMAScript language, which is pretty much what JavaScript is.
 
 This plugin executes any scripts by putting the script as a body of anonymous function that is immediately executed. Result of the function is captured and returned by the plugin to SQLiteStudio.
 
@@ -12,10 +12,10 @@ Script input arguments
 
 All arguments passed to scripts are available through global "arguments" array-like variable (which is common for ECMAScript), with argument at position 0 being the first argument passed to the script.
 
-Extra commands
-==============
+Extra functions and objects
+===========================
 
-The db command
+The db object
 --------------
 
 Every script has access to the **`db`** object, which gives the script access to the database, that the script is executed for. This applies for example if the script is executed as implementation of [Custom SQL function](User_Manual#Custom_SQL_functions "wikilink"). If the function is not executed in any database context, then calling any of **`db`** functions will throw an exception.
@@ -61,3 +61,9 @@ db.eval(sql, argumentsObject, functionObject)
 ```
 
 Works pretty much the same as function above, except it takes query arguments as object, instead of array.
+
+The debug() function
+--------------------
+The debug() function is global and can be used for quick debugging. It accept 1 argument and will print it to SQLiteStudio status panel.
+
+If you need more sophisticated debugging functions, use the usual `console` object and its `log()` functions family. Be aware, that the `console` will not print to the status panel, but instead to the debug console, so to see output, you need to run SQLiteStudio with `-d` option (and under Windows you need to hit F12 to see debug console).
