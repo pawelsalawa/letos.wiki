@@ -65,21 +65,19 @@ Installation and running
 Supported platforms
 -------------------
 
-| Platform               | Status                  | Binaries provided | Notes                                                                                        |
-|------------------------|-------------------------|-------------------|----------------------------------------------------------------------------------------------|
-| Windows (32bit)        | Supported               | No                |                                                                                              |
-| Windows (64bit)        | Supported               | Yes               |                                                                                              |
-| Linux (32bit)          | Supported               | No                |                                                                                              |
-| Linux (64bit)          | Supported               | Yes               |                                                                                              |
-| Mac OS X (ARM / M1)    | Supported               | No                |
-|
-| Mac OS X (ix86 64bit)  | Supported               | Yes               |
-|
-| Mac OS X (ix86 32bit)  | Not supported           | No                |                                                                                              |
-| Mac OS X (PowerPC)     | Not supported           | No                |                                                                                              |
-| FreeBSD                | Should work, not tested | No                |                                                                                              |
-| Solaris                | Should work, not tested | No                |                                                                                              |
-| Other operating system | Not supported           | No                |                                                                                              |
+| Platform                 | Status                  | Binaries provided | Notes                                                                                        |
+|--------------------------|-------------------------|-------------------|--------|
+| Windows (32bit)          | Should work, not tested | No                |        |
+| **Windows (64bit)**      | **Supported**           | Yes               |        |
+| Linux (32bit)            | Should work, not tested | No                |        |
+| **Linux (64bit)**        | **Supported**           | Yes               |        |
+| Mac OS X (ARM / M1)      | Should work, not tested | No                |        |
+| **Mac OS X (ix86 64bit)**| **Supported**           | Yes               |        |
+| Mac OS X (ix86 32bit)    | Not supported           | No                |        |
+| Mac OS X (PowerPC)       | Not supported           | No                |        |
+| FreeBSD                  | Should work, not tested | No                |        |
+| Solaris                  | Should work, not tested | No                |        |
+| Other operating system   | Not supported           | No                |        |
 
 Installing binary package
 -------------------------
