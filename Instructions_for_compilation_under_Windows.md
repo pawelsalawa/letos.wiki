@@ -43,7 +43,7 @@ What you need
 -   **[Qt 5.12 or later](http://qt-project.org/downloads)** (required Qt modules: core, gui, widgets, script, network, xml, svg, uitools, printsupport). Download Qt for MinGW, not for VS.
 -   [MinGW](http://www.mingw.org/) The MinGW can be installed using Qt installator (downloaded from above). It is available under "Tools" branch of Qt packages. Or you can install it from [this link](http://www.mingw.org/).
 
-**All additional dependencies can be downloaded by clicking [here (32-bit)](https://www.dropbox.com/s/q4krormuq1e35li/win32_deps.zip?dl=1) or [here (64-bit)](https://www.dropbox.com/s/9ulp1w82826966i/win64_deps.zip?dl=1)** Just copy contents of `lib` and `include` directories accordingly (to learn how, please see [source code layout](#source-code-layout "wikilink") later at this page). This package includes following:
+For version 3.4.x and later all dependencies below are included in the git repo. For version 3.3.x and older **all additional dependencies can be downloaded by clicking [here (32-bit)](https://github.com/pawelsalawa/sqlitestudio/releases/download/3.3.3/win32_deps.zip) or [here (64-bit)](https://github.com/pawelsalawa/sqlitestudio/releases/download/3.3.3/win64_deps.zip)** Just copy contents of `lib` and `include` directories accordingly (to learn how, please see [source code layout](#source-code-layout "wikilink") later at this page). This package includes following:
 
 -   **readline** - for [Command Line Interface only](CLI "wikilink"). Compilation of [CLI](CLI "wikilink") can be disabled. [Click here for more details](Disabling_CLI_compilation "wikilink"). Homepage of a readline replacement for Windows is <http://mingweditline.sourceforge.net/>.
 -   **zlib** - dependency for **quazip**.
