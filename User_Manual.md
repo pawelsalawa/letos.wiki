@@ -321,7 +321,7 @@ The assistant is triggered manually by the keyboard shortcut mentioned above, bu
 
 ### Query execution history
 
-SQL history tab keeps the history of SQL queries you have ever executed. The number of queries kept in history is configurable in [Configuration dialog](Configuration_dialog "wikilink") and defaults 1000 entries. When that limit is exceeded, the oldest entry gets deleted.
+SQL history tab keeps the history of SQL queries you have ever executed. The number of queries kept in history is configurable in [Configuration dialog](User_Manual#configuration-dialog "wikilink") and defaults 1000 entries. When that limit is exceeded, the oldest entry gets deleted.
 
 ![](images/SQLHistory.PNG)
 
@@ -375,7 +375,7 @@ In the **Grid view** of the data you can start editing values by:
 -   selecting the cell and simply start typing the new value (old value will be overwritten immediately),
 -   right-clicking on the cell and selecting "Edit value in editor" from the context menu (value will be edited in the separate dialog window).
 
-Any changes you make to data are not commited immediately to the database. You have to commit them manually by clicking "Commit" on the toolbar, or hitting "Ctrl+Enter" keyboard shortcut (the shortcut can be changed in [Configuration dialog](Configuration_dialog "wikilink").
+Any changes you make to data are not commited immediately to the database. You have to commit them manually by clicking "Commit" on the toolbar, or hitting "Ctrl+Enter" keyboard shortcut (the shortcut can be changed in [Configuration dialog](User_Manual#configuration-dialog "wikilink").
 
 If you decide to drop any changes to data you made, click on "Rollback" on the toolbar, or hit "Ctrl+Backspace" keyboard shortcut (it's also configurable).
 
