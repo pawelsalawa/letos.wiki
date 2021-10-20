@@ -6,11 +6,11 @@ There's also possibility of using portable configuration directory (that can be 
 
 ## Windows
 
-    %APPDATA%\sqlitestudio\settings3
+    %APPDATA%\SalSoft\sqlitestudio\settings3
 
 For example:
 
-    C:\Users\my_user\AppData\Roaming\sqlitestudio\settings3
+    C:\Users\my_user\AppData\Roaming\SalSoft\sqlitestudio\settings3
 
 ## Linux
 
