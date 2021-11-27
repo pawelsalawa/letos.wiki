@@ -3,7 +3,7 @@ Custom SQL function scripts
 
 See [Custom SQL functions chapter in User Manual](User_Manual#custom-sql-functions "wikilink") for instructions how to use Custom SQL function scripts.
 
-### Qt scripts
+### JS scripts
 
 -   [`cnt()`](Qt_script_count "wikilink") - replicates standard count(\*) function from SQL - it's a simple example of how to implement aggregate function
 -   [`any()`](Qt_script_any "wikilink") - it will select randomly one value from entire set of aggregated values of the passed column
