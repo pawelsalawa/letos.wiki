@@ -22,11 +22,11 @@ For example:
 
 ## MacOSX
 
-    $HOME/.config/sqlitestudio
+    $HOME/Library/Preferences/SalSoft/SQLiteStudio/settings3
 
 For example:
 
-    /home/my_user/.config/sqlitestudio
+    /Users/my_user/Library/Preferences/SalSoft/SQLiteStudio/settings3
 
 # Portable configuration
 
