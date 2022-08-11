@@ -47,6 +47,7 @@ Table of Contents
          * [Manual](#manual)
    * [Advanced usage](#advanced-usage)
       * [Custom SQL functions](#custom-sql-functions)
+      * [Code snippets](#code-snippets)
       * [Custom collations](#custom-collations)
       * [SQLite extensions](#sqlite-extensions)
       * [Populating tables](#populating-tables)
