@@ -594,7 +594,11 @@ SQLite extensions
 
 SQLite extensions are supported only in SQLite 3. [SQLite documentation](http://sqlite.org/loadext.html) for details on what are SQLite runtime loadable extensions.
 
-To load SQLite extension into SQliteStudio database connections, open Extension Manager: ![](images/Extension_manager_button.png)
+To load SQLite extension into SQLiteStudio database connections, the easiest way is to put it into one of directories, that SQLiteStudio scans for such extensions. You can learn these directories by going into Help -> About -> Environment -> SQLite extensions directories.
+
+If you put compiled SQLite extension into one of those directories, it will automatically be loaded by SQLiteStudio upon next startup. **Note, that such (automatically loaded) extension will not be registered in any database, until you enable it for all or particular databases.**
+
+To enable (or just see/add/edit) SQLite extensions currently managed by SQLiteStudio, open Extension Manager: ![](images/Extension_manager_button.png)
 
 Extension manager window is similar to Collation editor window. On the left side it has list (2) of extensions already registered in the application, which are loaded for defined set (or all) of databases. At the top (1) there is a toolbar, where you can add/remove extensions and commit/rollback any changes made in the manager window. Also in that toolbar there is a help button pointing to this User Manual section.
 
