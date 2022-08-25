@@ -68,7 +68,7 @@ Supported platforms
 
 | Platform                 | Status                  | Binaries provided | Notes                                                                                        |
 |--------------------------|-------------------------|-------------------|--------|
-| Windows (32bit)          | Should work, not tested | No                |        |
+| **Windows (32bit)**      | **Supported**           | Yes               |        |
 | **Windows (64bit)**      | **Supported**           | Yes               |        |
 | Linux (32bit)            | Should work, not tested | No                |        |
 | **Linux (64bit)**        | **Supported**           | Yes               |        |
