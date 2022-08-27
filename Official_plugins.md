@@ -15,6 +15,7 @@ Table of Contents
       * [QtScript (built-in)](#qtscript-built-in) (aka JavaScript)
       * [SQL (built-in)](#sql-built-in)
       * [Tcl](#tcl)
+      * [Python](#python)
    * [Exporting plugins](#exporting-plugins)
       * [SQL](#sql)
       * [CSV](#csv)
