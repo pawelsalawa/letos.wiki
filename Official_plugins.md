@@ -156,6 +156,14 @@ Implements [Tcl](http://www.tcl.tk) scripting language support.
 
 For more details see [ScriptingTcl](ScriptingTcl "wikilink").
 
+Python
+------
+
+Python plugin requires the Python 3.9 to be installed in your system.
+Version 3.9 is required at least for the plugin version provided in SQLiteStudio 3.4.0. Future versions may depend on more recent Python versions and should be documented here when that happens.
+
+At the moment no further documentation for this plugin is provided.
+
 Exporting plugins
 =================
 
