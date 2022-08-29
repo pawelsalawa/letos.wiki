@@ -1,7 +1,7 @@
 Brief
 =====
 
-Shortcuts binding mechanism is mostly based on [Model-view binding](Developers_manual#model-view-binding "wikilink"). It used configuration model to store shortcuts and updates shortcuts across whole application when the [configuration dialog](User_Manual#Configuration_dialog "wikilink") is accepted by the user.
+Shortcuts binding mechanism is mostly based on [Model-view binding](Developers_manual#model-view-binding "wikilink"). It used configuration model to store shortcuts and updates shortcuts across whole application when the [configuration dialog](User_Manual#configuration-dialog "wikilink") is accepted by the user.
 
 Use of [Model-view binding](Developers_manual#model-view-binding "wikilink") ensures that shortcuts are persisted in the configuration file.
 
