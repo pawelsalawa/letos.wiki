@@ -1,11 +1,11 @@
 Brief
 =====
 
-Shortcuts binding mechanism is mostly based on [Model-view binding](Developers_manual#Model-view_binding "wikilink"). It used configuration model to store shortcuts and updates shortcuts across whole application when the [configuration dialog](User_Manual#Configuration_dialog "wikilink") is accepted by the user.
+Shortcuts binding mechanism is mostly based on [Model-view binding](Developers_manual#model-view-binding "wikilink"). It used configuration model to store shortcuts and updates shortcuts across whole application when the [configuration dialog](User_Manual#Configuration_dialog "wikilink") is accepted by the user.
 
-Use of [Model-view binding](Developers_manual#Model-view_binding "wikilink") ensures that shortcuts are persisted in the configuration file.
+Use of [Model-view binding](Developers_manual#model-view-binding "wikilink") ensures that shortcuts are persisted in the configuration file.
 
-Actions added with `ExtActionContainer::createAction()` are managed by the `ExtActionContainer` in various ways, one of them being support for configurable shortcuts. It takes care of a problem when you have multiple actions defined with the same key combination - only one action will be triggered (unlike originally in Qt, where all conflicting actions will be triggered alternately, no matter if one shortcut is limited in context or not). To decide which action should be called use shortcut context limitation described in the [Additional API](Shortcuts_binding#Additional-api "wikilink") section.
+Actions added with `ExtActionContainer::createAction()` are managed by the `ExtActionContainer` in various ways, one of them being support for configurable shortcuts. It takes care of a problem when you have multiple actions defined with the same key combination - only one action will be triggered (unlike originally in Qt, where all conflicting actions will be triggered alternately, no matter if one shortcut is limited in context or not). To decide which action should be called use shortcut context limitation described in the [Additional API](Shortcuts_binding#additional-api "wikilink") section.
 
 To make your own shortcut available (and configurable) in the [configuration dialog](User_Manual#Configuration_dialog "wikilink"), you need to define and use the shortcut in the way described below.
 
