@@ -16,6 +16,7 @@ Defining configurable shortcuts
 1.  Declare `Actions` public enum in your class. For each enum value create action (see next step).
 1.  Annotate `Actions` enum with `Q_ENUM()` macro.
 1.  All actions (that will be used with shortcuts) in the class have to be created using `ExtActionContainer::createAction()` methods family. Those methods take `Action` enum value as first argument. All actions should be created in `createActions()` method implementation.
+1.  If particular actions is supposed to be fired by hotkey, it has to be created with "owner" parameter passed to the `createAction()`. The "owner" should be the class that will receive hotkey event (usually the class that extends `ExtActionContainer` and at the same time the object that contains toolbar for this action - but that's is not mandatory).
 1.  Define shortcuts model using `CFG_KEY_LIST` and `CFG_KEY_ENTRY` macros. Names (first argument to `CFG_KEY_ENTRY`) of particular shortcuts must match enum values specified in the `Action` enum, otherwise shortcuts will not be linked to their actions.
 1.  Implementation of method `setupDefShortcuts()` needs to call: `BIND_SHORTCUTS(`*`shortcuts_model_name`*`,` `Action);` (where "Action" is enum name for actions, defined in step 2).
 1.  Add `CFG_KEYS_DEFINE(`*`shortcuts_model_name`*`))` macro call in the implementation file (cpp).
