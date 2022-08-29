@@ -13,11 +13,12 @@ Defining configurable shortcuts
 ===============================
 
 1.  Your own class that will use shortcuts has to extend `ExtActionContainer` class and implement its abstract methods. Implementation details for `setupDefShortcuts()` and `createActions()` methods will be specified below.
-2.  Declare `Actions` public enum in your class. For each enum value create action (see next step).
-3.  All actions (that will be used with shortcuts) in the class have to be created using `ExtActionContainer::createAction()` methods family. Those methods take `Action` enum value as first argument. All actions should be created in `createActions()` method implementation.
-4.  Define shortcuts model using `CFG_KEY_LIST` and `CFG_KEY_ENTRY` macros. Names (first argument to `CFG_KEY_ENTRY`) of particular shortcuts must match enum values specified in the `Action` enum, otherwise shortcuts will not be linked to their actions.
-5.  Implementation of method `setupDefShortcuts()` needs to call: `BIND_SHORTCUTS(`*`shortcuts_model_name`*`,` `Action);` (where "Action" is enum name for actions, defined in step 2).
-6.  Add `CFG_KEYS_DEFINE(`*`shortcuts_model_name`*`))` macro call in the implementation file (cpp).
+1.  Declare `Actions` public enum in your class. For each enum value create action (see next step).
+1.  Annotate `Actions` enum with `Q_ENUM()` macro.
+1.  All actions (that will be used with shortcuts) in the class have to be created using `ExtActionContainer::createAction()` methods family. Those methods take `Action` enum value as first argument. All actions should be created in `createActions()` method implementation.
+1.  Define shortcuts model using `CFG_KEY_LIST` and `CFG_KEY_ENTRY` macros. Names (first argument to `CFG_KEY_ENTRY`) of particular shortcuts must match enum values specified in the `Action` enum, otherwise shortcuts will not be linked to their actions.
+1.  Implementation of method `setupDefShortcuts()` needs to call: `BIND_SHORTCUTS(`*`shortcuts_model_name`*`,` `Action);` (where "Action" is enum name for actions, defined in step 2).
+1.  Add `CFG_KEYS_DEFINE(`*`shortcuts_model_name`*`))` macro call in the implementation file (cpp).
 
 Example
 -------
