@@ -1,4 +1,4 @@
-Bried
+Brief
 =====
 
 Imports data from [CSV files](http://en.wikipedia.org/wiki/Comma-separated_values).
