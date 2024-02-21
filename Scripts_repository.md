@@ -13,6 +13,7 @@ See [Custom SQL functions chapter in User Manual](User_Manual#custom-sql-functio
 -   [`ip2int()`](Qt_script_ip2int "wikilink") - Converts IPv4 to integer
 -   [`int2ip()`](Qt_script_int2ip "wikilink") - Converts integer to IPv4
 -   [`displayContext()`](Display_execution_context "wikilink") - if you're not sure what variables do you have available in your QtScript function, check it with this function
+-   [`getBit()`](Qt_script_getbit "wikilink") - extract bit from integer
 
 ### Tcl scripts
 
