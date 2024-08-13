@@ -547,7 +547,7 @@ To create/edit/delete SQL functions, open Custom SQL Functions editor: ![](image
 In the functions editor you need to define few of things:
 
 1.  Function name. It needs to be unique.
-2.  Is your function goind to be Scalar or Aggregate?
+2.  Is your function going to be Scalar or Aggregate?
     1.  Scalar functions are those applied to every single data row separately. Example of such function is "`length()`".
     2.  Aggregate functions are used together with `GROUP` `BY` clause and they are applied to the entire result set. Example of such function is "`min()`".
 
@@ -560,7 +560,7 @@ In the functions editor you need to define few of things:
     2.  Per step code - this code is executed for each data row from the results. Each iteration uses the same context, which means all variables are shared across all steps.
     3.  Final step code - it's executed after last "per step" code. You can calculate the final result and releasy any resources you acquired. This code must return the result of the aggregate function.
 
-Arguments passed to function are available in the code as a variables, whose names depend on certain implementation language you chose. For Tcl arguments are available in "`$argv`". For QtScript they're in "`arguments`" array. To learn how to handle input arguments in certain language, read about the specific plugin that provides support for that language. Offical plugins are described at [Scripting languages plugins page](Official_plugins#scripting-languages-plugins "wikilink")).
+Arguments passed to function are available in the code as a variables, whose names depend on certain implementation language you chose. For Tcl arguments are available in "`$argv`". For JavaScript they're in "`arguments`" array. To learn how to handle input arguments in certain language, read about the specific plugin that provides support for that language. Official plugins are described at [Scripting languages plugins page](Official_plugins#scripting-languages-plugins "wikilink")).
 
 **Custom SQL functions created in SQLiteStudio exist only in context of SQLiteStudio. Functions are not persisted in database, it's just not how SQLite databases work. If you want to use some function in your own application, you have to register that function in SQLite from your application.**
 
@@ -584,10 +584,22 @@ To add/edit/delete user's custom collation sequence, open Collations editor: ![]
 
 Collation sequence is an algorithm definition that is used by SQLite to compare two values and find out if one is less/greater/equal to another. Collations can be used in several contexts by SQLite - for example table's column can be defined with a specific collation, which will affect how is sorting done for that column, how is grouping by that column done, etc. See [SQLite documentation](https://www.sqlite.org/datatype3.html#collation) for more details.
 
-Collation implementation is like writting [custom SQL function](User_Manual#custom-sql-functions "wikilink") implementation with 2 rules:
+**Function-based collation** implementation is like writing [custom SQL function](User_Manual#custom-sql-functions "wikilink") implementation with 2 rules:
 
 -   The collation function will always be provided with exactly 2 arguments - values to compare.
 -   The collation function has to return -1, 0, or 1, when first argument is less then, equal or greater than second argument.
+
+Example (JavaScript):
+```js
+return arguments[0].localeCompare(arguments[1], 'pl_PL');
+```
+
+**Extension-based collation** is implemented by an SQLite [extension](User_Manual#sqlite-extensions "wikilink"). You have only to provide its registration code.
+
+Example ([ICU extension](https://sqlite.org/src/dir/ext/icu)):
+```sql
+SELECT icu_load_collation('pl_PL', 'my_polski');
+```
 
 SQLite extensions
 -----------------
