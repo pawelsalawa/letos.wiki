@@ -300,4 +300,4 @@ Source code (Android Studio project) for the JAR file is available in subversion
 
     svn://sqlitestudio.pl/sqlitestudio-android/trunk
 
-Built jar file can be found in [DbAndroid](DbAndroid "wikilink") plugin's source code, which is available in common repository for whole SQLiteStudio project source code.
+Built jar file can be found in [DbAndroid](DbAndroid "wikilink") plugin's source code, which is available at https://github.com/pawelsalawa/sqlitestudio-android.
