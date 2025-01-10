@@ -296,8 +296,6 @@ Please contact us on [e-mail](mailto:support@salsoft.com.pl) or [forum](http://f
 JAR source code
 ---------------
 
-Source code (Android Studio project) for the JAR file is available in subversion repository:
+Source code (Android Studio project) for the JAR file is available in https://github.com/pawelsalawa/sqlitestudio-android repository.
 
-    svn://sqlitestudio.pl/sqlitestudio-android/trunk
-
-Built jar file can be found in [DbAndroid](DbAndroid "wikilink") plugin's source code, which is available at https://github.com/pawelsalawa/sqlitestudio-android.
+Built jar file can be fetched from SQLiteStudio application with DbAndroid plugin loaded. It's available in Tools menu - when it's picked, you will asked for the directory to which the jar file should be saved.
