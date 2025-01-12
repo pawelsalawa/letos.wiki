@@ -18,7 +18,6 @@ For example:
 
 For example:
 
-    /home/my_user/.config/sqlitestudio
     /home/my_user/.config/SalSoft/SQLiteStudio/sqlitestudio3
 
 ## MacOSX
