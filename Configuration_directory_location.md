@@ -33,3 +33,7 @@ For example:
 If - during start of SQLiteStudio - there is a directory called `sqlitestudio-cfg` in the same directory where SQLiteStudio executable is located, then SQLiteStudio will use `sqlitestudio-cfg` for storing configuration. It will create file at location:
 
     sqlitestudio-cfg/settings3
+
+Alternatively there is one more portable location - the `sqlitestudtio-cfg` directory in the directory from which you start the SQLiteStudio:
+
+    ./sqlitestudio-cfg/settings3
