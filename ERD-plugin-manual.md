@@ -1,5 +1,5 @@
 # Entity-Relation Diagram
-This plugin enables SQLiteStudio to visualize database schema as entities (tables) and relations (foreign keys). It also allows to edit the schema in the same (visual) manner.
+This plugin, introduced in SQLiteStudio 4.0.0, enables the application to visualize database schema as entities (tables) and relations (foreign keys). It also allows to edit the schema in the same (visual) manner.
 
 <img width="756" height="542" alt="image" src="https://github.com/user-attachments/assets/1d8a9a91-0d7a-42bf-a70e-7043234e7ff0" />
 
