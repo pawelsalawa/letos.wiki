@@ -1,0 +1,1 @@
+Template for ERD plugin help page.
