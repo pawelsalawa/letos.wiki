@@ -13,7 +13,6 @@ If you don't have button with this icon on your toolbar, check if you have the E
 
 - Hold the spacebar and drag with the mouse to scroll the diagram freely without selecting any items.
 - Use mouse wheel to zoom in and out.
-- Help yourself with auto-arranging of newly open database, so it makes more sense: <img width="71" height="36" alt="image" src="https://github.com/user-attachments/assets/0298ae03-3203-456a-a11a-83582513c8e2" />
 - Your custom arrangement of entities will be saved and restored upon next time you use ERD editor on the same database.
 - Select entity (table) or relation (foreign key) line to edit its properties in the (right) side panel.
 - Use `Ctrl+F` to search for an entity by its name or the name of its column.
