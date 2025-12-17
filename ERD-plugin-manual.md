@@ -28,3 +28,4 @@ If you don't have button with this icon on your toolbar, check if you have the E
 - If you modify database schema outside of the ERD editor, while there are changes pending for commit, the commit action will fail if external changes turn out to be incompatible.
 - Committing pending changes is an atomic action - it either succeeds or fails entirely.
 - You can review pending changes by clicking on the pending changes counter (next to Commit & Rollback buttons on the toolbar).
+- Use `Delete` key to delete selected entitites (`DROP` tables) or relations (`ALTER` tables).
