@@ -26,3 +26,5 @@ If you don't have button with this icon on your toolbar, check if you have the E
 - Use `F5` to abandon pending changes and reload schema from current database state (you will be asked to confirm if there are any uncommited changes pending).
 - Double click on relation line (foreign key line) to change its destination in a visual manner.
 - If you modify database schema outside of the ERD editor, while there are changes pending for commit, the commit action will fail if external changes turn out to be incompatible.
+- Committing pending changes is an atomic action - it either succeeds or fails entirely.
+- You can review pending changes by clicking on the pending changes counter (next to Commit & Rollback buttons on the toolbar).
