@@ -25,3 +25,4 @@ If you don't have button with this icon on your toolbar, check if you have the E
 - Use keys `Ctrl+1`, `Ctrl+2` and `Ctrl+3` (`Cmd+...` on MacOSX) to toggle between three modes of foreign key lines (straight, curved, square).
 - Use `F5` to abandon pending changes and reload schema from current database state (you will be asked to confirm if there are any uncommited changes pending).
 - Double click on relation line (foreign key line) to change its destination in a visual manner.
+- If you modify database schema outside of the ERD editor, while there are changes pending for commit, the commit action may fail if eternal changes turn out to be incompatible.
