@@ -15,6 +15,7 @@ If you don't have button with this icon on your toolbar, check if you have the E
 - Use mouse wheel to zoom in and out.
 - Your custom arrangement of entities will be saved and restored upon next time you use ERD editor on the same database.
 - Select entity (table) or relation (foreign key) line to edit its properties in the (right) side panel.
+- Use `Delete` key to delete selected entitites (`DROP` tables) or relations (`ALTER` tables).
 - Use `Ctrl+F` (`Cmd+F` on MacOSX) to search for an entity by its name or the name of its column.
 - Deselect entity (or click Commit on side panel toolbar) to apply the side panel modifications to the diagram.
 - Press `Esc` key (or click Rollback on side panel toolbar) to abort the side panel modifications to the diagram.
@@ -28,4 +29,3 @@ If you don't have button with this icon on your toolbar, check if you have the E
 - If you modify database schema outside of the ERD editor, while there are changes pending for commit, the commit action will fail if external changes turn out to be incompatible.
 - Committing pending changes is an atomic action - it either succeeds or fails entirely.
 - You can review pending changes by clicking on the pending changes counter (next to Commit & Rollback buttons on the toolbar).
-- Use `Delete` key to delete selected entitites (`DROP` tables) or relations (`ALTER` tables).
