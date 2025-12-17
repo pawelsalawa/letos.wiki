@@ -19,7 +19,7 @@ If you don't have button with this icon on your toolbar, check if you have the E
 - Use `Ctrl+F` (`Cmd+F` on MacOSX) to search for an entity by its name or the name of its column.
 - Deselect entity (or click Commit on side panel toolbar) to apply the side panel modifications to the diagram.
 - Press `Esc` key (or click Rollback on side panel toolbar) to abort the side panel modifications to the diagram.
-- Ultimately all changes to the diagram remain pending until you commit or roll them back using the toolbar buttons in the top-left corner of the diagram.
+- **Ultimately all changes to the diagram remain pending until you commit or roll them back** using the toolbar buttons in the top-left corner of the diagram.
 
 <img width="748" height="98" alt="image" src="https://github.com/user-attachments/assets/8839e35e-bded-4f6c-a439-881cc34beb44" />
 
