@@ -11,21 +11,30 @@ If you don't have button with this icon on your toolbar, check if you have the E
 
 # Usage
 
-- Hold the spacebar and drag with the mouse to scroll the diagram freely without selecting any items.
-- Use mouse wheel to zoom in and out.
-- Your custom arrangement of entities will be saved and restored upon next time you use ERD editor on the same database.
-- Select entity (table) or relation (foreign key) line to edit its properties in the (right) side panel.
-- Use `Delete` key to delete selected entitites (`DROP` tables) or relations (`ALTER` tables).
-- Use `Ctrl+F` (`Cmd+F` on MacOSX) to search for an entity by its name or the name of its column.
-- Deselect entity (or click Commit on side panel toolbar) to apply the side panel modifications to the diagram.
-- Press `Esc` key (or click Rollback on side panel toolbar) to abort the side panel modifications to the diagram.
-- **Ultimately all changes to the diagram remain pending until you commit or roll them back** using the toolbar buttons in the top-left corner of the diagram.
+### Navigating and editing the diagram
+- Hold the Spacebar and drag with the mouse to pan the diagram freely without selecting any items.
+- Use the mouse wheel to zoom in and out.
+- Select an entity (table) or a relation (foreign key) line to edit its properties in the right-side panel.
+- Deselect the entity (or click Commit in the side panel toolbar) to apply the side panel changes to the diagram.
+- Press Esc (or click Rollback in the side panel toolbar) to discard the side panel changes.
+- Press the Delete key to remove selected entities (DROP TABLE) or relations (ALTER TABLE).
+- To create a relation between entities, click the middle mouse button on the entity fields you want to connect, or click Add Relation button on toolbar to create a relation with left mouse button.
+- Double-click a relation (foreign key) line to visually change its destination.
+- Use Ctrl+F (Cmd+F on macOS) to search for an entity by its name or by a column name.
+- Press F5 to discard all pending changes and reload the schema from the current database state. You will be asked for confirmation if there are uncommitted changes.
+
+### Applying or discarding changes
+- Use Ctrl+Z (Cmd+Z on macOS) to undo the last change in the diagram.
+- Use Ctrl+Shift+Z or Ctrl+Y (Cmd+Shift+Z on macOS) to redo previously undone changes.
+- You can review all pending changes by clicking the pending changes counter next to the Commit and Rollback buttons on the toolbar.
+- Committing pending changes is an atomic operation — it either succeeds completely or fails without applying any changes.
+- **All diagram changes remain pending until you explicitly commit or roll them back** using the toolbar buttons in the top-left corner of the diagram.
 
 <img width="748" height="98" alt="image" src="https://github.com/user-attachments/assets/8839e35e-bded-4f6c-a439-881cc34beb44" />
 
-- Use keys `Ctrl+1`, `Ctrl+2` and `Ctrl+3` (`Cmd+...` on MacOSX) to toggle between three modes of foreign key lines (straight, curved, square).
-- Use `F5` to abandon pending changes and reload schema from current database state (you will be asked to confirm if there are any uncommited changes pending).
-- Double click on relation line (foreign key line) to change its destination in a visual manner.
-- If you modify database schema outside of the ERD editor, while there are changes pending for commit, the commit action will fail if external changes turn out to be incompatible.
-- Committing pending changes is an atomic action - it either succeeds or fails entirely.
-- You can review pending changes by clicking on the pending changes counter (next to Commit & Rollback buttons on the toolbar).
+- If the database schema is modified outside of the ERD editor while changes are pending, the commit operation may fail if the external changes are incompatible.
+
+### Other operations
+- Use Ctrl+1, Ctrl+2, and Ctrl+3 (Cmd+… on macOS) to switch between the three foreign key line styles: straight, curved, and orthogonal.
+- Your custom arrangement of entities is automatically saved and restored the next time you open the ERD editor for the same database.
+
