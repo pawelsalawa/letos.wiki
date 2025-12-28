@@ -9,6 +9,13 @@ To open ERD editor for certain database, have a database (or any object inside t
 
 If you don't have button with this icon on your toolbar, check if you have the ERD plugin loaded into SQLiteStudio (go to Configuration window, then to Plugins section).
 
+### ERD? This is not ERD! How dare you?!
+
+This editor is not a full-fledged ERD editor in the strict sense.
+A complete ERD typically includes additional semantic information, such as relationship cardinality (one-to-one, one-to-many), optionality, and other modeling details.
+
+Here, the diagram provides a simplified, ERD-like view focused on practical schema editing: defining tables and managing relationships (foreign keys) between them in a visual way.
+
 # Usage
 
 ### Navigating and editing the diagram
