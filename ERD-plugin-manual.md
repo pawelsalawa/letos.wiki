@@ -14,6 +14,9 @@ If you don't have button with this icon on your toolbar, check if you have the E
 ### Navigating and editing the diagram
 - Hold the Spacebar and drag with the mouse to pan the diagram freely without selecting any items.
 - Use the mouse wheel to zoom in and out.
+- Press T (or use the toolbar button) and click on the diagram to create a new table at the selected position.
+- Press F (or use the toolbar button) and drag a line from one column to another to create a foreign key relationship.
+- Press Esc or click the right mouse button to cancel table creation or abort foreign key dragging.
 - Select a table or a foreign key line to edit its properties in the right-side panel.
 - Deselect the table (or click Commit in the side panel toolbar) to apply the side panel changes to the diagram.
 - Press Esc (or click Rollback in the side panel toolbar) to discard the side panel changes.
