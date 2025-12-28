@@ -14,19 +14,20 @@ If you don't have button with this icon on your toolbar, check if you have the E
 ### Navigating and editing the diagram
 - Hold the Spacebar and drag with the mouse to pan the diagram freely without selecting any items.
 - Use the mouse wheel to zoom in and out.
-- Select an entity (table) or a relation (foreign key) line to edit its properties in the right-side panel.
-- Deselect the entity (or click Commit in the side panel toolbar) to apply the side panel changes to the diagram.
+- Select a table or a foreign key line to edit its properties in the right-side panel.
+- Deselect the table (or click Commit in the side panel toolbar) to apply the side panel changes to the diagram.
 - Press Esc (or click Rollback in the side panel toolbar) to discard the side panel changes.
-- Press the Delete key to remove selected entities (DROP TABLE) or relations (ALTER TABLE).
-- To create a relation between entities, click the middle mouse button on the entity fields you want to connect, or click Add Relation button on toolbar to create a relation with left mouse button.
-- Double-click a relation (foreign key) line to visually change its destination.
-- Use Ctrl+F (Cmd+F on macOS) to search for an entity by its name or by a column name.
+- Press the Delete key to remove selected tables (DROP TABLE) or relations (ALTER TABLE).
+- To create a relation between tables, click the middle mouse button on the table columns you want to connect, or click Add a Foreign Key button on toolbar to create a relation with left mouse button.
+- Double-click a foreign key line to visually change its destination.
+- Use Ctrl+F (Cmd+F on macOS) to search for a table by its name or by a column name.
 - Press F5 to discard all pending changes and reload the schema from the current database state. You will be asked for confirmation if there are uncommitted changes.
 
 ### Applying or discarding changes
 - Use Ctrl+Z (Cmd+Z on macOS) to undo the last change in the diagram.
 - Use Ctrl+Shift+Z or Ctrl+Y (Cmd+Shift+Z on macOS) to redo previously undone changes.
 - You can review all pending changes by clicking the pending changes counter next to the Commit and Rollback buttons on the toolbar.
+- In the Pending Changes review dialog you can use "Show effective changes only" option to see actual changes that will be committed to the database (redundant or mutually cancelling steps are merged or removed from the list). If that option is disabled you will see a full undo/redo list.
 - Committing pending changes is an atomic operation — it either succeeds completely or fails without applying any changes.
 - **All diagram changes remain pending until you explicitly commit or roll them back** using the toolbar buttons in the top-left corner of the diagram.
 
@@ -36,5 +37,5 @@ If you don't have button with this icon on your toolbar, check if you have the E
 
 ### Other operations
 - Use Ctrl+1, Ctrl+2, and Ctrl+3 (Cmd+… on macOS) to switch between the three foreign key line styles: straight, curved, and orthogonal.
-- Your custom arrangement of entities is automatically saved and restored the next time you open the ERD editor for the same database.
+- Your custom arrangement of tables is automatically saved and restored the next time you open the ERD editor for the same database.
 
