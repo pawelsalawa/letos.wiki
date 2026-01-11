@@ -34,7 +34,7 @@ Here, the diagram provides a simplified, ERD-like view focused on practical sche
 
 ### Applying or discarding changes
 - Use `Ctrl+Z` (`Cmd+Z` on macOS) to undo the last change in the diagram.
-- Use `Ctrl+Shift+Z` or `Ctrl+Y` (`Cmd+Shift+Z` on macOS) to redo previously undone changes.
+- Use `Ctrl+Shift+Z` or `Ctrl+Y` (only on Windows) or `Cmd+Shift+Z` (on macOS) to redo previously undone changes.
 - You can review all pending changes by clicking the pending changes counter next to the Commit and Rollback buttons on the toolbar.
 - In the Pending Changes review dialog you can use "Show effective changes only" option to see actual changes that will be committed to the database (redundant or mutually cancelling steps are merged or removed from the list). If that option is disabled you will see a full undo/redo list.
 - Committing pending changes is an atomic operation — it either succeeds completely or fails without applying any changes.
