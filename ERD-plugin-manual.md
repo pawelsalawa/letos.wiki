@@ -29,6 +29,7 @@ Here, the diagram provides a simplified, ERD-like view focused on practical sche
 - Press `Esc` (or click Rollback in the side panel toolbar) to discard the side panel changes.
 - Press the `Delete` key to remove selected tables (DROP TABLE) or relations (ALTER TABLE).
 - Double-click a foreign key line to visually change its destination.
+- `Alt+Drag` a table to quickly create a copy of that table.
 - Use `Ctrl+F` (`Cmd+F` on macOS) to search for a table by its name or by a column name.
 - Press `F5` to discard all pending changes and reload the schema from the current database state. You will be asked for confirmation if there are uncommitted changes.
 
