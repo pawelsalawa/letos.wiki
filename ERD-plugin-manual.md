@@ -40,6 +40,8 @@ Here, the diagram provides a simplified, ERD-like view focused on practical sche
 
 <img width="748" height="98" alt="image" src="https://github.com/user-attachments/assets/8839e35e-bded-4f6c-a439-881cc34beb44" />
 
+- The `Revert` button on the toolbar reverts the diagram to its initial state while preserving the undo/redo history, allowing all reverted changes to be restored using redo.
+- The `Reload Schema` button discards all uncommitted changes, clears the undo/redo history, and reloads the schema from the database, updating it to reflect any changes made outside the ERD editor.
 - Use `Ctrl+Z` (`Cmd+Z` on macOS) to undo the last change in the diagram.
 - Use `Ctrl+Shift+Z` or `Ctrl+Y` (only on Windows) or `Cmd+Shift+Z` (on macOS) to redo previously undone changes.
 - You can review all pending changes by clicking the pending changes counter next to the Commit and Rollback buttons on the toolbar.
