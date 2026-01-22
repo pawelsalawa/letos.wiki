@@ -19,7 +19,7 @@ Here, the diagram provides a simplified, ERD-like view focused on practical sche
 # Usage
 
 ### Navigating and editing the diagram
-- Hold the `Spacebar` and drag with the mouse to pan the diagram freely without selecting any items.
+- Hold the Spacebar and drag with the mouse to pan the diagram without selecting items. This behavior can be configured so that holding the Spacebar alone is sufficient.
 - Use the `mouse wheel` to zoom in and out.
 - Press `T` or use the toolbar button, then click on the diagram to create a new table at the selected position. While in this mode, hold `Shift` while clicking to continue creating multiple tables.
 - Press `F` or use the toolbar button, or click the `middle mouse button` on a table column and then click on another column to create a foreign key relationship.
