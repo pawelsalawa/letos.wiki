@@ -36,7 +36,7 @@ Here, the diagram provides a simplified, ERD-like view focused on practical sche
 - Press `F5` to discard all pending changes and reload the schema from the current database state. You will be asked for confirmation if there are uncommitted changes.
 
 ### Applying or discarding changes
-- **All diagram changes remain pending until you explicitly commit or roll them back** using the toolbar buttons in the top-left corner of the diagram.
+- **All diagram changes remain pending until you explicitly commit or revert them** using the toolbar buttons in the top-left corner of the diagram.
 
 <img width="748" height="98" alt="image" src="https://github.com/user-attachments/assets/8839e35e-bded-4f6c-a439-881cc34beb44" />
 
@@ -44,7 +44,7 @@ Here, the diagram provides a simplified, ERD-like view focused on practical sche
 - The `Reload Schema` button discards all uncommitted changes, clears the undo/redo history, and reloads the schema from the database, updating it to reflect any changes made outside the ERD editor.
 - Use `Ctrl+Z` (`Cmd+Z` on macOS) to undo the last change in the diagram.
 - Use `Ctrl+Shift+Z` or `Ctrl+Y` (only on Windows) or `Cmd+Shift+Z` (on macOS) to redo previously undone changes.
-- You can review all pending changes by clicking the pending changes counter next to the Commit and Rollback buttons on the toolbar.
+- You can review all pending changes by clicking the pending changes counter next to the Commit and Revert buttons on the toolbar.
 - In the Pending Changes review dialog you can use "Show effective changes only" option to see actual changes that will be committed to the database (redundant or mutually cancelling steps are merged or removed from the list). If that option is disabled you will see a full undo/redo list.
 - Committing pending changes is an atomic operation — it either succeeds completely or fails without applying any changes.
 - If the database schema is modified outside of the ERD editor while changes are pending, the commit operation may fail if the external changes are incompatible.
