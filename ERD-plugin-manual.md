@@ -50,4 +50,4 @@ Here, the diagram provides a simplified, ERD-like view focused on practical sche
 ### Other operations
 - Use `Ctrl+1`, `Ctrl+2`, and `Ctrl+3` (Cmd+… on macOS) to switch between the three foreign key line styles: straight, curved, and orthogonal.
 - Your custom arrangement of tables is automatically saved and restored the next time you open the ERD editor for the same database.
-
+- You can assign a custom color to the selected table(s) using the toolbar or context menu color picker.
