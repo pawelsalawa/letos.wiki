@@ -28,7 +28,9 @@ Here, the diagram provides a simplified, ERD-like view focused on practical sche
 - Deselect the table (or click Commit in the side panel toolbar) to apply the side panel changes to the diagram.
 - Press `Esc` (or click Rollback in the side panel toolbar) to discard the side panel changes.
 - Press the `Delete` key to remove selected tables (DROP TABLE) or relations (ALTER TABLE).
-- Double-click a foreign key line to visually change its destination.
+- `Double-Click` on a table name or column to edit the name inline.
+- `Shift-Double-Click` on a column to open the Column Dialog to edit datatype and constraints.
+- `Double-Click` a foreign key line to visually change its destination.
 - `Alt+Click` and drag a table to create a copy and move it.
 - Use `Ctrl+F` (`Cmd+F` on macOS) to search for a table by its name or by a column name.
 - Press `F5` to discard all pending changes and reload the schema from the current database state. You will be asked for confirmation if there are uncommitted changes.
