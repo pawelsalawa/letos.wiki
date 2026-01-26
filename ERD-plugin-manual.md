@@ -29,7 +29,7 @@ Here, the diagram provides a simplified, ERD-like view focused on practical sche
 - Press `Esc` (or click Rollback in the side panel toolbar) to discard the side panel changes.
 - Press the `Delete` key to remove selected tables (DROP TABLE) or relations (ALTER TABLE).
 - `Double-Click` on a table name or column to edit the name inline.
-- `Shift-Double-Click` on a column to open the Column Dialog to edit datatype and constraints.
+- `Shift-Double-Click` on a column to edit column details (datatype, constraints).
 - `Double-Click` a foreign key line to visually change its destination.
 - `Alt+Click` and drag a table to create a copy and move it.
 - Use `Ctrl+F` (`Cmd+F` on macOS) to search for a table by its name or by a column name.
