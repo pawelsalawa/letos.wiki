@@ -3,8 +3,36 @@ In case of problems
 
 **You can always ask for help at [discussions](https://github.com/pawelsalawa/sqlitestudio/discussions).**
 
-Automatic compilation (recommended)
-===================================
+# Modern instructions (version 4.0.0 onwards)
+
+Assuming `$QT_DIR` points to directory, which has `$QT_DIR/lib` subdirectory with all Qt `*.so` files, here's how you compile the code:
+
+```
+mkdir /tmp/build
+
+mkdir /tmp/build/app && cd /tmp/build/app
+cmake path/to/sourcecode/SQLiteStudio3 -DCMAKE_PREFIX_PATH=$QT_DIR -DCMAKE_INSTALL_PREFIX=/tmp/build/install
+make
+make install
+
+mkdir /tmp/build/plugins && cd /tmp/build/plugins
+cmake path/to/sourcecode/Plugins -DCMAKE_PREFIX_PATH=$QT_DIR -DCMAKE_INSTALL_PREFIX=/tmp/build/install
+make
+make install
+```
+
+### Available CMake options
+
+These are some notable options (used for official builds):
+- `-DWITH_PORTABLE=1` (both cmake projects)
+- `-DWITH_UPDATER=1` (core app only)
+- `-DWITH_DYNAMIC_PYTHON=1` (plugins only)
+
+For full list of options use `cmake -LH` against respective project (`SQLiteStudio3` or `Plugins`)
+
+# Legacy instruction (pre-4.0.0)
+
+## Automatic compilation (recommended)
 
 -   You will need all the dependencies as described at [what you need](#what-you-need "wikilink"), below.
 -   Then you need to download source code, as described at [downloading source code](#downloading-source-code "wikilink")
