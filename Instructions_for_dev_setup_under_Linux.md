@@ -12,7 +12,6 @@ As of version 4.0.0, the project has migrated to CMake.
       - [x] `WITH_GUI`
       - [x] `WITH_UPDATER`
       - [x] `WITH_TESTS`
-   - then add 1 extra build step: `cmake --install .`
    - switch to "Running settings" tab and there:
       - add `SQLITESTUDIO_PLUGINS` environment variable to some **plugins installation directory**, which you will define below (in Plugins project)
 4. For `Plugins` project you need to:
