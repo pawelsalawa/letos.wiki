@@ -1,4 +1,4 @@
-## Modern setup for CMake
+## Modern setup for CMake in QtCreator
 As of version 4.0.0, the project has migrated to CMake.
 
 1. From the source code tree, you need to open 2 projects in QtCreater:
