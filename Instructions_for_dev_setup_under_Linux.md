@@ -5,25 +5,25 @@ As of version 4.0.0, the project has migrated to CMake.
    - `SQLiteStudio3/CMakeLists.txt`
    - `Plugins/CMakeLists.txt`
 2. Go to "Projects" page in QtCreator to configure building:
-   - For `SQLiteStudio3` project you need to:
-      - go through available CMake options for the project and enable at least following:
-         - [x] `WITH_PORTABLE`
-         - [x] `WITH_CLI`
-         - [x] `WITH_GUI`
-         - [x] `WITH_UPDATER`
-         - [x] `WITH_TESTS`
-      - ...then modify `CMAKE_INSTALL_PREFIX` option have some **desired installation dir**, where both app binaries and plugin binaries will be stored
-      - then add 1 extra build step: `cmake --install .`
-      - switch to "Running settings" tab and there:
-         - add new config, using "custom executable" and point to your `desired installation dir/sqlitestudio`
-         - expand "environment" panel, find `LD_LIBRARY_PATH` and add **desired installation dir** to it and also **Qt's lib dir**.
-   - For `Plugins` project you need to:
-      - go through available CMake options for the project and enable at least following:
-         - [x] `WITH_ALL_PLUGINS`
-         - [x] `WITH_DYNAMIC_PYTHON`
-         - [x] `WITH_PORTABLE`
-      - ...then modify `CMAKE_INSTALL_PREFIX` option have some **desired installation dir**, where both app binaries and plugin binaries 
-      - then add 1 extra build step: `cmake --install .`
+3. For `SQLiteStudio3` project you need to:
+   - go through available CMake options for the project and enable at least following:
+      - [x] `WITH_PORTABLE`
+      - [x] `WITH_CLI`
+      - [x] `WITH_GUI`
+      - [x] `WITH_UPDATER`
+      - [x] `WITH_TESTS`
+   - ...then modify `CMAKE_INSTALL_PREFIX` option have some **desired installation dir**, where both app binaries and plugin binaries will be stored
+   - then add 1 extra build step: `cmake --install .`
+   - switch to "Running settings" tab and there:
+      - add new config, using "custom executable" and point to your `desired installation dir/sqlitestudio`
+      - expand "environment" panel, find `LD_LIBRARY_PATH` and add **desired installation dir** to it and also **Qt's lib dir**.
+4. For `Plugins` project you need to:
+   - go through available CMake options for the project and enable at least following:
+      - [x] `WITH_ALL_PLUGINS`
+      - [x] `WITH_DYNAMIC_PYTHON`
+      - [x] `WITH_PORTABLE`
+   - ...then modify `CMAKE_INSTALL_PREFIX` option have some **desired installation dir**, where both app binaries and plugin binaries 
+   - then add 1 extra build step: `cmake --install .`
 
 ## Legacy setup for QMake (pre-4.0.0)
 
