@@ -5,7 +5,7 @@ In case of problems
 
 # Modern instructions (version 4.0.0 onwards)
 
-Assuming `$QT_DIR` points to directory, which has `$QT_DIR/lib` subdirectory with all Qt `*.so` files, here's how you compile the code:
+Assuming `$QT_DIR` points to directory, which has `$QT_DIR/cmake` subdirectory with all Qt `*.cmake` files, here's how you compile the code:
 
 ```
 mkdir /tmp/build
