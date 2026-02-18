@@ -14,7 +14,7 @@ As of version 4.0.0, the project has migrated to CMake.
       - [x] `WITH_TESTS`
    - switch to "Running settings" tab and there:
       - add `SQLITESTUDIO_PLUGINS` environment variable to some **plugins installation directory**, which you will define below (in Plugins project)
-4. For `Plugins` project you need to:
+4. For "Plugins" project you need to:
    - go through available CMake options for the project and enable at least following:
       - [x] `WITH_ALL_PLUGINS`
       - [x] `WITH_DYNAMIC_PYTHON`
