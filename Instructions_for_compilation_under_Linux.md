@@ -21,6 +21,8 @@ make
 make install
 ```
 
+Of course you can skip `-DCMAKE_INSTALL_PREFIX` to install the app in your system's default paths.
+
 ### Available CMake options
 
 These are some notable options (used for official builds):
