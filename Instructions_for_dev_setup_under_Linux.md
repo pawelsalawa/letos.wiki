@@ -1,7 +1,7 @@
 ## Modern setup for CMake in QtCreator
 As of version 4.0.0, the project has migrated to CMake.
 
-1. From the source code tree, you need to open 2 projects in QtCreater:
+1. From the source code tree, you need to open 2 projects in QtCreator:
    - `SQLiteStudio3/CMakeLists.txt`
    - `Plugins/CMakeLists.txt`
 2. Go to "Projects" page in QtCreator to configure building:
@@ -12,14 +12,16 @@ As of version 4.0.0, the project has migrated to CMake.
       - [x] `WITH_GUI`
       - [x] `WITH_UPDATER`
       - [x] `WITH_TESTS`
+   - Update `CMAKE_INSTALL_PREFIX` to desired location
    - switch to "Running settings" tab and there:
-      - add `SQLITESTUDIO_PLUGINS` environment variable to some **plugins installation directory**, which you will define below (in Plugins project)
+      - add `SQLITESTUDIO_PLUGINS` environment variable to `CMAKE_INSTALL_PREFIX/plugins` (replace the `CMAKE_INSTALL_PREFIX` according to value defined above of course)
 4. For "Plugins" project you need to:
    - go through available CMake options for the project and enable at least following:
       - [x] `WITH_ALL_PLUGINS`
       - [x] `WITH_DYNAMIC_PYTHON`
       - [x] `WITH_PORTABLE`
-   - ...then modify `CMAKE_INSTALL_PREFIX` option have some **plugins installation directory**, where all plugin binaries will be installed after every build, so your running application can load them all
+   - Update `CMAKE_INSTALL_PREFIX` to same location as for "SQLiteStudio3" project
+after every build, so your running application can load them all
    - then add 1 extra build step: `cmake --install .`
 
 ## Legacy setup for QMake (pre-4.0.0)
