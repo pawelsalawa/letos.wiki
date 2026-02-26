@@ -31,8 +31,7 @@ These are some notable options (used for official builds):
 For full list of options use `cmake -LH` against respective project (`SQLiteStudio3` or `Plugins`)
 
 ### For Qt-provided binaries
-This is for case you want to build againts a non-default Qt (not the one from your Linux).
-Assuming `$QT_DIR` points to directory, which has `$QT_DIR/cmake` subdirectory with all Qt `*.cmake` files, just add: `-DCMAKE_PREFIX_PATH=$QT_DIR` to both `cmake` calls.
+If you want to build againts a non-default Qt (not the one from your Linux), then assuming `$QT_DIR` points to directory, which has `$QT_DIR/cmake` subdirectory with all Qt `*.cmake` files, just add: `-DCMAKE_PREFIX_PATH=$QT_DIR` to both `cmake` calls.
 
 # Legacy instruction (pre-4.0.0)
 
