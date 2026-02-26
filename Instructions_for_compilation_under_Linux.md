@@ -34,6 +34,9 @@ For full list of options use `cmake -LH` against respective project (`SQLiteStud
 
 # Legacy instruction (pre-4.0.0)
 
+<details>
+<summary>Click to expand</summary>
+
 ## Automatic compilation (recommended)
 
 -   You will need all the dependencies as described at [what you need](#what-you-need "wikilink"), below.
@@ -355,3 +358,4 @@ I get errors from compilator/linker
 1.  Make sure you have required version of Qt (see dependencies at the begining of this document).
 2.  Make sure that you used `qmake` from the correct Qt installation.
 3.  If the error is about sqlite symbol, see if you have sqlite header and library available to the compiler and if the sqlite is in required version (see dependencies at the begining of this document).
+</details>
