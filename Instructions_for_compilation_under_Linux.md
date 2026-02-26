@@ -5,6 +5,26 @@ In case of problems
 
 # Modern instructions (version 4.0.0 onwards)
 
+## If you use your Linux distribution-provided Qt binaries
+
+```
+mkdir /tmp/build
+
+mkdir /tmp/build/app && cd /tmp/build/app
+cmake path/to/sourcecode/SQLiteStudio3
+make
+make install
+
+mkdir /tmp/build/plugins && cd /tmp/build/plugins
+cmake path/to/sourcecode/Plugins
+make
+make install
+```
+
+You can use `-DCMAKE_INSTALL_PREFIX=/tmp/build/install` for both `cmake` calls to install all files into that directory.
+
+## If you use Qt-provided binaries
+
 Assuming `$QT_DIR` points to directory, which has `$QT_DIR/cmake` subdirectory with all Qt `*.cmake` files, here's how you compile the code:
 
 ```
