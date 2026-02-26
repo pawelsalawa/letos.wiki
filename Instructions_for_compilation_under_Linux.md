@@ -41,7 +41,7 @@ make
 make install
 ```
 
-Of course you can skip `-DCMAKE_INSTALL_PREFIX` to install the app in your system's default paths.
+You can use `-DCMAKE_INSTALL_PREFIX=/tmp/build/install` for both `cmake` calls to install all files into that directory.
 
 ### Available CMake options
 
