@@ -26,6 +26,9 @@ after every build, so your running application can load them all
 
 ## Legacy setup for QMake (pre-4.0.0)
 
+<details>
+<summary>Click to expand</summary>
+
 ### Initial project configuration in QtCreator
 
 Let's assume that you have "SQLiteStudio3" project placed in `/home/user/projects/sqlitestudio`.
@@ -73,3 +76,4 @@ The number reflects number of CPU cores that will be used.
     "DEFINES += tests"
 
 After QtCreator refreshes new project settings (after couple of seconds) you should see unit tests as a Run targets.
+</details>
