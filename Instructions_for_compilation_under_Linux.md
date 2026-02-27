@@ -10,20 +10,19 @@ mkdir /tmp/build
 
 mkdir /tmp/build/app && cd /tmp/build/app
 cmake path/to/sourcecode/SQLiteStudio3
-make
-make install
+cmake --build .
+cmake --install .
 
 mkdir /tmp/build/plugins && cd /tmp/build/plugins
 cmake path/to/sourcecode/Plugins
-make
-make install
+cmake --build .
+cmake --install .
 ```
-
-You can use `-DCMAKE_INSTALL_PREFIX=/tmp/build/install` for both `cmake` calls to install all files into that directory.
 
 ### Available CMake options
 
-These are some notable options (used for official builds):
+These are some notable options (used for official builds) that you can pass to the initial `cmake` call (the one where you pass path to `SQLiteStudio3` or `Plugins` directory):
+- `-DCMAKE_INSTALL_PREFIX=/your/desired/installation/path` (both cmake projects)
 - `-DWITH_PORTABLE=1` (both cmake projects)
 - `-DWITH_UPDATER=1` (core app only)
 - `-DWITH_ALL_PLUGINS=1` (plugins only)
