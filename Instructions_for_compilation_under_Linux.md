@@ -7,13 +7,15 @@ In case of problems
 
 ```
 mkdir /tmp/build
+mkdir /tmp/build/app
+mkdir /tmp/build/plugins
 
-mkdir /tmp/build/app && cd /tmp/build/app
+cd /tmp/build/app
 cmake path/to/sourcecode/SQLiteStudio3
 cmake --build .
 cmake --install .
 
-mkdir /tmp/build/plugins && cd /tmp/build/plugins
+cd /tmp/build/plugins
 cmake path/to/sourcecode/Plugins
 cmake --build .
 cmake --install .
