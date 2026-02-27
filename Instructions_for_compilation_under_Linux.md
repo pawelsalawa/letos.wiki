@@ -26,6 +26,7 @@ You can use `-DCMAKE_INSTALL_PREFIX=/tmp/build/install` for both `cmake` calls t
 These are some notable options (used for official builds):
 - `-DWITH_PORTABLE=1` (both cmake projects)
 - `-DWITH_UPDATER=1` (core app only)
+- `-DWITH_ALL_PLUGINS=1` (plugins only)
 - `-DWITH_DYNAMIC_PYTHON=1` (plugins only)
 
 For full list of options use `cmake -LH` against respective project (`SQLiteStudio3` or `Plugins`)
