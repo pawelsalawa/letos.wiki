@@ -1,3 +1,36 @@
+## Modern setup for CMake in QtCreator
+As of version 4.0.0, the project has migrated to CMake.
+
+1. From the source code tree, you need to open 2 projects in QtCreator:
+   - `SQLiteStudio3/CMakeLists.txt`
+   - `Plugins/CMakeLists.txt`
+2. Go to "Projects" page in QtCreator to configure building:
+3. For `SQLiteStudio3` project you need to:
+   - go through available CMake options for the project and enable at least following:
+      - [x] `WITH_CLI`
+      - [x] `WITH_GUI`
+      - [x] `WITH_UPDATER`
+      - [x] `WITH_TESTS`
+   - Do **NOT** select the portable option (it's useful for the release build, not the dev environment and it changes RPATHs):
+      - [ ] `WITH_PORTABLE`
+   - Switch to "Running settings" tab and there:
+      - Add `SQLITESTUDIO_PLUGINS` environment variable to building directory configured for the "Plugins" project (described in point 4).
+      - Make sure that `DYLD_LIBRARY_PATH` points to:
+          - `coreSQLiteStudio` directory that is inside your configured building directory, for example '$HOME/projects/sqlitestudio/output/build/coreSQLiteStudio'
+          - `guiSQLiteStudio` directory that is inside your configured building directory
+      - Make sure that `DYLD_FRAMEWORK_PATH` points to Qt's `lib` subdirectory, for example `$HOME/Qt/6.5.3/macos/lib`
+4. For "Plugins" project you need to:
+   - Go through available CMake options for the project and enable at least following:
+      - [x] `WITH_ALL_PLUGINS`
+      - [x] `WITH_DYNAMIC_PYTHON`
+   - Do **NOT** select the portable option:
+      - [ ] `WITH_PORTABLE`
+
+## Legacy setup for QMake (pre-4.0.0)
+
+<details>
+<summary>Click to expand</summary>
+
 ### Initial project configuration in QtCreator
 
 Let's assume that you have "SQLiteStudio3" project placed in `/home/user/projects/sqlitestudio`.
@@ -49,3 +82,4 @@ The number reflects number of CPU cores that will be used.
     "DEFINES += tests"
 
 After QtCreator refreshes new project settings (after couple of seconds) you should see unit tests as a Run targets.
+</details>
