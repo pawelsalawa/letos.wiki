@@ -13,6 +13,8 @@ As of version 4.0.0, the project has migrated to CMake.
       - [x] `WITH_TESTS`
    - Do **NOT** select the portable option (it's useful for the release build, not the dev environment and it changes RPATHs):
       - [ ] `WITH_PORTABLE`
+   - Set `CMAKE_INSTALL_PREFIX` to some writable directory
+   - Add installation step to install the app (it won't run that installed path, but installation path is common with "Plugins" and allows linking to `libcoreSQLiteStudio.dylib` etc for the "Plugins" project)
    - Switch to "Running settings" tab and there:
       - Add `SQLITESTUDIO_PLUGINS` environment variable to building directory configured for the "Plugins" project (described in point 4).
       - Make sure that `DYLD_LIBRARY_PATH` points to:
@@ -25,6 +27,7 @@ As of version 4.0.0, the project has migrated to CMake.
       - [x] `WITH_DYNAMIC_PYTHON`
    - Do **NOT** select the portable option:
       - [ ] `WITH_PORTABLE`
+   - Set `CMAKE_INSTALL_PREFIX` to exactly same directory as you did in "SQLiteStudio3" project.
 
 ## Legacy setup for QMake (pre-4.0.0)
 
