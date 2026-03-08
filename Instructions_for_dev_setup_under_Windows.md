@@ -5,7 +5,9 @@ Setup for Windows is now similar to [that for Linux](Instructions_for_dev_setup_
 
 Once you have all Windows prerequisities mentioned [here](Compiling_application_from_sources "wikilink") ready, you can start configuring your QtCreator [similarly to Linux environment](Instructions_for_dev_setup_under_Linux "wikilink"), just poiniting MSYS2 paths for `cmake`, `ninja`, etc. Or you can use `cmake`/`ninja` from Qt installation.
 
-One key difference will be to point directory with `sqlite3.dll.a` using `-DCUSTOM_SQLITE=...`, which was mentioned in prerequisities for Windows [here](Compiling_application_from_sources "wikilink").
+What differences you may expect:
+- The key difference will be to point directory with `sqlite3.dll.a` using `-DCUSTOM_SQLITE=...`, which was mentioned in prerequisities for Windows [here](Compiling_application_from_sources "wikilink").
+- To find Tcl from MSYS2 you might need to pass cmake option: `-DTCL_ROOT=C:/msys64/mingw64`
 
 ## Legacy setup for QMake (pre-4.0.0)
 
