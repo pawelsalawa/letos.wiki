@@ -1,45 +1,3 @@
-In case of problems
-===================
-
-**You can always ask for help at [discussions](https://github.com/pawelsalawa/sqlitestudio/discussions).**
-
-# Modern instructions (version 4.0.0 onwards)
-
-```
-mkdir /tmp/build
-mkdir /tmp/build/app
-mkdir /tmp/build/plugins
-
-cd /tmp/build/app
-cmake path/to/sourcecode/SQLiteStudio3
-cmake --build .
-cmake --install .
-
-cd /tmp/build/plugins
-cmake path/to/sourcecode/Plugins
-cmake --build .
-cmake --install .
-```
-
-### Available CMake options
-
-These are some notable options (used for official builds) that you can pass to the initial `cmake` call (the one where you pass path to `SQLiteStudio3` or `Plugins` directory):
-- `-DCMAKE_INSTALL_PREFIX=/your/desired/installation/path` (both cmake projects)
-- `-DWITH_PORTABLE=1` (both cmake projects)
-- `-DWITH_UPDATER=1` (core app only)
-- `-DWITH_ALL_PLUGINS=1` (plugins only)
-- `-DWITH_DYNAMIC_PYTHON=1` (plugins only)
-
-For full list of options use `cmake -LH` against respective project (`SQLiteStudio3` or `Plugins`)
-
-### For Qt-provided binaries
-If you want to build againts a non-default Qt (not the one from your Linux), then assuming `$QT_DIR` points to directory, which has `$QT_DIR/cmake` subdirectory with all Qt `*.cmake` files, just add: `-DCMAKE_PREFIX_PATH=$QT_DIR` to both `cmake` calls.
-
-# Legacy instruction (pre-4.0.0)
-
-<details>
-<summary>Click to expand</summary>
-
 ## Automatic compilation (recommended)
 
 -   You will need all the dependencies as described at [what you need](#what-you-need "wikilink"), below.
@@ -361,4 +319,3 @@ I get errors from compilator/linker
 1.  Make sure you have required version of Qt (see dependencies at the begining of this document).
 2.  Make sure that you used `qmake` from the correct Qt installation.
 3.  If the error is about sqlite symbol, see if you have sqlite header and library available to the compiler and if the sqlite is in required version (see dependencies at the begining of this document).
-</details>
