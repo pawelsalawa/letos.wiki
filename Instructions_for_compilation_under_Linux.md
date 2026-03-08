@@ -1,3 +1,5 @@
+## This instruction refers to 3.x versions. For modern instructions for version 4.0.0 onwards [see this page](Compiling_application_from_sources "wikilink")
+
 ## Automatic compilation (recommended)
 
 -   You will need all the dependencies as described at [what you need](#what-you-need "wikilink"), below.
