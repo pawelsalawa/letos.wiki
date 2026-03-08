@@ -1,13 +1,13 @@
 ## Modern setup for CMake in QtCreator
 As of version 4.0.0, the project has migrated to CMake.
 
-Setup for Windows is now similar to [that for Linux](Instructions_for_dev_setup_under_Linux "wikilink"), as it relies on MSYS2 toolset.
-
-Once you have all Windows prerequisities mentioned [here](Compiling_application_from_sources "wikilink") ready, you can start configuring your QtCreator [similarly to Linux environment](Instructions_for_dev_setup_under_Linux "wikilink"), just poiniting MSYS2 paths for `cmake`, `ninja`, etc. Or you can use `cmake`/`ninja` from Qt installation.
-
-What differences you may expect:
-- The key difference will be to point directory with `sqlite3.dll.a` using `-DCUSTOM_SQLITE=...`, which was mentioned in prerequisities for Windows [here](Compiling_application_from_sources "wikilink").
-- To find Tcl from MSYS2 you might need to pass cmake option: `-DTCL_ROOT=C:/msys64/mingw64`
+1. Take care of Windows prerequesieties from [here](Compiling_application_from_sources "wikilink").
+   - One important note - for dev environment it's preferred to use Qt from official installer, together with QtCreator, CMake and Ninja tools.
+2. Start configuring your QtCreator [similarly to Linux environment](Instructions_for_dev_setup_under_Linux "wikilink")
+3. Point directory with `sqlite3.dll.a` using `-DCUSTOM_SQLITE=...`, which was mentioned in [prerequisities for Windows](Compiling_application_from_sources "wikilink").
+4. What differences you may expect:
+- To find Tcl (required for ScriptingTcl) in MSYS2 you might need to pass cmake option: `-DTCL_ROOT=C:/msys64/mingw64`
+- If you install Python (required for ScriptingPython) from official Python installer, `cmake` fill find it.
 
 ## Legacy setup for QMake (pre-4.0.0)
 
