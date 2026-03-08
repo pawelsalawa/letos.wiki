@@ -3,11 +3,13 @@
 ## Prerequisities
 - <details><summary>For Windows</summary>
 
-   - You need [MSYS2](https://www.msys2.org/). Use the CLANG64 or CLANGARM64 environment - respectively for Windows x64 or Windows ARM. You will need to install (using the `pacman`) all required files from appropriate MSYS2 shell, including `gendef` and `dlltool`.
+   - You need [MSYS2](https://www.msys2.org/). Use the CLANG64 or CLANGARM64 environment - respectively for Windows x64 or Windows ARM. You will need to install (using the `pacman`) all required files from appropriate MSYS2 shell, including `gendef` and `dlltool`. The easiest is to see the [workflow file](https://github.com/pawelsalawa/sqlitestudio/blob/master/.github/workflows/win_release.yml) for list of MSYS2 packages) for list of packages installed there.
    - Qt: You can use Qt from MSYS2 (easiest) or install Qt from official Qt installer (just make sure to install clang version of it).
    - Download SQLite binaries for your Windows from https://github.com/pawelsalawa/sqlite3-sqls and unzip them into some directory. Then generate `*.def` and `*.a` from the dll (from appropriate MSYS2 shell):
       - `gendef sqlite3.dll`
       - `dlltool -d sqlite3.def -l sqlite3.dll.a`
+   - Tcl: installed with MSYS2
+   - Python: installed with MSYS2
 </details>
 
 - <details><summary>For MacOS</summary>
@@ -22,6 +24,8 @@
    - You need compiler (gcc or clang).
    - Qt: You can use your Linux distribution-provided Qt (as long as it's 6.2 or higher), or install it from official Qt installer.
    - Download SQLite binaries for your MacOS from https://github.com/pawelsalawa/sqlite3-sqls and unzip them into some directory. You can use SQLite from your Linux distribution, but it will probably have limited capabilities, compared to the one from mentioned repository.
+   - Tcl: just install one from your Linux distribution
+   - Python: just install one from your Linux distribution
 </details>
 
 ## Compilation
