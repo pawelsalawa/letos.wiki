@@ -1,7 +1,4 @@
-In case of problems
-===================
-
-**You can always ask for help at [discussions](https://github.com/pawelsalawa/sqlitestudio/discussions).**
+## This instruction refers to 3.x versions. For modern instructions for version 4.0.0 onwards [see this page](Compiling_application_from_sources "wikilink")
 
 Automatic compilation (recommended)
 ===================================
