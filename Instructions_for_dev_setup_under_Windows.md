@@ -1,3 +1,17 @@
+## Modern setup for CMake in QtCreator
+As of version 4.0.0, the project has migrated to CMake.
+
+Setup for Windows is now similar to [that for Linux](Instructions_for_dev_setup_under_Linux "wikilink"), as it relies on MSYS2 toolset.
+
+Once you have all Windows prerequisities mentioned [here](Compiling_application_from_sources "wikilink") ready, you can start configuring your QtCreator [similarly to Linux environment](Instructions_for_dev_setup_under_Linux "wikilink"), just poiniting MSYS2 paths for `cmake`, `ninja`, etc. Or you can use `cmake`/`ninja` from Qt installation.
+
+One key difference will be to point directory with `sqlite3.dll.a` using `-DCUSTOM_SQLITE=...`, which was mentioned in prerequisities for Windows [here](Compiling_application_from_sources "wikilink").
+
+## Legacy setup for QMake (pre-4.0.0)
+
+<details>
+<summary>Click to expand</summary>
+
 ### Initial project configuration in QtCreator
 
 Let's assume that you have "SQLiteStudio3" project placed in `C:\projects\sqlitestudio`.
@@ -58,3 +72,4 @@ The number reflects number of CPU cores that will be used.
     "DEFINES += tests"
 
 After QtCreator refreshes new project settings (after couple of seconds) you should see unit tests as a Run targets.
+</details>
