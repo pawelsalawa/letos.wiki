@@ -6,8 +6,8 @@ As of version 4.0.0, the project has migrated to CMake.
 2. Start configuring your QtCreator [similarly to Linux environment](Instructions_for_dev_setup_under_Linux "wikilink")
 3. Point directory with `sqlite3.dll.a` using `-DCUSTOM_SQLITE=...`, which was mentioned in [prerequisities for Windows](Compiling_application_from_sources "wikilink").
 4. What differences you may expect:
-- To find Tcl (required for ScriptingTcl) in MSYS2 you might need to pass cmake option: `-DTCL_ROOT=C:/msys64/mingw64`
-- If you install Python (required for ScriptingPython) from official Python installer, `cmake` fill find it.
+   - To find Tcl (required for ScriptingTcl) in MSYS2 you might need to pass cmake option: `-DTCL_ROOT=C:/msys64/mingw64`
+   - If you install Python (required for ScriptingPython) from official Python installer, `cmake` fill find it.
 
 ## Legacy setup for QMake (pre-4.0.0)
 
