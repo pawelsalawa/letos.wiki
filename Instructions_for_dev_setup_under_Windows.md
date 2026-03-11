@@ -5,6 +5,8 @@ As of version 4.0.0, the project has migrated to CMake.
 2. Start configuring your QtCreator [similarly to Linux environment](Instructions_for_dev_setup_under_Linux "wikilink").
    - It's preferred to use Qt from MSYS2, including g++/clang++, CMake and Ninja tools from MSYS2 too. Configure your QtCreator to use MSYS2 toolset (either CLANG64 or MINGW64 branch of MSYS2). With Qt-provided toolset it will be difficult for cmake to find all required dependencies.
 3. Point directory with `sqlite3.dll.a` using `-DCUSTOM_SQLITE=...`, which was mentioned in [prerequisities for Windows](Compiling_application_from_sources "wikilink").
+4. Troubleshooting:
+   - _"CMake was unable to find a build program corresponding to "MinGW Makefiles".  CMAKE_MAKE_PROGRAM is not set."_ - change `CMAKE_GENERATOR` parameter to `Ninja`
 
 ## Legacy setup for QMake (pre-4.0.0)
 
