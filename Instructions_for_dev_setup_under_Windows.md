@@ -2,12 +2,9 @@
 As of version 4.0.0, the project has migrated to CMake.
 
 1. Take care of Windows prerequesieties from [here](Compiling_application_from_sources "wikilink").
-   - One important note - for dev environment it's preferred to use Qt from MSYS2, including g++/clang++, CMake and Ninja tools from MSYS2 too. Configure your QtCreator to use MSYS2 toolset (either CLANG64 or MINGW64 branch of MSYS2).
-2. Start configuring your QtCreator [similarly to Linux environment](Instructions_for_dev_setup_under_Linux "wikilink")
+2. Start configuring your QtCreator [similarly to Linux environment](Instructions_for_dev_setup_under_Linux "wikilink").
+   - It's preferred to use Qt from MSYS2, including g++/clang++, CMake and Ninja tools from MSYS2 too. Configure your QtCreator to use MSYS2 toolset (either CLANG64 or MINGW64 branch of MSYS2). With Qt-provided toolset it will be difficult for cmake to find all required dependencies.
 3. Point directory with `sqlite3.dll.a` using `-DCUSTOM_SQLITE=...`, which was mentioned in [prerequisities for Windows](Compiling_application_from_sources "wikilink").
-4. What differences you may expect:
-   - To find Tcl (required for ScriptingTcl) in MSYS2 you might need to pass cmake option: `-DTCL_ROOT=C:/msys64/mingw64`
-   - If you install Python (required for ScriptingPython) from official Python installer, `cmake` fill find it.
 
 ## Legacy setup for QMake (pre-4.0.0)
 
