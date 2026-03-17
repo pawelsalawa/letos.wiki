@@ -48,7 +48,7 @@ cmake --install .
 ### Available CMake options
 
 These are some notable options (used for official builds) that you can pass to the initial `cmake` call (the one where you pass path to `SQLiteStudio3` or `Plugins` directory):
-- `-DCUSTOM_SQLITE=/path/to/sqlite/library` (core app only) - this is useful if you use downloaded SQLite library as mentioned in the prerequisities
+- `-DCUSTOM_SQLITE3=/path/to/sqlite/library` (both cmake projects) - this is useful if you use downloaded SQLite library as mentioned in the prerequisities
 - `-DCMAKE_INSTALL_PREFIX=/your/desired/installation/path` (both cmake projects)
 - `-DWITH_PORTABLE=1` (both cmake projects)
 - `-DWITH_UPDATER=1` (core app only)
