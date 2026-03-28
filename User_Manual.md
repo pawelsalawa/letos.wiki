@@ -595,6 +595,11 @@ Example (JavaScript):
 return arguments[0].localeCompare(arguments[1], 'pl_PL');
 ```
 
+Example using the `first` and `second` variables (JavaScript):
+```js
+return first.localeCompare(second, 'pl_PL');
+```
+
 **Extension-based collation** is implemented by an SQLite [extension](User_Manual#sqlite-extensions "wikilink"). You have only to provide its registration code in Collations Editor window (pick "Extension-based" from the dropdown list on right side of the window).
 
 Example ([ICU extension](https://sqlite.org/src/dir/ext/icu)):
