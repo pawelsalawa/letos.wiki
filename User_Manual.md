@@ -587,6 +587,7 @@ Collation sequence is an algorithm definition that is used by SQLite to compare 
 **Function-based collation** implementation is like writing [custom SQL function](User_Manual#custom-sql-functions "wikilink") implementation with 2 rules:
 
 -   The collation function will always be provided with exactly 2 arguments - values to compare.
+-   In addition to "exactly 2 arguments", there will be parameters/variables defined under names `first` and `second` having the very same values as mentioned 2 arguments.
 -   The collation function has to return -1, 0, or 1, when first argument is less then, equal or greater than second argument.
 
 Example (JavaScript):
