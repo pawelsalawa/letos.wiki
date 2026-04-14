@@ -10,7 +10,7 @@ SQLiteStudio supports defining user's own collation sequences.
 
 To add/edit/delete user's custom collation sequence, open Collations editor from te main toolbar, main menu or by configured hotkey (by default it's `Alt+3`, or `Option+3` on macOS).
 
-**Function-based collation** implementation is like writing [custom SQL function](User-Manual---Custom-SQL-Functions "wikilink") implementation with 2 rules:
+**Function-based collation** implementation is like writing [custom SQL function](Custom-SQL-Functions "wikilink") implementation with 2 rules:
 
 -   The collation function will always be provided with exactly 2 arguments - values to compare.
 -   In addition to "exactly 2 arguments", there will be parameters/variables defined under names `first` and `second` having the very same values as mentioned 2 arguments.
