@@ -5,6 +5,8 @@
 - [Code snippets](Code-snippets)
 - [SQLite extensions manager](SQLite-extensions-manager)
 - [Populating tables](Populating-tables)
+- [DDL history](DDL-history)
+- [ERD editor](ERD-plugin-manual)
 - [Application's configuration file](Configuration_directory_location)
 
 # Legacy, outdated manual
