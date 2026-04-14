@@ -11,7 +11,8 @@ Table of Contents
       * ~~[DbSqliteSystemData](#dbsqlitesystemdata)~~
       * [DbAndroid](#dbandroid)
    * [SQL formatter plugins](#sql-formatter-plugins)
-      * [SimpleFormatter](#simpleformatter)
+      * [SQL Simple](#sql-simple)
+      * [SQL Enterprise](#sql-enterprise)
    * [Scripting languages plugins](#scripting-languages-plugins)
       * [QtScript (built-in)](#qtscript-built-in) (aka JavaScript)
       * [SQL (built-in)](#sql-built-in)
@@ -109,10 +110,15 @@ SQL formatter plugins are used by the SQL formater service in SQLiteStudio to fo
 
 These plugins can provide their own configuration options available in *Configuration Dialog*, under *Plugins* -&gt; *SQL Formatting* -&gt; *PluginName*.
 
-SimpleFormatter
+SQL Simple
 ---------------
 
 Simple formatter is more for an example (for developers) of how the formatter plugins work and how to implement them. It has very little of configuration options and doesn't provide much of a formatting. It basicly can uppercase keywords and reduce multiple whitespace characters into single one (excluding whitespaces in string values).
+
+SQL Enterprise
+---------------
+
+Enterprise formatter provides fully-fledged formatting capabilities with extensive customization in the configuration dialog.
 
 Scripting languages plugins
 ===========================
