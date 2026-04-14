@@ -92,7 +92,7 @@ Enables support for multiple encrypted database formats (including wxSQLite3, Sy
 
 DbSqliteSystemData
 ------------------
-**DEPRECATED!** This plugin is deprecated as of SQLiteStudio 3.3.0. Accessing System.Data.SQLite databases is now provided by the DbSqliteWx plugin.
+**DEPRECATED!** This plugin is deprecated as of SQLiteStudio 3.3.0. Accessing System.Data.SQLite databases is now provided by the [SQLite3MultipleCiphers](#sqlite3multipleciphers) plugin.
 
 Enables support for System.Data.SQLite databases. This plugin is available only under Windows, because it relies on Windows API. Home page of System.Data.SQLite is https://system.data.sqlite.org/index.html/doc/trunk/www/index.wiki
 
