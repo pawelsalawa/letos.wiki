@@ -1,6 +1,6 @@
 # Where is SQLiteStudio configuration stored?
 
-SQLiteStudio stores it's whole configuration in a single file, which is SQLite3 database. Below are locations of that file, depending on operating system.
+SQLiteStudio stores it's whole configuration in a single file, which is a regular SQLite3 database. Below are locations of that file, depending on operating system.
 
 There's also possibility of using portable configuration directory (that can be moved together with application files onto USB drive, etc). This case is described at the very end of this page.
 
