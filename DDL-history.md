@@ -4,4 +4,4 @@ That's where the DDL history window comes in. It keeps history of any DDL change
 
 Together with SQL history from [SQL Editor](User_Manual#sql-editor), DDL history window makes any changes made to any database from SQLiteStudio reproducible.
 
-To open DDL history window, click on "DDL history" button on toolbar: ![](images/Tools_ddl_history.png)
+To open DDL history window, click on "DDL history" button on the main toolbar, or with configured hotkey (by default `Ctrl+H` or `Cmd+H` on macOS).
