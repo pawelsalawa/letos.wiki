@@ -28,7 +28,7 @@ return first.localeCompare(second, 'pl_PL');
 
 ### Extension-based collation
 
-Extension-based collation is implemented by an SQLite [extension](User_Manual#sqlite-extensions "wikilink"). You have only to provide its registration code in Collations Editor window (pick "Extension-based" from the dropdown list on right side of the window).
+Extension-based collation is implemented by an SQLite [extension](SQLite-extensions-manager "wikilink"). You have only to provide its registration code in Collations Editor window (pick "Extension-based" from the dropdown list on right side of the window).
 
 Example ([ICU extension](https://sqlite.org/src/dir/ext/icu)):
 ```sql
