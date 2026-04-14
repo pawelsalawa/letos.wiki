@@ -1,10 +1,6 @@
 Table of Contents
 =================
 
-   * [Installation and running](#installation-and-running)
-      * [Supported platforms](#supported-platforms)
-      * [Installing binary package](#installing-binary-package)
-      * [Installing from source code](#installing-from-source-code)
    * [Basics](#basics)
       * [Creating new database](#creating-new-database)
          * [Permanent vs transient database](#permanent-vs-transient-database)
@@ -59,34 +55,6 @@ Table of Contents
       * [I have saved binary data into SQLite 2 database, but now it's damaged, empty or truncated!](#i-have-saved-binary-data-into-sqlite-2-database-but-now-its-damaged-empty-or-truncated)
       * [I'm using Fcitx input method, but it doesn't work in SQLiteStudio](#im-using-fcitx-input-method-but-it-doesnt-work-in-sqlitestudio)
       * [See also](#see-also)
-
-Installation and running
-========================
-
-Supported platforms
--------------------
-
-| Platform                 | Status                  | Binaries provided | Notes                                                                                        |
-|--------------------------|-------------------------|-------------------|--------|
-| **Windows (32bit)**      | **Supported**           | Yes               |        |
-| **Windows (64bit)**      | **Supported**           | Yes               |        |
-| Linux (32bit)            | Should work, not tested | No                |        |
-| **Linux (64bit)**        | **Supported**           | Yes               |        |
-| Mac OS X (ARM / M1)      | Should work, not tested | No                |        |
-| **Mac OS X (ix86 64bit)**| **Supported**           | Yes               |        |
-| Mac OS X (ix86 32bit)    | Not supported           | No                |        |
-| Mac OS X (PowerPC)       | Not supported           | No                |        |
-| FreeBSD                  | Should work, not tested | No                |        |
-| Solaris                  | Should work, not tested | No                |        |
-| Other operating system   | Not supported           | No                |        |
-
-Installing binary package
--------------------------
-
-Installing from source code
----------------------------
-
-See [Compiling application from sources](Compiling_application_from_sources "wikilink").
 
 Basics
 ======
