@@ -1,6 +1,8 @@
-# Legacy, outdated manual
+# Table of Contents
 
 - [Custom SQL Functions](Custom-SQL-Functions "wikilink")
+
+# Legacy, outdated manual
 
 <details>
 <summary>Click to expand</summary>
