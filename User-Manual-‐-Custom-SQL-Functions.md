@@ -38,9 +38,13 @@ In the functions editor you need to define few of things:
     3.  Inverse step code - this code is executed for each data row from the results which should should be subtracted from the accumulated values. This function is called when particular row of data falls out of the current aggregation window. Each iteration uses the same context, which means all variables are shared across all steps.
     4.  Final step code - same as in the Aggregate function.
 
+### Function arguments usage in the code
+
 Arguments passed to function are available in the code as a variables, whose names depend on certain implementation language you chose. For Tcl arguments are available in "`$argv`". For JavaScript they're in "`arguments`" array. To learn how to handle input arguments in certain language, read about the specific plugin that provides support for that language. Official plugins are described at [Scripting languages plugins page](Official_plugins#scripting-languages-plugins "wikilink")).
+
+# Final remarks
 
 **Custom SQL functions created in SQLiteStudio exist only in context of SQLiteStudio. Functions are not persisted in database, it's just not how SQLite databases work. If you want to use some function in your own application, you have to register that function in SQLite from your application.**
 
-### Custom scripts repository
+# Custom scripts repository
 There is a collection of useful scripts maintained here on the wiki: https://github.com/pawelsalawa/sqlitestudio/wiki/Scripts_repository
