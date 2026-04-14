@@ -1,6 +1,9 @@
 # Table of Contents
 
-- [Custom SQL Functions](Custom-SQL-Functions "wikilink")
+- [Custom SQL Functions](Custom-SQL-Functions)
+- [Custom collation sequences](Custom-collation-sequences)
+- [Code snippets](Code-snippets)
+- [SQLite extensions manager](SQLite-extensions-manager)
 
 # Legacy, outdated manual
 
