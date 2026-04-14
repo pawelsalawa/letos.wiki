@@ -2,7 +2,7 @@
 
 See [SQLite documentation](http://sqlite.org/loadext.html) for details on what are SQLite runtime loadable extensions.
 
-# Loading extensions
+# Making an extension available to the application
 
 To load SQLite extension into SQLiteStudio database connections, the easiest way is to put it into one of directories, that SQLiteStudio scans for such extensions (at application startup). You can learn these directories by going into Help -> About -> Environment -> SQLite extensions directories. Usually these are `ext` and `extensions` directories, next to plugins directory (in the installation directory).
 
