@@ -1,3 +1,8 @@
+# Legacy, outdated manual
+
+<details>
+<summary>Click to expand</summary>
+
 Table of Contents
 =================
 
@@ -681,4 +686,5 @@ See also
 --------
 
 1.  [FAQ](FAQ "wikilink")
-2.  [Forum](http://forum.sqlitestudio.pl/)
+
+</details>
