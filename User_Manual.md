@@ -4,6 +4,7 @@
 - [Custom collation sequences](Custom-collation-sequences)
 - [Code snippets](Code-snippets)
 - [SQLite extensions manager](SQLite-extensions-manager)
+- [Application's configuration file](Configuration_directory_location)
 
 # Legacy, outdated manual
 
