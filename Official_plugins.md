@@ -3,10 +3,11 @@ Table of Contents
 
    * [General purpose plugins](#general-purpose-plugins)
    * [Database plugins](#database-plugins)
-      * [DbSqlite3 (built-in)](#dbsqlite3-built-in)
-      * [DbSqlite2](#dbsqlite2)
-      * [DbSqliteCipher](#dbsqlitecipher)
-      * [DbSqliteWx](#dbsqlitewx)
+      * [SQLite3 (built-in)](#dbsqlite3-built-in)
+      * [SQLite3MultipleCiphers](#dbsqlite3mc)
+      * ~~[DbSqlite2](#dbsqlite2)~~
+      * ~~[DbSqliteCipher](#dbsqlitecipher)~~
+      * ~~[DbSqliteWx](#dbsqlitewx)~~
       * ~~[DbSqliteSystemData](#dbsqlitesystemdata)~~
       * [DbAndroid](#dbandroid)
    * [SQL formatter plugins](#sql-formatter-plugins)
@@ -82,6 +83,8 @@ Compilation notes: If you're compiling this plugin by yourself, be aware that it
 DbSqliteCipher
 --------------
 
+**DEPRECATED!** It is deprecated as of SQLiteStudio 4.0.0. SQLCipher databases are supported with [SQLite3MultipleCiphers](#sqlite3multipleciphers) plugin.
+
 It enables support for [SQLCipher](https://www.zetetic.net/sqlcipher/) databases in SQLiteStudio.
 
 More details [here](DbSqliteCipher "wikilink").
@@ -89,9 +92,14 @@ More details [here](DbSqliteCipher "wikilink").
 DbSqliteWx
 ----------
 
-Enables support for wxSQLite3 databases (part of wxWidgets). Home page of wxSQLite3: https://github.com/utelle/wxsqlite3.
+**DEPRECATED!** It is deprecated as of SQLiteStudio 4.0.0. This plugin was renamed to [SQLite3MultipleCiphers](#sqlite3multipleciphers).
 
-Since version 3.3.0 of SQLiteStudio the plugin makes use of [SQLite3MultipleCiphers](https://github.com/utelle/SQLite3MultipleCiphers) for implementing support to all wxSQLite3, System.Data.SQLite and SQLCipher databases.
+SQLite3MultipleCiphers
+----------
+
+Bases on [SQLite3MultipleCiphers](https://github.com/utelle/SQLite3MultipleCiphers).
+
+Enables support for multiple encrypted database formats (including wxSQLite3, System.Data.SQLite, SQLCipher databases and more).
 
 DbSqliteSystemData
 ------------------
