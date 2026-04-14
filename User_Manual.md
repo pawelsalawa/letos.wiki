@@ -1,8 +1,10 @@
 # Legacy, outdated manual
 
+- [Custom SQL Functions](Custom-SQL-Functions "wikilink")
+
 <details>
 <summary>Click to expand</summary>
 
-https://github.com/pawelsalawa/sqlitestudio/wiki/Deprecated-User-Manual
+[Deprecated User Manual](Deprecated-User-Manual "wikilink")
 
 </details>
