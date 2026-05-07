@@ -1,3 +1,3 @@
 # Page moved
 
-Pwage was moved to [Letos](Letos).
+Page was moved to [Letos](Letos).
