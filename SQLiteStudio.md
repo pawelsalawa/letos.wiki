@@ -1,9 +1,7 @@
-<!DOCTYPE html>
-<html>
-<head>
-<meta http-equiv="refresh" content="0; url=Letos">
-</head>
-<body>
-Przekierowanie...
-</body>
-</html>
+# Strona przeniesiona
+
+Ta dokumentacja została przeniesiona do [Installation Guide](Installation-Guide).
+
+<script>
+window.location.href = "Installation-Guide";
+</script>
