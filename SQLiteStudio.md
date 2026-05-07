@@ -1,7 +1,3 @@
-# Strona przeniesiona
+# Page moved
 
-Ta dokumentacja została przeniesiona do [Installation Guide](Letos).
-
-<script>
-window.location.href = "pawelsalawa/letos/wiki/Letos";
-</script>
+Pwage was moved to [Letos](Letos).
