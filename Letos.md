@@ -31,3 +31,9 @@ I made a decision to move to C++ and Qt library. There's a post on forum (link i
 After release of 2.1.2 I started working on version 3.0.0 in C++ and Qt. This was March 2013. I estimated that rewriting everything in C++ and Qt would take me a year of hard work. I must admit it was a pretty optimistic estimation, but I really wanted to put lots of effort to make it real and I didn't mean to rewrite absolutely everything - just a set of "must have" features.
 
 ![SQLiteStudio 3.0.0](images/SQLiteStudio300.png "fig:SQLiteStudio 3.0.0") In the end it turned out to be almost 2 years (1 year and 10 months), but the results were satisfying. The new version gained a lot of speed and a feeling of lighteness. It was also much better designed, so it was easier to maintain and extend. MacOS X port became much more stable and started to look natively.
+
+### Version 4.0.0
+
+In 2026 the application was renamed to Letos to avoid confusion with the official SQLite project, as Letos is an independent application not affiliated with the SQLite authors.
+
+The version 4.0.0 was a major feature increment release, including ERD editor, switching from Qt 5 to Qt 6 and [much more](https://github.com/pawelsalawa/letos/blob/master/ChangeLog.md).
