@@ -5,9 +5,9 @@ As of version 4.0.0, the project has migrated to CMake.
 2. Start configuring your QtCreator [similarly to Linux environment](Instructions_for_dev_setup_under_Linux "wikilink").
    - It's preferred to use Qt from MSYS2, including g++/clang++, CMake and Ninja tools from MSYS2 too. Configure your QtCreator to use MSYS2 toolset (either CLANG64 or MINGW64 branch of MSYS2). With Qt-provided toolset it will be difficult for cmake to find all required dependencies.
 3. Point directory with `sqlite3.dll.a` using `-DCUSTOM_SQLITE=...`, which was mentioned in [prerequisities for Windows](Compiling_application_from_sources "wikilink").
-4. For both `SQLiteStudio3` and `Plugins` CMake projects scroll to the build steps, where the "all" target is selected and add "install" target too. This way plugins will have common place to link against compiled core libraries and to scan for plugin by the running application.
+4. For both `Letos` and `Plugins` CMake projects scroll to the build steps, where the "all" target is selected and add "install" target too. This way plugins will have common place to link against compiled core libraries and to scan for plugin by the running application.
 5. In the "Running" tab add value same as for `CMAKE_INSTALL_PREFIX` to the `PATH`.
-5. In the "Running" tab add variable `SQLITESTUDIO_PLUGINS` with value `CMAKE_INSTALL_PREFIX/plugins`.
+5. In the "Running" tab add variable `LETOS_PLUGINS` with value `CMAKE_INSTALL_PREFIX/plugins`.
 6. Troubleshooting:
    - _"CMake was unable to find a build program corresponding to "MinGW Makefiles".  CMAKE_MAKE_PROGRAM is not set."_ - change `CMAKE_GENERATOR` parameter to `Ninja`
 
