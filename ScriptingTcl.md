@@ -1,7 +1,7 @@
 Description
 ===========
 
-This plugin provides support for writting SQLiteStudio scripts in [Tcl](http://www.tcl.tk).
+This plugin provides support for writting Letos scripts in [Tcl](http://www.tcl.tk).
 
 The plugin executes script at interpreter's global scope.
 
@@ -50,4 +50,4 @@ db onecolumn ?sql?
 
 This is the same as `onecolumn` from [SQLite's official Tcl API](http://sqlite.org/tclsqlite.html). It executes query and returns only the first column of the first row as a result.
 
-**In all variants of db command you can use parameter placeholders (:name, @name, $name) in the SQL statement and if respective variables are available in the Tcl interpreter, SQLiteStudio will bind them to placeholders. Just like the SQLite's Tcl API does.**
+**In all variants of db command you can use parameter placeholders (:name, @name, $name) in the SQL statement and if respective variables are available in the Tcl interpreter, Letos will bind them to placeholders. Just like the SQLite's Tcl API does.**

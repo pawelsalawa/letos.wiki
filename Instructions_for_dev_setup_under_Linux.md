@@ -2,10 +2,10 @@
 As of version 4.0.0, the project has migrated to CMake.
 
 1. From the source code tree, you need to open 2 projects in QtCreator:
-   - `SQLiteStudio3/CMakeLists.txt`
+   - `Letos/CMakeLists.txt`
    - `Plugins/CMakeLists.txt`
 2. Go to "Projects" page in QtCreator to configure building:
-3. For `SQLiteStudio3` project you need to:
+3. For `Letos` project you need to:
    - go through available CMake options for the project and enable at least following:
       - [x] `WITH_PORTABLE`
       - [x] `WITH_CLI`
@@ -14,13 +14,13 @@ As of version 4.0.0, the project has migrated to CMake.
       - [x] `WITH_TESTS`
    - Update `CMAKE_INSTALL_PREFIX` to desired location
    - switch to "Running settings" tab and there:
-      - add `SQLITESTUDIO_PLUGINS` environment variable to `CMAKE_INSTALL_PREFIX/plugins` (replace the `CMAKE_INSTALL_PREFIX` according to value defined above of course)
+      - add `LETOS_PLUGINS` environment variable to `CMAKE_INSTALL_PREFIX/plugins` (replace the `CMAKE_INSTALL_PREFIX` according to value defined above of course)
 4. For "Plugins" project you need to:
    - go through available CMake options for the project and enable at least following:
       - [x] `WITH_ALL_PLUGINS`
       - [x] `WITH_DYNAMIC_PYTHON`
       - [x] `WITH_PORTABLE`
-   - Update `CMAKE_INSTALL_PREFIX` to same location as for "SQLiteStudio3" project
+   - Update `CMAKE_INSTALL_PREFIX` to same location as for "Letos" project
 after every build, so your running application can load them all
    - then add 1 extra build step: `cmake --install .`
 

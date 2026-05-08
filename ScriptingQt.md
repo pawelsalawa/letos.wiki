@@ -5,7 +5,7 @@ QtScript implements ECMAScript language, which is pretty much what JavaScript is
 
 It is historically named "QtScript", because in versions 3.2.x and older, the the Qt module providing this implementation was names QtScript. Nevertheless, it provides JavaScript support.
 
-This plugin executes any scripts by putting the script as a body of anonymous function that is immediately executed. Result of the function is captured and returned by the plugin to SQLiteStudio.
+This plugin executes any scripts by putting the script as a body of anonymous function that is immediately executed. Result of the function is captured and returned by the plugin to Letos.
 
 Scripts are pre-compiled and cached in memory, so executing same script multiple times benefits from it. Cache size is for 5 scripts at the time.
 
@@ -66,6 +66,6 @@ Works pretty much the same as function above, except it takes query arguments as
 
 The debug() function
 --------------------
-The debug() function is global and can be used for quick debugging. It accept 1 argument and will print it to SQLiteStudio status panel.
+The debug() function is global and can be used for quick debugging. It accept 1 argument and will print it to Letos status panel.
 
-If you need more sophisticated debugging functions, use the usual `console` object and its `log()` functions family. Be aware, that the `console` will not print to the status panel, but instead to the debug console, so to see output, you need to run SQLiteStudio with `-d` option (and under Windows you need to hit F12 to see debug console).
+If you need more sophisticated debugging functions, use the usual `console` object and its `log()` functions family. Be aware, that the `console` will not print to the status panel, but instead to the debug console, so to see output, you need to run Letos with `-d` option (and under Windows you need to hit F12 to see debug console).

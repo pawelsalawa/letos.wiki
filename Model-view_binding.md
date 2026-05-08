@@ -10,7 +10,7 @@ Why another binding framework?
 
 Qt already serves Model-View mechanism with `QDataWidgetMapper` on board, but it lacks flexibility in regards of how the data model can be defined. To use `QDataWidgetMapper` one must provide `QAbstractItemModel` implementation, which has a *"column/row" addressing* concept. This is not really the most intuitive way to bind custom UI forms with the data.
 
-With SQLiteStudio's framework for data binding you can define a set of key-value properties (where keys are made of *group* and *key name*, just like in INI files) and then you can tell which Qt widget should be linked to which key of the data model. This "telling" stuff is done from UI designer level - you just add new property to the widget and there you tell which *key* is linked to this widget. It's simple as that.
+With Letos's framework for data binding you can define a set of key-value properties (where keys are made of *group* and *key name*, just like in INI files) and then you can tell which Qt widget should be linked to which key of the data model. This "telling" stuff is done from UI designer level - you just add new property to the widget and there you tell which *key* is linked to this widget. It's simple as that.
 
 Note about the naming: As the framework was initially used only for [ConfigDialog](ConfigDialog "wikilink") purpose, symbol names have much in common with *"config"* or *"cfg"*, but the framework is not limited to the [ConfigDialog](ConfigDialog "wikilink") only. This may also change in future.
 
@@ -62,13 +62,13 @@ There are 2 ways to use the model objets:
 1.  Create global singleton.
 2.  Create local instances.
 
-The first one is used mostly when the form is served to the [ConfigDialog](ConfigDialog "wikilink"). All values configured in the [ConfigDialog](ConfigDialog "wikilink") should be available throughout the entire application lifetime - after all, those are configuration options and we should have access to them at any moment. Global instances are persistable by default. This means that their state is stored in SQLiteStudio's configuration and are restored at next start.
+The first one is used mostly when the form is served to the [ConfigDialog](ConfigDialog "wikilink"). All values configured in the [ConfigDialog](ConfigDialog "wikilink") should be available throughout the entire application lifetime - after all, those are configuration options and we should have access to them at any moment. Global instances are persistable by default. This means that their state is stored in Letos's configuration and are restored at next start.
 
-The second one is used in any case, where the model data is not required to live all the time. A good example (and practiced heavily in SQLiteStudio) are plugins. Each plugin has its own model object defined as its class member. When the plugin instance is create, so is its data model. Then the plugin can provide its UI form (as a XML file) to SQLiteStudio and SQLiteStudio will create the form and bind plugin's data model with the created form. Local instances are not persistable by default. This means that once the model object is deleted, all its values are lost. This is useful when the model relates to some dialog windows that use the configuration model just for their life time - an example would be `ImportDialog` or `ExportDialog`.
+The second one is used in any case, where the model data is not required to live all the time. A good example (and practiced heavily in Letos) are plugins. Each plugin has its own model object defined as its class member. When the plugin instance is create, so is its data model. Then the plugin can provide its UI form (as a XML file) to Letos and Letos will create the form and bind plugin's data model with the created form. Local instances are not persistable by default. This means that once the model object is deleted, all its values are lost. This is useful when the model relates to some dialog windows that use the configuration model just for their life time - an example would be `ImportDialog` or `ExportDialog`.
 
 The second approach has also another use case: you can use is for [ConfigDialog](ConfigDialog "wikilink") when you want a plugin to be configurable. In that case your plugin should implement additionally the `UiConfigurablePlugin` class and return pointer to the member model instance. See API documentation for `UiConfigurablePlugin` for more details on that.
 
-**This way plugins can be independent from `QtGui` module, while still having possibility to use UI forms when SQLiteStudio runs in GUI mode.**
+**This way plugins can be independent from `QtGui` module, while still having possibility to use UI forms when Letos runs in GUI mode.**
 
 ### Global instance
 
@@ -216,7 +216,7 @@ See [PdfExport](PdfExport "wikilink") plugin source code to see real life exampl
 Bind a model object to a form
 -----------------------------
 
-Once you have a model and a form with defined keys it's time to put those two together. If you are just implementing some plugin and want to provide the UI form (like for example [ExportPlugin](ExportPlugin "wikilink")), then you don't need to care about this. This has to be done only if you are implementing a new place, where the UI forms will be loaded dynamically by SQLiteStudio.
+Once you have a model and a form with defined keys it's time to put those two together. If you are just implementing some plugin and want to provide the UI form (like for example [ExportPlugin](ExportPlugin "wikilink")), then you don't need to care about this. This has to be done only if you are implementing a new place, where the UI forms will be loaded dynamically by Letos.
 
 For existing plugin types, such as [ExportPlugin](ExportPlugin "wikilink"), [ImportPlugin](ImportPlugin "wikilink"), [PopulatePlugin](PopulatePlugin "wikilink") and others - this is already implemented. If you do need to know how it's done, keep reading.
 
@@ -268,7 +268,7 @@ Cpp file:
         delete configMapper;
     }
 
-The `ConfigMapper` class has much more features. To learn them all see the [API documentation](http://sqlitestudio.pl/docs/cppapi/) for that class.
+The `ConfigMapper` class has much more features. To learn them all see its header file.
 
 Working with model
 ------------------
@@ -290,7 +290,7 @@ Persistable vs transient models
 
 Each defined model can be instantiated as a *persistable* or *transient* model object.
 
-**Persistable** objects are managed by SQLiteStudio. It saves all values from that object into SQLiteStudio's configuration file and those values are restored at the next start.
+**Persistable** objects are managed by Letos. It saves all values from that object into Letos's configuration file and those values are restored at the next start.
 
 **Transient** objects lose their state once they are deleted. When created again they have a default values, as defined in model.
 
@@ -306,7 +306,7 @@ By default model-view binding framework supports simple data types and simple wi
 
 For this purpose there is a [CustomConfigWidgetPlugin](CustomConfigWidgetPlugin "wikilink") interface. It allows developer to define exactly how the object of given type should be read from or written to the given widget type.
 
-Some examples of existing custom widget binders to learn from (all in `SQLiteStudio3/SQLiteStudio/common/`):
+Some examples of existing custom widget binders to learn from (all in `Letos/core/common/`):
 
 -   `ComboDataWidget`
 -   `ListToStringListHash`

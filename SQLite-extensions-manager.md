@@ -4,17 +4,17 @@ See [SQLite documentation](http://sqlite.org/loadext.html) for details on what a
 
 # Making an extension available to the application
 
-To load SQLite extension into SQLiteStudio database connections, the easiest way is to put it into one of directories, that SQLiteStudio scans for such extensions (at application startup). You can learn these directories by going into Help -> About -> Environment -> SQLite extensions directories. Usually these are `ext` and `extensions` directories, next to plugins directory (in the installation directory).
+To load SQLite extension into Letos database connections, the easiest way is to put it into one of directories, that Letos scans for such extensions (at application startup). You can learn these directories by going into Help -> About -> Environment -> SQLite extensions directories. Usually these are `ext` and `extensions` directories, next to plugins directory (in the installation directory).
 
 If you put compiled SQLite extension into one of those directories, it will automatically be loaded by the application upon next startup. **Note, that such (automatically loaded) extension will not be registered in any database, until you enable it for all or particular databases.**
 
 # Defining unusual directory for extension scanning
 
-You can add more extension directories scanned for automatic loading by defining `SQLITESTUDIO_SQLITE_EXTENSIONS` environment variable (before application start) pointing to directories (it could be multiple directories, just like you would define PATH environment variable). Another option is to define extra directory during compilation of SQLiteStudio, by passing `SQLITE_EXTENSIONS_DIR` symbol to compiler with value of desired directory path.
+You can add more extension directories scanned for automatic loading by defining `LETOS_SQLITE_EXTENSIONS` environment variable (before application start) pointing to directories (it could be multiple directories, just like you would define PATH environment variable). Another option is to define extra directory during compilation of Letos, by passing `SQLITE_EXTENSIONS_DIR` symbol to compiler with value of desired directory path.
 
 # The Extension Manager window
 
-To enable (or just see/add/edit) SQLite extensions currently managed by SQLiteStudio, open Extension Manager from the main toolbar, main menu, or with configured hotkey (by default `Alt+4`, or `Option+4` on macOS).
+To enable (or just see/add/edit) SQLite extensions currently managed by Letos, open Extension Manager from the main toolbar, main menu, or with configured hotkey (by default `Alt+4`, or `Option+4` on macOS).
 
 Extension manager window is similar to Collation editor window. On the left side it has list of extensions already registered in the application, which are loaded for defined set (or all) of databases. At the top there is a toolbar, where you can add/remove extensions and commit/rollback any changes made in the manager window.
 
@@ -24,10 +24,10 @@ The initialization function field is optional and should be used if SQLite was u
 
 List of databases in area is just like in Collations editor and Functions editor. You can define there whether certain extension should be loaded for all databases used in the application, or should it be loaded for preselected set of databases.
 
-SQLiteStudio will try to load (probe) the extension that you're editing (while you type the file path), so you will be notified if the file is invalid/inexisting or there is any other problem (such as initialization function not found). If anything is wrong with the extension file, you will see pulsing red dot at the left-top corner of the file entry. Once you fix file path or initialization extension function name, the red dot will disappear automatically.
+Letos will try to load (probe) the extension that you're editing (while you type the file path), so you will be notified if the file is invalid/inexisting or there is any other problem (such as initialization function not found). If anything is wrong with the extension file, you will see pulsing red dot at the left-top corner of the file entry. Once you fix file path or initialization extension function name, the red dot will disappear automatically.
 
 Remember to commit your changes in this window. Otherwise they will not be applied to current and future database connections.
 
 ### Legacy application version remarks
 
-SQLiteStudio version 3.1.x and older supports extension loading only through [load\_extension()](http://sqlite.org/lang_corefunc.html) SQL function executed in SQL editor.
+Letos (called SQLiteStudio back then) version 3.1.x and older supports extension loading only through [load\_extension()](http://sqlite.org/lang_corefunc.html) SQL function executed in SQL editor.

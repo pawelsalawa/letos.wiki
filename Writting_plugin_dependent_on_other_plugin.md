@@ -22,7 +22,7 @@ Sometimes one plugin can provide common code base for several plugins, or common
 
 We can have for example a `MediaPlayer` plugin, which plays sound data extracted from database, but it can have couple of different implementations, depending on the output audio device. It can be a default audio output (speakers), but it can be saved to disk as a file. It also allows for other people to implement their own output plugin and they can use the existing `MediaPlayer` plugin to have it extract the data from the database and prepare for writting it to the output. In such case there would be at least 2 plugins dependent on `MediaPlayer` plugin - `MediaPlayerSpeakers` and `MediaPlayerFile`.
 
-SQLiteStudio provides full support for inter-plugin dependencies, which also covers conflicts.
+Letos provides full support for inter-plugin dependencies, which also covers conflicts.
 
 Defining paths for compiler and linker
 --------------------------------------
@@ -31,36 +31,17 @@ In order to use other plugin's symbols, you must provide proper configuration fo
 
 ### The usual configuration
 
-Given the [standard directory structure for the SQLiteStudio and its plugins sources](Setting_up_directory_hierarchy_for_compilation "wikilink"), edit your plugin's `.pro` file and add following statements:
+Given the [standard directory structure for the Letos and its plugins sources](Setting_up_directory_hierarchy_for_compilation "wikilink"), edit your plugin's `CMakeLists.txt` file and add following statements:
 
-``` bash
-INCLUDEPATH += $$PLUGINSDIR/MediaPlayer
-DEPENDPATH += $$PLUGINSDIR/MediaPlayer
-win32: {
-    LIBS += -lMediaPlayer
-}
+```
+if(WIN32 OR APPLE)
+	target_link_directories(MediaPlayerSpeakers PRIVATE "${CMAKE_CURRENT_LIST_DIR}/../MediaPlayer")
+	target_link_libraries(MediaPlayerSpeakers PRIVATE MediaPlayer)
+endif()
 ```
 
 For win32 we need to add linking with the dependency plugin, because Windows expects all symbols to be resolved while linking, even those are shared libraries.
 
-### Custom directory for the plugin (not recommended)
-
-<div class="mw-collapsible mw-collapsed">
-If you add plugin outside of the `Plugins` directory (so called "external plugin"), you will need to add its directory to includes and dependencies of `qmake`:
-
-``` bash
-INCLUDEPATH += $$PWD/../../MediaPlayer
-DEPENDPATH += $$PWD/../../MediaPlayer
-```
-
-or by relative path to the `Plugins` dir:
-
-``` bash
-INCLUDEPATH += $$PLUGINSDIR/../MediaPlayer
-DEPENDPATH += $$PLUGINSDIR/../MediaPlayer
-```
-
-</div>
 Declaring plugin dependencies
 -----------------------------
 
@@ -85,9 +66,9 @@ Note, that for `"dependencies"` entry you can define more plugin names, using ar
     "dependencies": ["MediaPlayer", "OtherPlugin"]
 ```
 
-Having such a dependency declared at compile time will result in runtime with SQLiteStudio making sure, that `MediaPlayer` is loaded before `MediaPlayerOutput`. If the `MediaPlayer` fails to load (or is not available), then `MediaPlayerOutput` will also fail to load.
+Having such a dependency declared at compile time will result in runtime with Letos making sure, that `MediaPlayer` is loaded before `MediaPlayerOutput`. If the `MediaPlayer` fails to load (or is not available), then `MediaPlayerOutput` will also fail to load.
 
-Also if user unloads `MediaPlayer` manually, then SQLiteStudio makes sure that all plugins dependent on `MediaPlayer` are unloaded first.
+Also if user unloads `MediaPlayer` manually, then Letos makes sure that all plugins dependent on `MediaPlayer` are unloaded first.
 
 Plugin's code
 -------------
@@ -141,7 +122,7 @@ There may be the case, that you want to write a plugin that implements the same 
 
 In that case you can declare your plugin to be conflicting with that other plugin.
 
-If any of two plugins declare a conflict with the other one, SQLiteStudio will prevent from loading them both at the same time. Simple, the first loaded is lucky and the other will fail to load. User can manually unload/load desired plugins, so he/she can decide which one to use. Once the unwonted plugin was unloaded and desired plugin is loaded, the configuration will be saved and the user will always get the right plugin loaded at startup.
+If any of two plugins declare a conflict with the other one, Letos will prevent from loading them both at the same time. Simple, the first loaded is lucky and the other will fail to load. User can manually unload/load desired plugins, so he/she can decide which one to use. Once the unwonted plugin was unloaded and desired plugin is loaded, the configuration will be saved and the user will always get the right plugin loaded at startup.
 
 ### Declaring a conflict
 

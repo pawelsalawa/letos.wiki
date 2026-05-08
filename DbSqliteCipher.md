@@ -1,9 +1,13 @@
 Brief
 -----
 
-DbSqliteCipher is a plugin bringing support of [SQLCipher](https://www.zetetic.net/sqlcipher/) to the SQLiteStudio.
+DbSqliteCipher is a plugin bringing support of [SQLCipher](https://www.zetetic.net/sqlcipher/) to the Letos.
 
 SQLCipher is an open source extension to SQLite providing AES encryption of database files.
+
+### Deprecated
+
+As of version 4.0.0, this plugin became deprecated and removed from the code base, becasue the DbSQLite3MC plugin handles this type of database.
 
 ### Video presentation
 

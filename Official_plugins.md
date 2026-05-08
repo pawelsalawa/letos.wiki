@@ -55,16 +55,16 @@ Sqlite3 (built-in)
 
 This is a default plugin (that's why it's built-in) for databases. It always provides support for the most recent, official SQLite3 version.
 
-[Binary distributions](Binary_distribution "wikilink") of SQLiteStudio also have some SQLite extensions built in (currently only [FTS](http://sqlite.org/fts3.html) in versions 1, 2, 3 and 4).
+[Binary distributions](Binary_distribution "wikilink") of Letos also have some SQLite extensions built in (currently only [FTS](http://sqlite.org/fts3.html) in versions 1, 2, 3 and 4).
 
 It doesn't support any encryption.
 
-SQLiteStudio uses this plugin to store its own configuration.
+Letos uses this plugin to store its own configuration.
 
 DbSqlite2
 ---------
 
-**DEPRECATED!** It is deprecated as of SQLiteStudio 3.3.0. For accessing SQLite 2 please use older SQLiteStudio versions.
+**DEPRECATED!** It is deprecated as of Letos 3.3.0. For accessing SQLite 2 please use older Letos versions.
 
 Enables support for an old SQLite 2. It comes with SQLite 2.8.17 on board.
 
@@ -73,16 +73,16 @@ Compilation notes: If you're compiling this plugin by yourself, be aware that it
 DbSqliteCipher
 --------------
 
-**DEPRECATED!** It is deprecated as of SQLiteStudio 4.0.0. SQLCipher databases are supported with [SQLite3MultipleCiphers](#sqlite3multipleciphers) plugin.
+**DEPRECATED!** It is deprecated as of Letos 4.0.0. SQLCipher databases are supported with [SQLite3MultipleCiphers](#sqlite3multipleciphers) plugin.
 
-It enables support for [SQLCipher](https://www.zetetic.net/sqlcipher/) databases in SQLiteStudio.
+It enables support for [SQLCipher](https://www.zetetic.net/sqlcipher/) databases in Letos.
 
 More details [here](DbSqliteCipher "wikilink").
 
 DbSqliteWx
 ----------
 
-**DEPRECATED!** It is deprecated as of SQLiteStudio 4.0.0. This plugin was renamed to [SQLite3MultipleCiphers](#sqlite3multipleciphers).
+**DEPRECATED!** It is deprecated as of Letos 4.0.0. This plugin was renamed to [SQLite3MultipleCiphers](#sqlite3multipleciphers).
 
 SQLite3MultipleCiphers
 ----------
@@ -93,20 +93,20 @@ Enables support for multiple encrypted database formats (including wxSQLite3, Sy
 
 DbSqliteSystemData
 ------------------
-**DEPRECATED!** This plugin is deprecated as of SQLiteStudio 3.3.0. Accessing System.Data.SQLite databases is now provided by the [SQLite3MultipleCiphers](#sqlite3multipleciphers) plugin.
+**DEPRECATED!** This plugin is deprecated as of Letos 3.3.0. Accessing System.Data.SQLite databases is now provided by the [SQLite3MultipleCiphers](#sqlite3multipleciphers) plugin.
 
 Enables support for System.Data.SQLite databases. This plugin is available only under Windows, because it relies on Windows API. Home page of System.Data.SQLite is https://system.data.sqlite.org/index.html/doc/trunk/www/index.wiki
 
 DbAndroid
 ---------
-It enables SQLiteStudio to access SQLite databases directly on the Android device. No need to pull and push database files. All queries and changes are executed directly on the device.
+It enables Letos to access SQLite databases directly on the Android device. No need to pull and push database files. All queries and changes are executed directly on the device.
 
 More details [here](DbAndroid "wikilink").
 
 SQL formatter plugins
 =====================
 
-SQL formatter plugins are used by the SQL formater service in SQLiteStudio to format SQL statements in text input fields that are used to display SQL. That includes *SQL Editor*, *View window*, *Trigger Dialog* and many more.
+SQL formatter plugins are used by the SQL formater service in Letos to format SQL statements in text input fields that are used to display SQL. That includes *SQL Editor*, *View window*, *Trigger Dialog* and many more.
 
 These plugins can provide their own configuration options available in *Configuration Dialog*, under *Plugins* -&gt; *SQL Formatting* -&gt; *PluginName*.
 
@@ -164,7 +164,7 @@ Python
 ------
 
 Python plugin requires the Python 3.9 to be installed in your system.
-Version 3.9 is required at least for the plugin version provided in SQLiteStudio 3.4.0. Future versions may depend on more recent Python versions and should be documented here when that happens.
+Version 3.9 is required at least for the plugin version provided in Letos 3.4.0. Future versions may depend on more recent Python versions and should be documented here when that happens.
 
 At the moment no further documentation for this plugin is provided.
 
@@ -273,11 +273,11 @@ Supports QtScript, which is more or less the same as JavaScript (aka ECMAScript)
 Data editor plugins
 ===================
 
-Data editor plugins provide widgets for editing specific data formats. For example it is handy to edit a numbers in a spinbox, or a date in a calendar widget. For simple types there are several editors built into SQLiteStudio. Data editor plugins can provide additional widgets to support more specialized data formats, like displaying image, highlight programming lanugage source code, etc.
+Data editor plugins provide widgets for editing specific data formats. For example it is handy to edit a numbers in a spinbox, or a date in a calendar widget. For simple types there are several editors built into Letos. Data editor plugins can provide additional widgets to support more specialized data formats, like displaying image, highlight programming lanugage source code, etc.
 
 Custom config widget plugins
 ============================
 
 These plugins only matter to developers. Regular users won't see anything added by these plugins.
 
-Since SQLiteStudio provides easy way for [binding configuration to widgets on UI forms](Developers_manual#Creating_configuration_container "wikilink"), some of configuration options might require unusual handling by complex widgets. Custom config widgets provide logic for how to handle those config options using widget provided on UI form. More details in [developers manual](Developers_manual "wikilink").
+Since Letos provides easy way for [binding configuration to widgets on UI forms](Developers_manual#Creating_configuration_container "wikilink"), some of configuration options might require unusual handling by complex widgets. Custom config widgets provide logic for how to handle those config options using widget provided on UI form. More details in [developers manual](Developers_manual "wikilink").

@@ -14,7 +14,7 @@ A more classic alternative is to select a column and press *Move column up* or *
 
 ### Move or copy tables across databases
 
-You can easly move or copy tables (and views) across all databases, even between SQLite 2 and 3 versions. Just **drag&drop** them. If SQLiteStudio detects problem, that makes it impossible to copy/move object, it will let you know what is the problem. SQLiteStudio will also inform you about any minor changes that are needed to copy some objects from SQLite 3 to SQLite 2 and vice versa (for example SQLite 2 doesn't support **AUTOINCREMENT** statement). SQLiteStudio will detect such issues for you and will automatically fix them, just letting you know about it.
+You can easly move or copy tables (and views) across all databases, even between SQLite 2 and 3 versions. Just **drag&drop** them. If Letos detects problem, that makes it impossible to copy/move object, it will let you know what is the problem. Letos will also inform you about any minor changes that are needed to copy some objects from SQLite 3 to SQLite 2 and vice versa (for example SQLite 2 doesn't support **AUTOINCREMENT** statement). Letos will detect such issues for you and will automatically fix them, just letting you know about it.
 
 The same can be accompished with *Copy* and *Paste* context menu entries (right click on selected table/view), although you cannot move objects using this method, only copy them. This is to prevent from accidental deleting objects from the source database.
 
@@ -30,9 +30,9 @@ SELECT * FROM tab WHERE tab.
 
 ### ROWID of data row quickly
 
-When browsing table data (or results from SQL query) hold mouse over some specific cell and the "hint" will appear with all information that SQLiteStudio knows about this cell. That includes its column details and the ROWID.
+When browsing table data (or results from SQL query) hold mouse over some specific cell and the "hint" will appear with all information that Letos knows about this cell. That includes its column details and the ROWID.
 
-If there's no ROWID in the "hint", it means that SQLiteStudio was unable to extract ROWID for this row. That is the case for example in SQL query results, when the specific cell is result of some expression and not a direct result of table data.
+If there's no ROWID in the "hint", it means that Letos was unable to extract ROWID for this row. That is the case for example in SQL query results, when the specific cell is result of some expression and not a direct result of table data.
 
 ### View/Edit data as image (or other supported format), not as plain text
 

@@ -3,7 +3,7 @@
 ## Prerequisities
 - <details><summary>For Windows</summary>
 
-   - You need [MSYS2](https://www.msys2.org/). Use the CLANG64 or CLANGARM64 environment - respectively for Windows x64 or Windows ARM. You will need to install (using the `pacman`) all required files from appropriate MSYS2 shell, including `gendef` and `dlltool`. The easiest is to see the [workflow file](https://github.com/pawelsalawa/sqlitestudio/blob/master/.github/workflows/win_release.yml) for list of MSYS2 packages) for list of packages installed there.
+   - You need [MSYS2](https://www.msys2.org/). Use the CLANG64 or CLANGARM64 environment - respectively for Windows x64 or Windows ARM. You will need to install (using the `pacman`) all required files from appropriate MSYS2 shell, including `gendef` and `dlltool`. The easiest is to see the [workflow file](https://github.com/pawelsalawa/letos/blob/master/.github/workflows/win_release.yml) for list of MSYS2 packages) for list of packages installed there.
    - Qt: You can use Qt from MSYS2 (easiest) or install Qt from official Qt installer (just make sure to install clang version of it).
    - Download SQLite binaries for your Windows from https://github.com/pawelsalawa/sqlite3-sqls and unzip them into some directory. Then generate `*.def` and `*.a` from the dll (from appropriate MSYS2 shell):
       - `gendef sqlite3.dll`
@@ -35,7 +35,7 @@ mkdir /tmp/build/app
 mkdir /tmp/build/plugins
 
 cd /tmp/build/app
-cmake path/to/sourcecode/SQLiteStudio3
+cmake path/to/sourcecode/Letos
 cmake --build .
 cmake --install .
 
@@ -47,7 +47,7 @@ cmake --install .
 
 ### Available CMake options
 
-These are some notable options (used for official builds) that you can pass to the initial `cmake` call (the one where you pass path to `SQLiteStudio3` or `Plugins` directory):
+These are some notable options (used for official builds) that you can pass to the initial `cmake` call (the one where you pass path to `Letos` or `Plugins` directory):
 - `-DCUSTOM_SQLITE3=/path/to/sqlite/library` (both cmake projects) - this is useful if you use downloaded SQLite library as mentioned in the prerequisities
 - `-DCMAKE_INSTALL_PREFIX=/your/desired/installation/path` (both cmake projects)
 - `-DWITH_PORTABLE=1` (both cmake projects)
@@ -55,16 +55,16 @@ These are some notable options (used for official builds) that you can pass to t
 - `-DWITH_ALL_PLUGINS=1` (plugins only)
 - `-DWITH_DYNAMIC_PYTHON=1` (plugins only)
 
-For full list of options use `cmake -LH` against respective project (`SQLiteStudio3` or `Plugins`)
+For full list of options use `cmake -LH` against respective project (`Letos` or `Plugins`)
 
 ### For Qt from official installer or with the `aqt install`
 Assuming `$QT_DIR` points to directory, which has `$QT_DIR/cmake` subdirectory with all Qt `*.cmake` files, just add: `-DCMAKE_PREFIX_PATH=$QT_DIR` to both `cmake` calls.
 
 ### Need help?
-**You can always ask for help at [discussions](https://github.com/pawelsalawa/sqlitestudio/discussions).**
+**You can always ask for help at [discussions](https://github.com/pawelsalawa/letos/discussions).**
 
-You may also refer to how the GitHub Actions are configured to build SQLiteStudio:
-https://github.com/pawelsalawa/sqlitestudio/tree/master/.github/workflows
+You may also refer to how the GitHub Actions are configured to build Letos:
+https://github.com/pawelsalawa/letos/tree/master/.github/workflows
 
 # Legacy instruction (pre-4.0.0)
 

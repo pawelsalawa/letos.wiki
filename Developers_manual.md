@@ -4,7 +4,7 @@ Table of Contents
    * [Code conventions](#code-conventions)
       * [switch-case with all cases explicit](#switch-case-with-all-cases-explicit)
    * [Application core (shared library)](#application-core-shared-library)
-      * [SQLiteStudio singleton](#sqlitestudio-singleton)
+      * [Letos singleton](#letos-singleton)
       * [Database manager](#database-manager)
       * [Configuration manager](#configuration-manager)
       * [Plugin manager](#plugin-manager)
@@ -25,7 +25,7 @@ Table of Contents
    * [Console application (CLI)](#console-application-cli)
    * [New release routine](#new-release-routine)
 
-This page describes aspects of SQLiteStudio core application development. Learning this will also help you with developing plugins.
+This page describes aspects of Letos core application development. Learning this will also help you with developing plugins.
 
 Code conventions
 ================
@@ -40,18 +40,18 @@ For *"switch-casing"* enums, list all cases explicitly, don't use `default` keyw
 Application core (shared library)
 =================================
 
-Core application is enclosed in the `coreSQLiteStudio` shared library (\*.dll/\*.so/\*.dylib). It's used by all clients (console, GUI), while it's independent from the actual interface implementation. It does not depend on QtGui or any other GUI library. It's linked with QtCore, QtXml and QtNetwork.
+Core application is enclosed in the `coreLetos` shared library (\*.dll/\*.so/\*.dylib). It's used by all clients (console, GUI), while it's independent from the actual interface implementation. It does not depend on QtGui or any other GUI library. It's linked with QtCore, QtXml and QtNetwork.
 
-SQLiteStudio singleton
+Letos singleton
 ----------------------
 
-The SQLiteStudio singleton is a entry point for all services in the application (well, those enclosed in the core, not the ones from GUI or CLI). It can be accessed with a singleton method:
+The Letos singleton is a entry point for all services in the application (well, those enclosed in the core, not the ones from GUI or CLI). It can be accessed with a singleton method:
 
-    qDebug() << SQLiteStudio::getInstance()->getVersionString();
+    qDebug() << Letos::getInstance()->getVersionString();
 
 or easier, with a macro:
 
-    qDebug() << SQLITESTUDIO->getVersionString();
+    qDebug() << LETOS->getVersionString();
 
 Database manager
 ----------------
@@ -73,7 +73,7 @@ Plugin manager
 Model-view binding
 ------------------
 
-SQLiteStudio provides a very handy binding automation which connects data model with UI forms. It's used widely in the [ConfigDialog](ConfigDialog "wikilink"), but also in several plugin-related dialogs. It allows plugins to be developed without GUI dependency, but yet having the UI forms when used from GUI.
+Letos provides a very handy binding automation which connects data model with UI forms. It's used widely in the [ConfigDialog](ConfigDialog "wikilink"), but also in several plugin-related dialogs. It allows plugins to be developed without GUI dependency, but yet having the UI forms when used from GUI.
 
 The main configuration objects ([CFG\_CORE](CFG_CORE "wikilink"), [CFG\_UI](CFG_UI "wikilink") and [CFG\_CLI](CFG_CLI "wikilink")) are defined using this framework.
 
@@ -93,7 +93,7 @@ See the [Model-view binding](Developers_manual#model-view-binding "wikilink") se
 Shortcuts binding
 -----------------
 
-Using SQLiteStudio's shortcuts binding solution makes any defined action shortcuts automatically available in the [configuration dialog](User_Manual#configuration-dialog "wikilink"), including saving modified values into configuration file.
+Using Letos's shortcuts binding solution makes any defined action shortcuts automatically available in the [configuration dialog](User_Manual#configuration-dialog "wikilink"), including saving modified values into configuration file.
 
 See [Shortcuts binding](Shortcuts_binding "wikilink") for more details.
 
@@ -106,7 +106,7 @@ Dynamically loadable UI forms
 Adding action to menu and toolbars
 ----------------------------------
 
-Plugins can create their own `QAction` and may need it to be added to SQLiteStudio's main menu, or to some toolbars.
+Plugins can create their own `QAction` and may need it to be added to Letos's main menu, or to some toolbars.
 
 ### Adding to main menu
 
@@ -131,7 +131,7 @@ The `TOOLBAR_MAIN` is the value of `ToolBar` enum defined in the `MainWindow`. T
 
 #### MDI window toolbars
 
-This is a little more complicated in case of MDI windows, such as `EditorWindow`, `TableWindow`, etc. You need to "register" and "deregister" actions for particular class and toolbar. This is possible thanks to the `ExtActionContainer` class, which is inherited by all SQLiteStudio widgets that have toolbar inside.
+This is a little more complicated in case of MDI windows, such as `EditorWindow`, `TableWindow`, etc. You need to "register" and "deregister" actions for particular class and toolbar. This is possible thanks to the `ExtActionContainer` class, which is inherited by all Letos widgets that have toolbar inside.
 
 For example we will add and then remove action from the `EditorWindow`:
 

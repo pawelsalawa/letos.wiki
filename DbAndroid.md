@@ -1,7 +1,7 @@
 Brief
 -----
 
-This plugin enables SQLiteStudio to connect directly to a database on Android device. A direct connection means that SQLiteStudio does not download/upload database file. It operates directly on the database that is located on your Android device.
+This plugin enables Letos to connect directly to a database on Android device. A direct connection means that Letos does not download/upload database file. It operates directly on the database that is located on your Android device.
 
 **The DbAndroid plugin will help you to manage databases of the application you're developing. It won't be able to access just any database on your device. Only those that belong to your application, or any application that was installed as "debuggable" version (not the "release" version).**
 
@@ -9,7 +9,7 @@ This plugin enables SQLiteStudio to connect directly to a database on Android de
 
 1.  [Add jar file](DbAndroid#Setup_of_the_jar_file "wikilink") and 2 lines of code to your application (not required for ["sqlite3 command" connection type](DbAndroid#USB_cable_-_sqlite3_command "wikilink")),
 2.  Deploy application to your device,
-3.  Connect to the database in your application from SQLiteStudio.
+3.  Connect to the database in your application from Letos.
 
 ### Video presentation
 
@@ -18,18 +18,18 @@ This plugin enables SQLiteStudio to connect directly to a database on Android de
 The JAR file
 ------------
 
-Starting with plugin version 1.2.0 (shipped with SQLiteStudio 3.0.8 or newer) you can get jar file by simply selecting from menu **"Tools" -&gt; "Get android connector JAR file"** - you will be asked for directory where to store the jar file. That's it. You can grab it and add to your Android project.
+Starting with plugin version 1.2.0 (shipped with Letos (formerly SQLiteStudio) 3.0.8 or newer) you can get jar file by simply selecting from menu **"Tools" -&gt; "Get android connector JAR file"** - you will be asked for directory where to store the jar file. That's it. You can grab it and add to your Android project.
 
-Source code for the Jar (GPLv3) can found at: https://github.com/pawelsalawa/sqlitestudio-android
+Source code for the Jar (GPLv3) can found at: https://github.com/pawelsalawa/letos-android
 
-*Below statement is obsolete and applies only to plugin version 1.1.x (shipped with SQLiteStudio 3.0.7 and older):*
+*Below statement is obsolete and applies only to plugin version 1.1.x (shipped with Letos (formerly SQLiteStudio) 3.0.7 and older):*
 
-~~The jar file that is mentioned several times in this document can be downloaded from following link: <http://sqlitestudio.pl/files/depends/SQLiteStudioRemote.jar>~~
+~~The jar file that is mentioned several times in this document can be downloaded from following link: <http://letos.pl/files/depends/SQLiteStudioRemote.jar>~~
 
 How it looks and how to use it?
 -------------------------------
 
-**First of all - if you have any problems with getting the plugin to work for you, please contact us on [e-mail](mailto:support@salsoft.com.pl) or [forum](http://forum.sqlitestudio.pl) and we will assist you.**
+**First of all - if you have any problems with getting the plugin to work for you, please contact us on [e-mail](mailto:support@salsoft.com.pl) or [forum](http://forum.letos.pl) and we will assist you.**
 
 The plugin has three connection methods implemented, where two of them are depending on a jar file being included in your application and the third method uses "sqlite3" command from your Android device - if it's available. For more details on this [read next chapter](DbAndroid#Setup_of_the_jar_file "wikilink").
 
@@ -41,7 +41,7 @@ As you can see, the usual "File path" is replaced by "Android database URL" and 
 
 ![](images/Dbandroid2.png)
 
-After you configure the connection and accepted the Database dialog, your database will be listed like any other database in SQLiteStudio (except it will have "Android SQLite" label):
+After you configure the connection and accepted the Database dialog, your database will be listed like any other database in Letos (except it will have "Android SQLite" label):
 
 ![](images/Dbandroid3.png)
 
@@ -178,7 +178,7 @@ The jar file is provided to you together with the DbAndroid plugin package (see 
 
 The following instructions assume you're using official Android Studio environment:
 
-1.  Add `INTERNET` permission to `AndroidManifest.xml` of your application, because the SQLiteStudio's remote access service will need to open a TCP listening socket. Don't worry. It won't try to connect anywhere. It's just for the listening socket:
+1.  Add `INTERNET` permission to `AndroidManifest.xml` of your application, because the Letos's remote access service will need to open a TCP listening socket. Don't worry. It won't try to connect anywhere. It's just for the listening socket:
     ``` xml
     <uses-permission android:name="android.permission.INTERNET" />
     ```
@@ -236,7 +236,7 @@ Now build and deploy your application. After you start it, you should be able to
 SQLiteStudioService.instance().setPort(9999);
 ```
 
-This option is especially usful if you need more than one application accessible through SQLiteStudio remote service.
+This option is especially usful if you need more than one application accessible through Letos remote service.
 
 **Limiting access basing on client's IP:**
 
@@ -272,7 +272,7 @@ SQLiteStudioService.instance().addIpToWhiteList("192.168.0.14"); // my IP
 SQLiteStudioService.instance().setPassword("super_secret!!!");
 ```
 
-This is the password you will need to provide in the "Remote access password" field when adding this Android database in SQLiteStudio.
+This is the password you will need to provide in the "Remote access password" field when adding this Android database in Letos.
 
 Troubleshooting
 ---------------
@@ -283,7 +283,7 @@ Under Linux adb has sometimes problems with accessing Android devices on USB, un
 
 ### "11111111 unauthorized" from adb devices
 
-After you plug-in your USB cable to Android device observe the screen of the device - you should be asked if you permit debugging this device. If you disagree, or leave it unanswered you will get the message like above and you will not be able to use SQLiteStudio with such device.
+After you plug-in your USB cable to Android device observe the screen of the device - you should be asked if you permit debugging this device. If you disagree, or leave it unanswered you will get the message like above and you will not be able to use Letos with such device.
 
 ### Package 'aa.bb.cc' has corrupt installation
 
@@ -291,11 +291,11 @@ This can happen for "sqlite3" connection type. It usually means that the applica
 
 ### Other problem
 
-Please contact us on [e-mail](mailto:support@salsoft.com.pl) or [forum](http://forum.sqlitestudio.pl) and we will assist you.
+Please contact us on [e-mail](mailto:support@salsoft.com.pl) or [forum](http://forum.letos.pl) and we will assist you.
 
 JAR source code
 ---------------
 
-Source code (Android Studio project) for the JAR file is available in https://github.com/pawelsalawa/sqlitestudio-android repository.
+Source code (Android Studio project) for the JAR file is available in https://github.com/pawelsalawa/letos-android repository.
 
-Built jar file can be fetched from SQLiteStudio application with DbAndroid plugin loaded. It's available in Tools menu - when it's picked, you will asked for the directory to which the jar file should be saved.
+Built jar file can be fetched from Letos application with DbAndroid plugin loaded. It's available in Tools menu - when it's picked, you will asked for the directory to which the jar file should be saved.

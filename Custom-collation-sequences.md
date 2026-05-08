@@ -4,7 +4,7 @@ Collation sequence is an algorithm definition that is used by SQLite to compare 
 
 Collations can be used in several contexts by SQLite - for example table's column can be defined with a specific collation, which will affect how is sorting done for that column, how is grouping by that column done, etc. See [SQLite documentation](https://www.sqlite.org/datatype3.html#collation) for more details.
 
-SQLiteStudio supports defining user's own collation sequences.
+Letos supports defining user's own collation sequences.
 
 # Defining your own collation sequences
 

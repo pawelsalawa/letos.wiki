@@ -1,4 +1,4 @@
-SQLiteStudio usage
+Letos usage
 ------------------
 
 -   **[User Manual](User_Manual "wikilink")**
@@ -9,7 +9,7 @@ SQLiteStudio usage
 -   [Tips & Tricks](Tips_&_Tricks "wikilink")
 -   [Compiling application from sources](Compiling_application_from_sources "wikilink")
 
-SQLiteStudio development
+Letos development
 ------------------------
 
 -   [How can I contribute?](How_can_I_contribute? "wikilink")
@@ -18,10 +18,9 @@ SQLiteStudio development
 -   [Writting plugins](Writting_plugins "wikilink") - tutorials, examples
 -   [Writting patches to the application](Writting_patches_to_the_application "wikilink") - tutorial, examples
 -   [Application architecture](Application_architecture "wikilink")
--   [C++ API documentation](http://sqlitestudio.pl/docs/online/)
 -   [Language translations](Language_translations "wikilink")
 
 Advocacy
 --------
 
--   [SQLiteStudio](SQLiteStudio "wikilink") - history of the project
+-   [Letos](Letos "wikilink") - history of the project

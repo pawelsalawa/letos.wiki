@@ -16,7 +16,7 @@ Table of Contents
 * [See also](#see-also)
 
 
-All plugins can provide a `*.ui` file to SQLiteStudio, so they can be configurable in the [ConfigDialog](ConfigDialog "wikilink"). There are also some plugin types, that support additional forms, like for example [ExportPlugin](ExportPlugin "wikilink"), which supports form file for configuring individual exporting process (the form is displayed in the export dialog).
+All plugins can provide a `*.ui` file to Letos, so they can be configurable in the [ConfigDialog](ConfigDialog "wikilink"). There are also some plugin types, that support additional forms, like for example [ExportPlugin](ExportPlugin "wikilink"), which supports form file for configuring individual exporting process (the form is displayed in the export dialog).
 
 Plugin forms for Configuration Dialog
 -------------------------------------
@@ -25,7 +25,7 @@ This chapter describes the case when we create UI form for configuring plugin in
 
 ### Global/local, persistable/transient
 
-This method assumes that the plugin has its own single global configuration object, which can be accessed by the [ConfigDialog](ConfigDialog "wikilink"). The configuration values are also persisted in the SQLiteStudio configuration file and restored after next application start.
+This method assumes that the plugin has its own single global configuration object, which can be accessed by the [ConfigDialog](ConfigDialog "wikilink"). The configuration values are also persisted in the Letos configuration file and restored after next application start.
 
 ### Config model
 
@@ -99,7 +99,7 @@ In this example we will create UI form for [ExportPlugin](ExportPlugin "wikilink
 
 ### Global/local, persistable/transient
 
-This method assumes that the configuration model is not global, it's a member field of a plugin instance and it's not persisted in SQLiteStudio configuration file, therefore it's transient.
+This method assumes that the configuration model is not global, it's a member field of a plugin instance and it's not persisted in Letos configuration file, therefore it's transient.
 
 ### Config model
 

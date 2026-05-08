@@ -1,12 +1,12 @@
 # Brief
 
-SQLiteStudio allows user to create additional SQL functions to be used in SQL queries. You can create for example function "`test123()`" which will return a random string for you and you will be able to type:
+Letos allows user to create additional SQL functions to be used in SQL queries. You can create for example function "`test123()`" which will return a random string for you and you will be able to type:
 
 ``` sql
 INSERT INTO myTable VALUES (test123());
 ```
 
-Custom SQL functions in SQLiteStudio are very useful if your application uses some custom SQL functions for itself and you want to be able to emulate your application's environment in SQLiteStudio, so you can execute similar queries on the database.
+Custom SQL functions in Letos are very useful if your application uses some custom SQL functions for itself and you want to be able to emulate your application's environment in Letos, so you can execute similar queries on the database.
 
 Other use case is when you want to simplify some database maintanance tasks. Creating function which does some more complicated operations using some simple input values can be treated as a procedure by SQLite, because you can execute it with:
 
@@ -26,7 +26,7 @@ In the functions editor you need to define few of things:
     2.  Aggregate functions are used together with `GROUP` `BY` clause and they are applied to the entire result set. Example of such function is "`min()`".
 3.  Implementation language - a programming language that you will use to define what the function actually do.
 4.  Input arguments - list of named input arguments. Currently they're just symbolic names used by a SQL syntax assistant to suggest what are expected input arguments. Nothing more.
-5.  Databases - for which databases the function should be registered by SQLiteStudio.
+5.  Databases - for which databases the function should be registered by Letos.
 6.  For Scalar function - a single implementation field is required. It's the code in chosen programing language that does the actual function's job. The return value of this code becomes the result of the function call.
 7.  For Aggregate function there are 3 implementation fields:
     1.  Initialization code - this code is executed once, at the begining of grouped query results. You can use it to initialize some variables to "0" values, or something like that. This field is optional.
@@ -44,7 +44,7 @@ Arguments passed to function are available in the code as a variables, whose nam
 
 # Final remarks
 
-**Custom SQL functions created in SQLiteStudio exist only in context of SQLiteStudio. Functions are not persisted in database, it's just not how SQLite databases work. If you want to use some function in your own application, you have to register that function in SQLite from your application.**
+**Custom SQL functions created in Letos exist only in context of Letos. Functions are not persisted in database, it's just not how SQLite databases work. If you want to use some function in your own application, you have to register that function in SQLite from your application.**
 
 # Custom scripts repository
-There is a collection of useful scripts maintained here on the wiki: https://github.com/pawelsalawa/sqlitestudio/wiki/Scripts_repository
+There is a collection of useful scripts maintained here on the wiki: https://github.com/pawelsalawa/letos/wiki/Scripts_repository

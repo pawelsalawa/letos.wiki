@@ -2,10 +2,10 @@
 As of version 4.0.0, the project has migrated to CMake.
 
 1. From the source code tree, you need to open 2 projects in QtCreator:
-   - `SQLiteStudio3/CMakeLists.txt`
+   - `Letos/CMakeLists.txt`
    - `Plugins/CMakeLists.txt`
 2. Go to "Projects" page in QtCreator to configure building:
-3. For `SQLiteStudio3` project you need to:
+3. For `Letos` project you need to:
    - go through available CMake options for the project and enable at least following:
       - [x] `WITH_CLI`
       - [x] `WITH_GUI`
@@ -14,12 +14,12 @@ As of version 4.0.0, the project has migrated to CMake.
    - Do **NOT** select the portable option (it's useful for the release build, not the dev environment and it changes RPATHs):
       - [ ] `WITH_PORTABLE`
    - Set `CMAKE_INSTALL_PREFIX` to some writable directory
-   - Add installation step to install the app (it won't run that installed path, but installation path is common with "Plugins" and allows linking to `libcoreSQLiteStudio.dylib` etc for the "Plugins" project)
+   - Add installation step to install the app (it won't run that installed path, but installation path is common with "Plugins" and allows linking to `libcoreLetos.dylib` etc for the "Plugins" project)
    - Switch to "Running settings" tab and there:
-      - Add `SQLITESTUDIO_PLUGINS` environment variable to building directory configured for the "Plugins" project (described in point 4).
+      - Add `LETOS_PLUGINS` environment variable to building directory configured for the "Plugins" project (described in point 4).
       - Make sure that `DYLD_LIBRARY_PATH` points to:
-          - `coreSQLiteStudio` directory that is inside your configured building directory, for example '$HOME/projects/sqlitestudio/output/build/coreSQLiteStudio'
-          - `guiSQLiteStudio` directory that is inside your configured building directory
+          - `coreLetos` directory that is inside your configured building directory, for example '$HOME/projects/letos/output/build/coreLetos'
+          - `guiLetos` directory that is inside your configured building directory
       - Make sure that `DYLD_FRAMEWORK_PATH` points to Qt's `lib` subdirectory, for example `$HOME/Qt/6.5.3/macos/lib`
 4. For "Plugins" project you need to:
    - Go through available CMake options for the project and enable at least following:
@@ -27,7 +27,7 @@ As of version 4.0.0, the project has migrated to CMake.
       - [x] `WITH_DYNAMIC_PYTHON`
    - Do **NOT** select the portable option:
       - [ ] `WITH_PORTABLE`
-   - Set `CMAKE_INSTALL_PREFIX` to exactly same directory as you did in "SQLiteStudio3" project.
+   - Set `CMAKE_INSTALL_PREFIX` to exactly same directory as you did in "Letos" project.
 
 ## Legacy setup for QMake (pre-4.0.0)
 
