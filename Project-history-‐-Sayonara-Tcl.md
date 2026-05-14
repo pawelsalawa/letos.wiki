@@ -51,7 +51,7 @@ This is the snapshot of the post I wrote on 2013-04-05, explaining why Letos (ca
 > 3. The `[expr]`
 >   
 >    Everybody I tried to introduce to Tcl hated the `[expr]`. Apparently it's cool to add `{*}` operator to Tcl syntax (in 8.5), but it's a crime
->    to do anything about math expression operator. The `{*}` operator brings Tcl syntax closer to "write-only" dogma, than $() for math expression would ever do.
+>    to do anything about math expression operator. The `{*}` operator brings Tcl syntax closer to "write-only" dogma, than `$()` for math expression would ever do.
 >
 >    There was an argument that introducing `$()` operator would break backward compatibility. So what?! When you release major
 > version you're pretty justified to break minor backward compatibility in the name of language enchancing, just mention it in release notes.
