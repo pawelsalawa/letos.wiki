@@ -8,20 +8,21 @@ This is the snapshot of the post I wrote on 2013-04-05, explaining why Letos (ca
 > Here are few examples of what made me change my mind:
 >
 > 1. Multi-threading model.
-> In most modern languages you have your application in memory and you can start serveral threads to work with it, taking care of proper synchronization.
-> Most programmers are familiar with that. Tcl on the other hand provides slightly simplified model. Here every thread has its own memory segment
-> (its own Tcl interpreter). Every thread can work only with its own data, therefore there's no need for any synchronization (well, almost...
-> but we'll talk about it later). Threads talk to each other by messages - one thread tells another to do something and the other one will do it
-> as soon as it's idle. It's impossible to cause dead-lock or memory corruption. As great as it might seem it introduces huge disadventages:
+>
+>    In most modern languages you have your application in memory and you can start serveral threads to work with it, taking care of proper synchronization.
+>    Most programmers are familiar with that. Tcl on the other hand provides slightly simplified model. Here every thread has its own memory segment
+>    (its own Tcl interpreter). Every thread can work only with its own data, therefore there's no need for any synchronization (well, almost...
+>    but we'll talk about it later). Threads talk to each other by messages - one thread tells another to do something and the other one will do it
+>    as soon as it's idle. It's impossible to cause dead-lock or memory corruption. As great as it might seem it introduces huge disadventages:
 >    - You cannot simply share Tcl procedures across threads. You have to create the same procedure in every thread you want to use it in.
 >    - You also cannot share big chunks of data. You have to send it in message to another thread, in other words - copy it.
 >    - Object-oriented frameworks won't work across threads and this is even worse than with procedures. If you want to use any class instance in two threads,
-> you have to load class definition in both threads, then you have to serialize object (to plain Tcl variable) in one thread and deserialize it in another.
+>    you have to load class definition in both threads, then you have to serialize object (to plain Tcl variable) in one thread and deserialize it in another.
 >    - Any extension your application uses have to be loaded in every thread that will use it. That includes OO frameworks, so to actually use an object
-> in other thread, you have to load OO framework in the other thread, then load class definition and then serialize-send-deserialize the object.
+>    in other thread, you have to load OO framework in the other thread, then load class definition and then serialize-send-deserialize the object.
 >    - As I mentioned at the begining, you don't have to synchronize anything. That's not entirely true. There are still other resources that can be
-> shared between threads, like files. There are synchronization primitives available in Tcl for that purpose, so yes, Tcl does require some
-> multi-threading synchronization after all, just not for memory.
+>    shared between threads, like files. There are synchronization primitives available in Tcl for that purpose, so yes, Tcl does require some
+>    multi-threading synchronization after all, just not for memory.
 >
 >    I thought that this model is a result of how it was done long time ago and it isn't easy to change it. I asked about it few times on comp.lang.tcl
 > and I learned that this is not the reason. It turns out it's better to forbid shared memory in order to avoid synchronization issues,
