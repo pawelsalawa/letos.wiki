@@ -37,9 +37,10 @@ This is the snapshot of the post I wrote on 2013-04-05, explaining why Letos (ca
 >    - [https://groups.google.com/d/msg/comp.la ... cDyXToBEsJ](https://groups.google.com/d/msg/comp.lang.tcl/lTG-A8g_yIY/BecDyXToBEsJ)
 >
 > 2. Tk
-> Despite the very easy GUI development with Tk, it's broken in many ways. For example it's not guaranteed that Tk will tell you the true geometry
-> of the window, unless you force to process all events in the event loop first. This includes events like one which closes that window, so developer
-> will actually ask for geometry of a window that no longer exists...
+>
+>    Despite the very easy GUI development with Tk, it's broken in many ways. For example it's not guaranteed that Tk will tell you the true geometry
+>    of the window, unless you force to process all events in the event loop first. This includes events like one which closes that window, so developer
+>    will actually ask for geometry of a window that no longer exists...
 >
 >    Tk is outdated. I know there's Ttk (Themed Tk) and it's great, but there still so much old stuff, like menus on Unix, or color dialog on Unix.
 > You won't find a nice MDI widget for Tk. There are some MDIs available, but they're very simple. There's also no real tabbed interface available.
