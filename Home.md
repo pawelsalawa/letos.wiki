@@ -5,6 +5,7 @@ Letos usage
 -   [FAQ](FAQ "wikilink") - Frequently Asked Questions
 -   [Official plugins](Official_plugins "wikilink") - list with description for each plugin
 -   [3rd party plugins](3rd_party_plugins "wikilink")
+-   [Built-in SQL functions](Built-in-SQL-functions)
 -   [Scripts repository](Scripts_repository "wikilink")
 -   [Tips & Tricks](Tips_&_Tricks "wikilink")
 -   [Compiling application from sources](Compiling_application_from_sources "wikilink")
