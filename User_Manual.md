@@ -1,5 +1,6 @@
 # Table of Contents
 
+- [Built-in SQL functions](Built-in-SQL-functions)
 - [Custom SQL Functions](Custom-SQL-Functions)
 - [Custom collation sequences](Custom-collation-sequences)
 - [Code snippets](Code-snippets)
