@@ -339,3 +339,37 @@ Save query results and table data in the format you need
 Letos can export data to a wide range of formats, including CSV, SQL, HTML, XML, JSON, and many others.
 
 You can start an export from the main toolbar, the Tools menu, or by using the export shortcut (Ctrl+Shift+E by default). Dedicated export actions are also available from the toolbars of the SQL Editor, Table Window, and View Window.
+
+## Removing a database is safe
+
+> Removing a database from Letos does not delete its file
+
+When you remove a database from the database list, Letos only removes the connection entry from its configuration.
+
+The database file itself remains untouched on disk.
+
+## Explore the SQL Editor toolbar
+
+> Many frequently used SQL tools are just one click away
+
+The SQL Editor toolbar provides quick access to many commonly used features, including query execution, query plan analysis, SQL formatting, data export, and saving or loading SQL scripts.
+
+Hover over toolbar buttons to see tooltips describing their purpose and available keyboard shortcuts.
+
+## Customize keyboard shortcuts
+
+> Change shortcuts to match your preferences
+
+Most keyboard shortcuts in Letos can be customized from the **Configuration** dialog.
+
+If a shortcut conflicts with another application, your operating system, or simply does not fit your workflow, you can assign a different key combination to it.
+
+## Add columns quickly in the Table Window
+
+> There is more than one way to add a new column
+
+In the **Table Window**, you can add a column in several ways:
+
+* Click the **Add Column** button on the toolbar.
+* Double-click an empty area in the column list.
+* Press **Insert** while the column list has focus.
