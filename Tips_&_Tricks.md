@@ -141,3 +141,62 @@ A code snippet can be inserted into the SQL editor in two ways:
 * Invoke SQL code completion twice. The first invocation shows standard completion suggestions, while the second switches the assistant to code snippet mode.
 
 Code snippets can be managed from their dedicated editor window, available from the toolbar and from the **Tools** menu.
+
+## DEFAULT values and NULLs
+
+> Make sure your default values are actually used
+
+When defining a `DEFAULT` constraint, consider adding a `NOT NULL` constraint as well. This ensures that the default value is always inserted when you create a new row in Letos.
+
+Without a `NOT NULL` constraint, Letos inserts `NULL` by default, even if a `DEFAULT` value is defined for the column.
+
+If you prefer a different behavior, you can change it in the configuration dialog under **Data Browsing** settings. Enabling the option to always use default values causes Letos to insert the column's `DEFAULT` value whenever one is defined, instead of inserting `NULL`.
+
+## Running multiple Letos instances
+
+> Allow more than one copy of Letos to run simultaneously
+
+By default, Letos prevents multiple instances of the application from running at the same time. This helps avoid accidentally opening the same databases in separate Letos processes.
+
+If needed, you can change this behavior in the configuration dialog on the **General** page. Enable the option for multiple instances to allow several independent Letos windows to run simultaneously.
+
+## Working with encrypted databases
+
+> Open and create databases protected with encryption
+
+Letos supports several encrypted SQLite database formats. To open or create an encrypted database, use the **Add Database** dialog, which provides access to advanced database connection settings.
+
+Select **SQLite3 Multiple Ciphers** as the database type. You can then choose the encryption algorithm, enter the password, and configure any additional encryption parameters required by the database.
+
+## Filtering data in Grid View
+
+> Quickly find rows using text, patterns, or SQL expressions
+
+Data displayed in tables and views can be filtered directly from the **Filter** field in the Grid View toolbar.
+
+By default, a single filter field is used for all columns. If you need more precise control, you can enable per-column filters from the filter dropdown menu.
+
+The same menu also lets you choose how filtering works. Depending on your needs, you can filter rows where a value:
+
+* Contains the specified text
+* Exactly matches the specified text
+* Matches a regular expression
+
+When using the single-filter mode, you can also filter data using an SQL expression. This allows you to create more advanced filtering conditions than simple text matching.
+
+## Customize column width behavior
+
+> Control how column widths are calculated and displayed
+
+Letos provides several options for controlling column widths in data views. You can configure columns to automatically expand so that full column names are visible, preserve user-defined widths, and limit the maximum initial width assigned to columns.
+
+These settings are available in **Configuration → Data Browsing → Data Column Width** and can help optimize the display of both narrow and wide datasets.
+
+## Pin important columns
+
+> Keep selected columns visible while scrolling horizontally
+
+Columns in the Grid View can be pinned to the left side of the data grid. Pinned columns remain visible at all times and are excluded from horizontal scrolling, making it easier to work with wide tables.
+
+To pin or unpin a column, right-click its header and use the corresponding option from the context menu.
+
