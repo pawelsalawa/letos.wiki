@@ -305,3 +305,37 @@ This makes it easy to keep some modifications while discarding or saving others,
 Letos provides a collection of built-in SQL functions, including `regexp()`, `md5()`, `base64_encode()`, and many others.
 
 To discover available functions, invoke the code assistant with **Ctrl+Space** (**Cmd+Space** on macOS).
+
+## Copy and move objects between databases
+
+> Transfer tables and other database objects with drag and drop
+
+You can drag objects between databases to copy or move them.
+
+Tables can be transferred with or without their data, and many other object types are supported as well, including views, indexes, and triggers. Simply drag an object to another database and Letos will ask whether you want to copy or move it.
+
+## Query multiple databases at once
+
+> Use data from several databases in a single query
+
+Letos allows you to query multiple databases transparently from the same SQL Editor. When writing queries, you can refer to databases by the names displayed in the database list.
+
+This makes it easy to join, compare, and analyze data stored across multiple databases without manually attaching them in SQL.
+
+## Create your own SQL functions
+
+> Extend SQLite with functions written in your favorite language
+
+Letos allows you to create custom SQL functions and use them directly in your queries. Scalar functions, aggregate functions, and window aggregate functions are all supported.
+
+Functions can be implemented in JavaScript, Tcl, or Python. Additional programming languages may become available in the future through plugins.
+
+Custom SQL functions can be managed from the dedicated **SQL Functions Editor**.
+
+Export data in many formats
+
+Save query results and table data in the format you need
+
+Letos can export data to a wide range of formats, including CSV, SQL, HTML, XML, JSON, and many others.
+
+You can start an export from the main toolbar, the Tools menu, or by using the export shortcut (Ctrl+Shift+E by default). Dedicated export actions are also available from the toolbars of the SQL Editor, Table Window, and View Window.
