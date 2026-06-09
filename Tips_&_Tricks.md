@@ -458,6 +458,6 @@ On macOS, use **Cmd+Enter** instead of **Ctrl+Enter**.
 When working in a Grid View, you can edit cell contents using either inline editing or a dedicated editor dialog.
 
 * Press **F2** to edit the selected cell directly in the grid.
-* Press **F4** to open the selected value in the editor dialog, which provides specialized editors for many data types and is often more convenient for larger values.
+* Press **F4** to open the selected value in the dedicated editor window, which provides specialized editors for many data types and is often more convenient for larger values.
 * Press **Enter** to start editing using the method that Letos considers most appropriate for the selected value.
 
