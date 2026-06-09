@@ -57,15 +57,6 @@ You can change the order of columns in a table by opening the Table Window (simp
 
 Alternatively, you can select a column and use the *Move Column Up* or *Move Column Down* buttons on the toolbar (blue icons with up/down arrows).
 
-## Move or copy tables across databases
-
-> Transfer tables and views between databases with drag and drop.
-
-You can easily move or copy tables (and views) between databases, even across SQLite 2 and SQLite 3 versions. Simply drag and drop them.
-
-If Letos detects a problem that makes a table or view impossible to copy or move, it will explain the issue. Letos will also notify you about any minor changes required when transferring objects between SQLite 2 and SQLite 3. For example, SQLite 2 does not support the **AUTOINCREMENT** keyword. Letos automatically detects and fixes such compatibility issues, while informing you about the changes it makes.
-
-The same can be achieved using the *Copy* and *Paste* entries in the context menu (right-click a table or view). However, this method only supports copying, not moving. This is intended to prevent accidental deletion of objects from the source database.
 
 ## Using SQL code completion
 
