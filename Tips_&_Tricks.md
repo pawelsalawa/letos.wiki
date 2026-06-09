@@ -227,7 +227,7 @@ You can use the toolbar, the main menu, or the context menu available when right
 
 ## Add databases with drag and drop
 
-> Skip the Add Database dialog when importing database files
+> Skip the Add Database dialog when opening database files
 
 You can drag and drop a database file from your file manager directly onto the database list to add it to Letos.
 
