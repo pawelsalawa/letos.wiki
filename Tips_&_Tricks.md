@@ -241,3 +241,40 @@ You can use the toolbar, the main menu, or the context menu available when right
 You can drag and drop a database file from your file manager directly onto the database list to add it to Letos.
 
 A database alias can be changed either in the database properties dialog or directly from the database list (with F2 hotkey by default).
+
+## Trigger code completion manually
+
+> Press a shortcut whenever you need SQL suggestions
+
+In the SQL Editor, you can manually invoke SQL code completion at any time. By default, press **Ctrl+Space** (**Cmd+Space** on macOS) to display suggestions for SQL keywords, tables, columns, and other database objects relevant to the current context.
+
+The keyboard shortcut used for code completion can be customized in the configuration dialog.
+
+## Complete column names automatically
+
+> Type a table name and a dot to see its columns
+
+When writing SQL queries, enter a table name (or table alias) followed by a dot, for example:
+
+```sql
+SELECT * FROM table_name.
+```
+
+Letos will automatically display a list of columns available in that table, allowing you to select the desired column without typing its full name.
+
+## Let the editor analyze your SQL
+
+> Spot syntax errors and identify database objects at a glance
+
+The SQL Editor continuously analyzes your SQL code as you type. Syntax errors are highlighted to help you find problems before executing a query.
+
+The editor also recognizes database objects such as tables, views, columns, indexes, and triggers, and marks them visually to improve readability and navigation.
+
+## Choose where query results are displayed
+
+> Show query results below, beside, or separate from the editor
+
+You can configure how query results are displayed in the SQL Editor. Results can appear below the editor, to its right, or in a separate tab, depending on your preferred workflow and screen layout.
+
+Use the query results layout selector in the SQL Editor toolbar to switch between these modes at any time.
+
