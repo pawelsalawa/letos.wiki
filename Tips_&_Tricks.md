@@ -278,3 +278,30 @@ You can configure how query results are displayed in the SQL Editor. Results can
 
 Use the query results layout selector in the SQL Editor toolbar to switch between these modes at any time.
 
+## Control when changes are committed
+
+> Review changes before saving them to the database
+
+Changes made in data views are not committed automatically. Use the **Commit** and **Rollback** actions from the toolbar to either save or discard pending modifications.
+
+The SQL Editor can also be configured to disable automatic commits for SQL statements such as `INSERT`, `UPDATE`, `DELETE`, `CREATE`, `DROP`, and `ALTER`. This option is available from the SQL Editor's quick settings dropdown in the toolbar.
+
+Manual transaction control for SQL queries requires the database to use the `WAL` journaling mode. Data views support manual commit and rollback regardless of the journaling mode currently in use.
+
+If the database is not already using `WAL`, Letos will explain the implications and ask for confirmation before enabling manual commits for SQL queries.
+
+## Commit or rollback selected cells only
+
+> Apply changes selectively instead of affecting the entire row
+
+When editing data in a Grid View, you do not have to commit or roll back all pending changes at once. You can commit or roll back only the selected cells using the context menu.
+
+This makes it easy to keep some modifications while discarding or saving others, even within the same row.
+
+## Explore built-in SQL functions
+
+> Use additional SQL functions beyond those provided by SQLite
+
+Letos provides a collection of built-in SQL functions, including `regexp()`, `md5()`, `base64_encode()`, and many others.
+
+To discover available functions, invoke the code assistant with **Ctrl+Space** (**Cmd+Space** on macOS).
