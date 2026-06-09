@@ -23,6 +23,12 @@ Depending on the area, this will adjust font sizes, icon sizes, or both.
 
 Toolbar icon size can also be changed from the **View** menu. The same options are available from the context menu that appears when you right-click the main toolbar.
 
+#### Toolbar location
+
+You can move the main window toolbars to the left or right side of the window if you prefer to maximize vertical space. Simply drag a toolbar by its handle and drop it in the desired location.
+
+Alternatively, you can hide toolbars entirely.
+
 #### Side panels
 
 Most side panels can be rearranged using drag and drop. You can move them to different locations around the main window, combine them into tab groups, or hide them completely if you do not need them.
