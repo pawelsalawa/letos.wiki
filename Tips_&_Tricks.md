@@ -109,7 +109,11 @@ Regardless of this setting, you can always select a portion of SQL code and pres
 
 When a query in the SQL Editor contains references to database objects such as tables, views, indexes, or triggers, hold **Ctrl** and those object names will become underlined. While holding **Ctrl**, click an object name to open it, just as if you had double-clicked it in the database list on the left.
 
+You can also place the text cursor on an object name and press **F2** to open it. Depending on the object type, Letos will open the corresponding table, view, index, or trigger editor.
+
 You can also right-click such an object name in the SQL Editor to display the same context menu that would appear if you right-clicked the object in the database list.
+
+On macOS, use **Cmd** instead of **Ctrl**.
 
 ## Workarounds for stored procedures in SQLite
 
@@ -404,4 +408,56 @@ Letos provides the built-in SQL function `debug(msg)`, which can be useful when 
 A common use case is temporarily adding `debug()` calls to a trigger body to verify that the trigger is executed and to inspect intermediate values while debugging. The function can also be used from other SQL statements whenever you need simple diagnostic output.
 
 Remember to remove `debug()` calls once debugging is complete. The function is provided by Letos, not by SQLite itself. Other applications using the same database may not define this function at all, causing errors, or they may define a function with the same name but different behavior, potentially leading to unexpected side effects.
+
+## Preview drag and drop actions
+
+> See what will happen before dropping files into Letos
+
+When you drag one or more files over the Letos window, the application displays a hint describing the action that will be performed if the files are dropped.
+
+Depending on the file type, Letos may offer to open a database, start a data import, open an SQL script in the SQL Editor, or perform another appropriate action.
+
+This allows you to verify the intended operation before releasing the mouse button.
+
+## Generate SQL with drag and drop
+
+> Build `SELECT` and `UPDATE` statements without typing them manually
+
+The database list supports several drag-and-drop shortcuts that can generate SQL code directly in the SQL Editor.
+
+* **Ctrl+Drag** a table or view into the SQL Editor to generate a `SELECT` statement.
+* **Ctrl+Drag** selected columns into the SQL Editor to generate a `SELECT` statement containing only those columns.
+* **Ctrl+Shift+Drag** a table into the SQL Editor to generate an `UPDATE` statement.
+* **Ctrl+Shift+Drag** selected columns into the SQL Editor to generate an `UPDATE` statement containing only those columns.
+* Drag selected columns without any modifier keys to insert their names as a comma-separated list.
+
+These actions are also available from the context menu in the database list, making them easier to discover and use.
+
+On macOS, use **Cmd** instead of **Ctrl**.
+
+## Speed up work in the database list
+
+> Useful shortcuts for opening, renaming, and managing databases
+
+The database list supports several shortcuts that can help you work more efficiently.
+
+* Double-click a closed database to connect to it.
+* Double-click an open database to open its properties.
+* Press **Ctrl+Enter** to open properties of the selected database.
+* Press **F2** (by default) to rename the selected item directly in the list.
+* Middle-click a database to disconnect from it.
+
+These shortcuts can help reduce the need for context menus and toolbar actions when managing databases and database objects.
+
+On macOS, use **Cmd+Enter** instead of **Ctrl+Enter**.
+
+## Edit cell values in two ways
+
+> Choose between quick inline editing and a dedicated editor
+
+When working in a Grid View, you can edit cell contents using either inline editing or a dedicated editor dialog.
+
+* Press **F2** to edit the selected cell directly in the grid.
+* Press **F4** to open the selected value in the **MultiEditor** dialog, which provides specialized editors for many data types and is often more convenient for larger values.
+* Press **Enter** to start editing using the method that Letos considers most appropriate for the selected value.
 
