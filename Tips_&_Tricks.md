@@ -200,3 +200,44 @@ Columns in the Grid View can be pinned to the left side of the data grid. Pinned
 
 To pin or unpin a column, right-click its header and use the corresponding option from the context menu.
 
+## Reuse SQL code with snippets
+
+> Insert frequently used SQL code without retyping it
+
+Code snippets allow you to store reusable SQL fragments and insert them directly from the code assistant while editing queries.
+
+You can assign a shortcut key to each snippet in the **Code Snippets Editor**. To use such a shortcut, invoke the code assistant and then invoke it again to switch it into snippet mode. Once in snippet mode, pressing the snippet's shortcut key will insert the corresponding code fragment.
+
+Because these shortcuts are active only in snippet mode, they can be simple single-character keys without requiring modifiers such as **Ctrl**, **Cmd** or **Alt**.
+
+## Recover previously executed queries
+
+> Find and reuse SQL statements you've already executed
+
+Looking for a query that you executed some time ago? Letos keeps a history of executed SQL statements, making it easy to find and reuse them later.
+
+Open an **Editor Window** and switch to the **History** tab to browse previously executed queries. When you find the one you need, simply double-click it to copy it back to the **Query** tab, where you can review, modify, or execute it again.
+
+## Review schema changes performed by Letos
+
+> See exactly how complex schema modifications were executed
+
+Letos can perform advanced schema modifications that involve rebuilding tables and updating dependent objects such as views, indexes, triggers, and other schema elements. Many of these operations happen automatically behind the scenes.
+
+If you want to review or reproduce the exact steps that Letos performed, open the **DDL History** window. It contains the SQL statements generated and executed by Letos during schema modification operations, allowing you to inspect, reuse, or apply them to another database with a compatible schema.
+
+## Open databases your way
+
+> Open databases from files, menus, drag & drop, or the command line
+
+Letos offers several ways to open or create a database.
+
+You can use the toolbar, the main menu, or the context menu available when right-clicking in the database list. You can also drag and drop a database file onto the Letos window to open it. Finally, you can pass the path to a database file as a command-line argument when starting Letos.
+
+## Add databases with drag and drop
+
+> Skip the Add Database dialog when importing database files
+
+You can drag and drop a database file from your file manager directly onto the database list to add it to Letos.
+
+A database alias can be changed either in the database properties dialog or directly from the database list (with F2 hotkey by default).
