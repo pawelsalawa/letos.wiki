@@ -57,6 +57,7 @@ You can change the order of columns in a table by opening the Table Window (simp
 
 Alternatively, you can select a column and use the *Move Column Up* or *Move Column Down* buttons on the toolbar (blue icons with up/down arrows).
 
+Once you commit the change, it will also be reflected in the Data tab.
 
 ## Using SQL code completion
 
