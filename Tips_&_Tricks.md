@@ -373,3 +373,46 @@ In the **Table Window**, you can add a column in several ways:
 * Click the **Add Column** button on the toolbar.
 * Double-click an empty area in the column list.
 * Press **Insert** while the column list has focus.
+
+## Display images directly in data grids
+
+> Letos can automatically render image data stored in tables
+
+By default, columns declared with the types `IMG`, `IMAGE`, `PIC`, and `PICTURE` are rendered as images in Grid View instead of displaying their raw values.
+
+You can customize which column types should be treated as images in the **Configuration** dialog.
+
+Image rendering can also be enabled or disabled for individual columns on demand. Right-click a column header in Grid View and use the appropriate option from the context menu.
+
+## Why are some constraints listed separately?
+
+> SQLite distinguishes between column constraints and table constraints
+
+The **Table Window** is divided into two sections because SQLite supports two different levels of constraints.
+
+The upper section contains columns and their associated constraints, such as `NOT NULL`, `DEFAULT`, `CHECK`, or `PRIMARY KEY` defined for a specific column.
+
+The lower section contains table-level constraints. These constraints apply to the table as a whole rather than to a single column. Common examples include composite primary keys, composite unique constraints, and foreign keys that involve multiple columns.
+
+This separation reflects how constraints are defined in SQLite and helps distinguish rules that belong to individual columns from those that affect the entire table.
+
+## Open tables directly on the Data tab
+
+> Skip the structure view and start browsing data immediately
+
+By default, a newly opened **Table Window** displays the **Structure** tab first.
+
+If you primarily work with data rather than table definitions, you can configure Letos to open table windows directly on the **Data** tab. You can also reverse the tab order, making **Data** the first tab and **Structure** the second.
+
+These options are available in the **Configuration** dialog.
+
+## Debug SQL code with `debug()`
+
+> Print diagnostic messages directly from SQL code
+
+Letos provides the built-in SQL function `debug(msg)`, which can be useful when troubleshooting complex SQL logic.
+
+A common use case is temporarily adding `debug()` calls to a trigger body to verify that the trigger is executed and to inspect intermediate values while debugging. The function can also be used from other SQL statements whenever you need simple diagnostic output.
+
+Remember to remove `debug()` calls once debugging is complete. The function is provided by Letos, not by SQLite itself. Other applications using the same database may not define this function at all, causing errors, or they may define a function with the same name but different behavior, potentially leading to unexpected side effects.
+
