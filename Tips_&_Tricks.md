@@ -20,7 +20,7 @@ The same can be accompished with *Copy* and *Paste* context menu entries (right 
 
 ### Asking for SQL completion
 
-When typing query in [SQL Editor](User_Manual#sql-editor-window "wikilink") the editor can assist you with the SQL syntax and also with SQLite database names (tables, columns, etc). This happens automatically when you type for example table name and a dot, like this:
+When typing query in SQL Editor the editor can assist you with the SQL syntax and also with SQLite database names (tables, columns, etc). This happens automatically when you type for example table name and a dot, like this:
 
 ``` sql
 SELECT * FROM tab WHERE tab.
@@ -52,9 +52,9 @@ Regardless of the option above, you can always select a piece of SQL code you're
 
 ### Opening table mentioned in SQL query
 
-When having a SQL query typed in [SQL Editor](User_Manual#sql-editor-window "wikilink") window and it has some table names in it, hold "Ctrl" key and you will notice those table names become underlined. You can click them while holding "Ctrl" to open them, just like you would double-click on the same table in the databases list on the left side.
+When having a SQL query typed in SQL Editor window and it has some table names in it, hold "Ctrl" key and you will notice those table names become underlined. You can click them while holding "Ctrl" to open them, just like you would double-click on the same table in the databases list on the left side.
 
-Also when you right-click on such table (or index, or trigger, or view) in the [SQL Editor](User_Manual#sql-editor-window "wikilink"), you will get the same context menu as you would right-click on that table in the databases list.
+Also when you right-click on such table (or index, or trigger, or view) in the SQL Editor, you will get the same context menu as you would right-click on that table in the databases list.
 
 ### Workarounds for stored procedures in SQLite
 
