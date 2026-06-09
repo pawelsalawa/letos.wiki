@@ -1,3 +1,31 @@
+## Customize the interface to your liking
+
+Most parts of Letos can be customized to match your preferences and workflow.
+
+#### Appearance settings
+
+The application style, font sizes, and SQL editor color scheme can be configured in the application settings. This allows you to adjust both the look and readability of the interface.
+
+#### Quick font and icon scaling
+
+Many interface elements support quick scaling without opening the configuration dialog. Hold **Ctrl** (or **Cmd** on macOS) and use the mouse wheel while hovering over a supported area, such as:
+
+* Toolbars
+* Database list panels
+* SQL editor windows
+* Data views
+
+Depending on the area, this will adjust font sizes, icon sizes, or both.
+
+#### Toolbar icon size
+
+Toolbar icon size can also be changed from the **View** menu. The same options are available from the context menu that appears when you right-click the main toolbar.
+
+#### Side panels
+
+Most side panels can be rearranged using drag and drop. You can move them to different locations around the main window, combine them into tab groups, or hide them completely if you do not need them.
+
+
 ## Deleting rows vs. clearing cell contents
 
 When working in a data grid (viewing table data or query results), you can press the Delete key to delete all rows included in the current selection. Alternatively, press Backspace to clear the contents of the selected cells (that is, set their values to NULL).
