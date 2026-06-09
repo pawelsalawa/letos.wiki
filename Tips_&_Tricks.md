@@ -66,6 +66,21 @@ You can also right-click such an object name in the SQL Editor to display the sa
 
 ## Workarounds for stored procedures in SQLite
 
+SQLite does not support stored procedures, but Letos provides two features that can cover some similar use cases.
+
 #### Custom SQL Functions
 
+You can define your own SQL functions and use them directly in SQL queries. This is useful when you need reusable logic that can be called from many queries.
+
+Custom SQL functions can be managed from their dedicated editor window. You can open it from the toolbar or from the **Tools** menu.
+
 #### Code snippets
+
+Code snippets let you save reusable pieces of SQL code and insert them quickly when writing queries. They are useful for common query templates, repeated statements, or larger SQL blocks that you do not want to type manually every time.
+
+A code snippet can be inserted into the SQL editor in two ways:
+
+* Drag and drop it from the snippets side panel into the editor.
+* Invoke SQL code completion twice. The first invocation shows standard completion suggestions, while the second switches the assistant to code snippet mode.
+
+Code snippets can be managed from their dedicated editor window, available from the toolbar and from the **Tools** menu.
