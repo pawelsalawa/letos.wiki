@@ -223,15 +223,12 @@ If you want to review or reproduce the exact steps that Letos performed, open th
 
 Letos offers several ways to open or create a database.
 
-You can use the toolbar, the main menu, or the context menu available when right-clicking in the database list. You can also drag and drop a database file onto the Letos window to open it. Finally, you can pass the path to a database file as a command-line argument when starting Letos.
-
-## Add databases with drag and drop
-
-> Skip the Add Database dialog when opening database files
-
-You can drag and drop a database file from your file manager directly onto the database list to add it to Letos.
-
-A database alias can be changed either in the database properties dialog or directly from the database list (with F2 hotkey by default).
+You can:
+- use the toolbar,
+- use the main menu,
+- use the context menu available when right-clicking in the database list,
+- drag and drop a database file onto the Letos window to open it,
+- pass the path to a database file as a command-line argument when starting Letos.
 
 ## Trigger code completion manually
 
