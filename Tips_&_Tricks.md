@@ -1,5 +1,7 @@
 ## Customize the interface to your liking
 
+> Adjust fonts, icons, colors, and panel layout to match your workflow.
+
 Most parts of Letos can be customized to match your preferences and workflow.
 
 #### Appearance settings
@@ -25,12 +27,15 @@ Toolbar icon size can also be changed from the **View** menu. The same options a
 
 Most side panels can be rearranged using drag and drop. You can move them to different locations around the main window, combine them into tab groups, or hide them completely if you do not need them.
 
-
 ## Deleting rows vs. clearing cell contents
+
+> Delete removes rows, while Backspace clears cell values.
 
 When working in a data grid (viewing table data or query results), you can press the Delete key to delete all rows included in the current selection. Alternatively, press Backspace to clear the contents of the selected cells (that is, set their values to NULL).
 
 ## Group your databases
+
+> Organize databases into virtual folders for easier navigation.
 
 You can organize your databases into groups (virtual directories) in the database list. To manage groups, right-click anywhere in the list and use the group management options from the context menu.
 
@@ -40,11 +45,15 @@ When a group is deleted, all databases it contains are moved to the parent group
 
 ## Change the order of columns with drag and drop
 
+> Reorder table columns visually without writing SQL.
+
 You can change the order of columns in a table by opening the Table Window (simply double-click the table) and using drag and drop in the *Structure* tab.
 
 Alternatively, you can select a column and use the *Move Column Up* or *Move Column Down* buttons on the toolbar (blue icons with up/down arrows).
 
 ## Move or copy tables across databases
+
+> Transfer tables and views between databases with drag and drop.
 
 You can easily move or copy tables (and views) between databases, even across SQLite 2 and SQLite 3 versions. Simply drag and drop them.
 
@@ -53,6 +62,8 @@ If Letos detects a problem that makes a table or view impossible to copy or move
 The same can be achieved using the *Copy* and *Paste* entries in the context menu (right-click a table or view). However, this method only supports copying, not moving. This is intended to prevent accidental deletion of objects from the source database.
 
 ## Using SQL code completion
+
+> Let the editor suggest SQL syntax and database objects as you type.
 
 When typing a query in the SQL Editor, the editor can assist you with SQL syntax as well as database object names (tables, columns, and so on). Code completion is triggered automatically in many situations. For example, when you type a table alias followed by a dot:
 
@@ -64,11 +75,15 @@ You can also trigger code completion manually by pressing Ctrl+Space. This is th
 
 ## Finding the ROWID of a row
 
+> Hover over a cell to inspect metadata, including ROWID when available.
+
 When browsing table data (or SQL query results), hover the mouse pointer over a cell to display a tooltip containing all information that Letos knows about that cell. This includes column details and the row's ROWID.
 
 If the tooltip does not contain a ROWID, it means that Letos was unable to determine it for that row. This can happen, for example, in SQL query results when a cell contains the result of an expression rather than data directly retrieved from a table.
 
 ## View or edit data in a dedicated editor
+
+> Open images, XML, and other data types in specialized editors.
 
 Letos can display images directly in the Grid View. However, depending on the size and type of the data, it may sometimes be more convenient to use a dedicated viewer or editor.
 
@@ -76,11 +91,15 @@ For images, XML documents, and other supported formats, you can either **switch 
 
 ## Execute the current query, selected code, or the entire editor contents
 
+> Choose exactly how much SQL code should be executed.
+
 By default, the SQL Editor executes only the query in which the cursor is currently placed. You can change this behavior in the configuration dialog and choose to always execute the entire contents of the SQL Editor.
 
 Regardless of this setting, you can always select a portion of SQL code and press **Execute**. In that case, only the selected code will be executed.
 
 ## Setting a cell to an empty string, setting it to NULL, or deleting a row
+
+> Backspace, Delete, and Enter each modify data in a different way.
 
 - When a data cell is selected and you press **Backspace**, the cell value is set to **NULL**.
 - When a data cell is selected and you press **Delete**, the entire row is marked for deletion (the row is not deleted immediately; the change must still be committed).
@@ -88,11 +107,15 @@ Regardless of this setting, you can always select a portion of SQL code and pres
 
 ## Opening tables referenced in an SQL query
 
+> Open database objects directly from SQL code with Ctrl+Click.
+
 When a query in the SQL Editor contains references to database objects such as tables, views, indexes, or triggers, hold **Ctrl** and those object names will become underlined. While holding **Ctrl**, click an object name to open it, just as if you had double-clicked it in the database list on the left.
 
 You can also right-click such an object name in the SQL Editor to display the same context menu that would appear if you right-clicked the object in the database list.
 
 ## Workarounds for stored procedures in SQLite
+
+> Use custom functions and code snippets to reuse SQL logic.
 
 SQLite does not support stored procedures, but Letos provides two features that can cover some similar use cases.
 
