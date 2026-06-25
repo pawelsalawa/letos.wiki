@@ -461,3 +461,30 @@ When working in a Grid View, you can edit cell contents using either inline edit
 * Press **F4** to open the selected value in the dedicated editor window, which provides specialized editors for many data types and is often more convenient for larger values.
 * Press **Enter** to start editing using the method that Letos considers most appropriate for the selected value.
 
+## Force UI scaling
+
+> Too small? Too large? Adjust the UI scale.
+
+If Letos appears too small or too large on your display, you can override Qt's automatic scaling by setting the `QT_SCALE_FACTOR` environment variable before launching the application.
+
+Examples for a **125%** interface scale:
+
+**Linux**
+
+```bash
+QT_SCALE_FACTOR=1.25 ./Letos
+```
+
+**Windows (Command Prompt)**
+
+```cmd
+set QT_SCALE_FACTOR=1.25 && Letos.exe
+```
+
+**macOS**
+
+```bash
+QT_SCALE_FACTOR=1.25 /Applications/Letos.app/Contents/MacOS/Letos
+```
+
+Replace `1.25` with another value, such as `1.5` (150%) or `2` (200%), to find the scale that works best for your display.
