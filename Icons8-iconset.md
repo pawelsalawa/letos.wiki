@@ -2,7 +2,7 @@ Official letos.org builds - starting from version 4.0.1 - contain a proprietary 
 
 <img width="169" height="103" alt="image" src="https://github.com/user-attachments/assets/a4b8ca0e-9b95-42fc-9bb8-ad7764a16acc" />
 
-# Licensing
+# License
 Icons8 icons are licensed exclusively for use with Letos and may not be copied, extracted, or reused in other projects without a separate Icons8 license.
 
 # Is Letos still Open Source then?
