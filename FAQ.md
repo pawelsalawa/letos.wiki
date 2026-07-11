@@ -7,7 +7,7 @@ Up to verion 3.x.x, the application was named SQLiteStudio, but it was problemat
 
 Therefore the issue [#5441](https://github.com/pawelsalawa/letos/issues/5441) was raised and implemented.
 
-If you wonder about the origins of the name "Letos", I gave an explanation here: [#5759](https://github.com/pawelsalawa/letos/issues/5759)
+If you wonder about the origins of the name "Letos", [I gave an explanation here](https://github.com/pawelsalawa/letos/issues/5759).
 
 ## My table has huge binary files in it. Is it safe to just load its data?
 
