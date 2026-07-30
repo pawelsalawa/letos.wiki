@@ -41,7 +41,17 @@ In the functions editor you need to define few of things:
 
 ### Function arguments usage in the code
 
-Arguments passed to function are available in the code as a variables, whose names depend on certain implementation language you chose. For Tcl arguments are available in "`$argv`". For JavaScript they're in "`arguments`" array. To learn how to handle input arguments in certain language, read about the specific plugin that provides support for that language. Official plugins are described at [Scripting languages plugins page](Official_plugins#scripting-languages-plugins "wikilink")).
+Arguments passed to function are available in the code as a variables, whose names depend on certain implementation language you chose.
+
+#### Function with defined parameters
+If your function defines input arguments, then they will be available in your script in a usual way for the scripting language you choose. For example if function defines 2 arguments `val` and `width`, then in Tcl there will be variables `$val` and `$width`.
+
+#### Undefined function arguments
+All arguments passed to the function will always be available in the "all args" variable - assuming that the chosen scripting language supports it.
+
+For Tcl all arguments are available in "`$argv`". For JavaScript they're in "`arguments`" array.
+
+To learn how to handle input arguments in certain language, read about the specific plugin that provides support for that language. Official plugins are described at [Scripting languages plugins page](Official_plugins#scripting-languages-plugins "wikilink")).
 
 # Final remarks
 
