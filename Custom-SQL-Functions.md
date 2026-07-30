@@ -24,6 +24,7 @@ In the functions editor you need to define few of things:
 2.  Is your function going to be Scalar or Aggregate?
     1.  Scalar functions are those applied to every single data row separately. Example of such function is "`length()`".
     2.  Aggregate functions are used together with `GROUP` `BY` clause and they are applied to the entire result set. Example of such function is "`min()`".
+    3. Window Aggregate functions (aka Window Functions) are similar to regular Aggregate functions, except they can be used with the `OVER` statement - more details at https://sqlite.org/windowfunctions.html
 3.  Implementation language - a programming language that you will use to define what the function actually do.
 4.  Input arguments - list of named input arguments. Currently they're just symbolic names used by a SQL syntax assistant to suggest what are expected input arguments. Nothing more.
 5.  Databases - for which databases the function should be registered by Letos.
