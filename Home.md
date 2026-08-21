@@ -9,6 +9,7 @@ Letos usage
 -   [Scripts repository](Scripts_repository "wikilink")
 -   [Tips & Tricks](Tips_&_Tricks "wikilink")
 -   [Compiling application from sources](Compiling_application_from_sources "wikilink")
+-   [Letos configuration directory](Configuration_directory_location "wikilink")
 
 Letos development
 ------------------------
