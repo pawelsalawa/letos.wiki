@@ -10,6 +10,7 @@ Letos usage
 -   [Tips & Tricks](Tips_&_Tricks "wikilink")
 -   [Compiling application from sources](Compiling_application_from_sources "wikilink")
 -   [Letos configuration directory](Configuration_directory_location "wikilink")
+-   [Useful environment variables and directories](https://github.com/pawelsalawa/letos/wiki/Useful-environment-variables-and-directories "Wikilinks")
 
 Letos development
 ------------------------
