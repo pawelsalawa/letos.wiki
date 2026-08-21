@@ -1,6 +1,6 @@
 # Where is Letos configuration stored?
 
-Letos stores it's whole configuration in a single file, which is a regular SQLite3 database. Below are locations of that file, depending on operating system.
+Letos stores it's whole configuration in a single file, which is a regular SQLite3 database. Below are locations of that file, depending on operating system. It creates additional small file (next to the `settings` file) that is used to track single-running-instance of the app.
 
 There's also possibility of using portable configuration directory (that can be moved together with application files onto USB drive, etc). This case is described at the very end of this page.
 
