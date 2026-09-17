@@ -7,7 +7,7 @@ This plugin enables Letos to connect directly to a database on Android device. A
 
 ### Usage - a short version
 
-1.  [Add jar file](DbAndroid#Setup_of_the_jar_file "wikilink") and 2 lines of code to your application (not required for ["sqlite3 command" connection type](DbAndroid#USB_cable_-_sqlite3_command "wikilink")),
+1.  [Add aar file](DbAndroid#Setup_of_the_aar_file "wikilink") and 2 lines of code to your application (not required for ["sqlite3 command" connection type](DbAndroid#USB_cable_-_sqlite3_command "wikilink")),
 2.  Deploy application to your device,
 3.  Connect to the database in your application from Letos.
 
@@ -18,9 +18,9 @@ This plugin enables Letos to connect directly to a database on Android device. A
 The AAR file
 ------------
 
-Starting with plugin version 1.2.0 (shipped with Letos (formerly SQLiteStudio) 3.0.8 or newer) you can get jar file by simply selecting from menu **"Tools" -&gt; "Get android connector AAR file"** - you will be asked for directory where to store the jar file. That's it. You can grab it and add to your Android project.
+Starting with plugin version 1.2.0 (shipped with Letos (formerly SQLiteStudio) 3.0.8 or newer) you can get aar file by simply selecting from menu **"Tools" -&gt; "Get android connector AAR file"** - you will be asked for directory where to store the aar file. That's it. You can grab it and add to your Android project.
 
-Source code for the Jar (GPLv3) can found at: https://github.com/pawelsalawa/letos-android
+Source code for the aar (GPLv3) can found at: https://github.com/pawelsalawa/letos-android
 
 *Below statement is obsolete and applies only to plugin version 1.1.x (shipped with Letos (formerly SQLiteStudio) 3.0.7 and older):*
 
@@ -31,7 +31,7 @@ How it looks and how to use it?
 
 **First of all - if you have any problems with getting the plugin to work for you, please contact us on [e-mail](mailto:support@salsoft.com.pl) or [forum](http://forum.letos.pl) and we will assist you.**
 
-The plugin has three connection methods implemented, where two of them are depending on a jar file being included in your application and the third method uses "sqlite3" command from your Android device - if it's available. For more details on this [read next chapter](DbAndroid#Setup_of_the_jar_file "wikilink").
+The plugin has three connection methods implemented, where two of them are depending on a aar file being included in your application and the third method uses "sqlite3" command from your Android device - if it's available. For more details on this [read next chapter](DbAndroid#Setup_of_the_aar_file "wikilink").
 
 The plugin adds new database type to the Database dialog:
 
@@ -50,11 +50,11 @@ Connection types
 
 DbAndroid plugin can connect to an Android database in three different ways. Each of them has its pros and cons.
 
-Instructions for embedding and configuring the jar will be presented in the next chapter.
+Instructions for embedding and configuring the aar will be presented in the next chapter.
 
 Just for a quick brief, a table with each connection type features:
 
-| Connection type             | USB cable required | Embedding jar required | sqlite3 command required | Connection speed | Security                        |
+| Connection type             | USB cable required | Embedding aar required | sqlite3 command required | Connection speed | Security                        |
 |-----------------------------|--------------------|------------------------|--------------------------|------------------|---------------------------------|
 | USB cable - port forwarding | Yes                | Yes                    | No                       | Very fast        | Configurable (from low to high) |
 | USB cable - sqlite3 command | Yes                | No                     | Yes                      | Medium           | Very high - no TCP socket open  |
@@ -66,11 +66,11 @@ Just for a quick brief, a table with each connection type features:
 
 -   USB cable connected from your computer to the target Android device.
 -   "adb" application from Android's SDK (the plugin will try to find it automatically and if it fails, it will ask you for help)
--   The jar file embedded in your application.
+-   The aar file embedded in your application.
 
 **Description:**
 
-Once the application with the jar is running on Android device, it will open TCP socket on configured port.
+Once the application with the aar is running on Android device, it will open TCP socket on configured port.
 
 This method automatically creates port forwarding from the Android device to your local computer. After that it connects to localhost on the forwarded port and communicates with the remote application, having access you your application's database.
 
@@ -79,8 +79,8 @@ This method automatically creates port forwarding from the Android device to you
 When configuring this type of connection, the "Android database URL" dialog will ask you for:
 
 -   device (to pick from list of connected devices),
--   port on the Android device - it's the one you configured with the jar file - different applications can use different ports,
--   remote access password - this is optional and is required if you configured the access password for the jar,
+-   port on the Android device - it's the one you configured with the aar file - different applications can use different ports,
+-   remote access password - this is optional and is required if you configured the access password for the aar,
 -   database name - it's the last parameter and you will be provided with list of existing databases in the target application, or you can create a new one.
 
 **Pros:**
@@ -92,9 +92,9 @@ When configuring this type of connection, the "Android database URL" dialog will
 
 **Cons:**
 
--   The jar dependency requires initial setup of your application, but it's very quick, just read instructions in next chapter.
+-   The aar dependency requires initial setup of your application, but it's very quick, just read instructions in next chapter.
 -   "adb" (Android SDK) dependency on your local machine.
--   The TCP socket on your Android device is available to everyone, who can reach the device through the network, unless you configured your jar to limit access (IP limits, password protection)
+-   The TCP socket on your Android device is available to everyone, who can reach the device through the network, unless you configured your aar to limit access (IP limits, password protection)
 
 ### USB cable - sqlite3 command
 
@@ -125,7 +125,7 @@ Note, that not all applications can be accessed with this connection type. The A
 
 **Pros:**
 
--   No jar dependency in the application,
+-   No aar dependency in the application,
 -   Rather simple setup.
 
 **Cons:**
@@ -138,12 +138,12 @@ Note, that not all applications can be accessed with this connection type. The A
 
 **Requires:**
 
--   The jar file embedded in your application.
+-   The aar file embedded in your application.
 -   The Android device being reachable by your computer through the network.
 
 **Description:**
 
-Once the application with the jar is running on Android device, it will open TCP socket on configured port.
+Once the application with the aar is running on Android device, it will open TCP socket on configured port.
 
 This method connects directly to the Android device on the configured port and communicates with the remote application, having access you your application's database. It's pretty much the same as "USB cable - port forwarding", except it doesn't use USB cable, but instead connects to the device through the network.
 
@@ -152,8 +152,8 @@ This method connects directly to the Android device on the configured port and c
 When configuring this type of connection, the "Android database URL" dialog will ask you for:
 
 -   IP address of the device,
--   port on the Android device - it's the one you configured with the jar file - different applications can use different ports,
--   remote access password - this is optional and is required if you configured the access password for the jar,
+-   port on the Android device - it's the one you configured with the aar file - different applications can use different ports,
+-   remote access password - this is optional and is required if you configured the access password for the aar,
 -   database name - it's the last parameter and you will be provided with list of existing databases in the target application, or you can create a new one.
 
 **Pros:**
@@ -166,15 +166,15 @@ When configuring this type of connection, the "Android database URL" dialog will
 
 **Cons:**
 
--   The jar dependency requires initial setup of your application, but it's very quick, just read instructions in next chapter.
--   The TCP socket on your Android device is available to everyone, who can reach the device through the network, unless you configured your jar to limit access (IP limits, password protection)
+-   The aar dependency requires initial setup of your application, but it's very quick, just read instructions in next chapter.
+-   The TCP socket on your Android device is available to everyone, who can reach the device through the network, unless you configured your aar to limit access (IP limits, password protection)
 
-Setup of the jar file
+Setup of the aar file
 ---------------------
 
-As you may read in the previous chapter, two of three connection methods depend on the jar file being embedded in your Android application.
+As you may read in the previous chapter, two of three connection methods depend on the aar file being embedded in your Android application.
 
-The jar file is provided to you together with the DbAndroid plugin package (see [the JAR file chapter](DbAndroid#The_JAR_file "wikilink")).
+The aar file is provided to you together with the DbAndroid plugin package (see [the AAR file chapter](DbAndroid#The_AAR_file "wikilink")).
 
 The following instructions assume you're using official Android Studio environment:
 
@@ -183,10 +183,10 @@ The following instructions assume you're using official Android Studio environme
     <uses-permission android:name="android.permission.INTERNET" />
     ```
 
-2.  Copy provided jar file into your project's "libs" subdirectory.
+2.  Copy provided aar file into your project's "libs" subdirectory.
 3.  Right-click on the project and "Open module settings".
 4.  Go to dependencies, click on a "plus" button to add new dependency, choose "File dependency".
-5.  Select the jar file from libs directory.
+5.  Select the aar file from libs directory.
 6.  Click Ok.
 7.  Open your application's main activity java code.
 8.  In "`onCreate()`" method add:
@@ -294,9 +294,9 @@ This can happen for "sqlite3" connection type. It usually means that the applica
 
 Please contact us on [e-mail](mailto:support@salsoft.com.pl) or [forum](http://forum.letos.pl) and we will assist you.
 
-JAR source code
+AAR source code
 ---------------
 
-Source code (Android Studio project) for the JAR file is available in https://github.com/pawelsalawa/letos-android repository.
+Source code (Android Studio project) for the AAR file is available in https://github.com/pawelsalawa/letos-android repository.
 
-Built jar file can be fetched from Letos application with DbAndroid plugin loaded. It's available in Tools menu - when it's picked, you will asked for the directory to which the jar file should be saved.
+Built aar file can be fetched from Letos application with DbAndroid plugin loaded. It's available in Tools menu - when it's picked, you will asked for the directory to which the aar file should be saved.
