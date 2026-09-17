@@ -15,10 +15,10 @@ This plugin enables Letos to connect directly to a database on Android device. A
 
 [Youtube video](https://www.youtube.com/watch?v=eFKLGsfpwNc)
 
-The JAR file
+The AAR file
 ------------
 
-Starting with plugin version 1.2.0 (shipped with Letos (formerly SQLiteStudio) 3.0.8 or newer) you can get jar file by simply selecting from menu **"Tools" -&gt; "Get android connector JAR file"** - you will be asked for directory where to store the jar file. That's it. You can grab it and add to your Android project.
+Starting with plugin version 1.2.0 (shipped with Letos (formerly SQLiteStudio) 3.0.8 or newer) you can get jar file by simply selecting from menu **"Tools" -&gt; "Get android connector AAR file"** - you will be asked for directory where to store the jar file. That's it. You can grab it and add to your Android project.
 
 Source code for the Jar (GPLv3) can found at: https://github.com/pawelsalawa/letos-android
 
