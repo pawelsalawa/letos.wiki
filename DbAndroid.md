@@ -24,7 +24,7 @@ Source code for the Jar (GPLv3) can found at: https://github.com/pawelsalawa/let
 
 *Below statement is obsolete and applies only to plugin version 1.1.x (shipped with Letos (formerly SQLiteStudio) 3.0.7 and older):*
 
-~~The jar file that is mentioned several times in this document can be downloaded from following link: <http://letos.pl/files/depends/SQLiteStudioRemote.jar>~~
+The aar file that is mentioned several times in this document can be downloaded either from Maven Central (`org.letos:letosremote`), or directly from Letos with DbAndroid plugin loaded (in Tools menu there will be option to get aar file).
 
 How it looks and how to use it?
 -------------------------------
@@ -191,12 +191,12 @@ The following instructions assume you're using official Android Studio environme
 7.  Open your application's main activity java code.
 8.  In "`onCreate()`" method add:
     ``` java
-    SQLiteStudioService.instance().start(this);
+    LetosService.instance().start(this);
     ```
 
 9.  In "`onDestroy()`" method add:
     ``` java
-    SQLiteStudioService.instance().stop();
+    LetosService.instance().stop();
     ```
 
     (add `onDestroy()` if it doesn't exist - it's important to stop SQLiteStudio service).
@@ -205,7 +205,7 @@ The following instructions assume you're using official Android Studio environme
 
 ``` java
 // ...
-import pl.com.salsoft.sqlitestudioremote.SQLiteStudioService;
+import pl.com.salsoft.letosremote.LetosService;
 
 public class MainActivity extends ActionBarActivity {
 
@@ -214,16 +214,17 @@ public class MainActivity extends ActionBarActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-        SQLiteStudioService.instance().start(this);
+        LetosService.instance().start(this); // This is the line for letosremote
     }
 
     @Override
     public void onDestroy() {
-        SQLiteStudioService.instance().stop();
+        LetosService.instance().stop(); // And this is another line for letosremote
         super.onDestroy();
     }
     // ...
 }
+
 ```
 
 Now build and deploy your application. After you start it, you should be able to connect with it on port 12121 - that's the default port.
@@ -233,7 +234,7 @@ Now build and deploy your application. After you start it, you should be able to
 **Using custom port number:**
 
 ``` java
-SQLiteStudioService.instance().setPort(9999);
+LetosService.instance().setPort(9999);
 ```
 
 This option is especially usful if you need more than one application accessible through Letos remote service.
@@ -243,33 +244,33 @@ This option is especially usful if you need more than one application accessible
 By default everybody can access the service. You can ban certain IP addresses with `addIpToBlackList()`:
 
 ``` java
-SQLiteStudioService.instance().addIpToBlackList("192.168.0.15");
+LetosService.instance().addIpToBlackList("192.168.0.15");
 ```
 
 The method accepts wildcard masks, so you can ban whole IP class:
 
 ``` java
-SQLiteStudioService.instance().addIpToBlackList("192.168.0.*");
+LetosService.instance().addIpToBlackList("192.168.0.*");
 ```
 
 And you can make exceptions from banned masks:
 
 ``` java
-SQLiteStudioService.instance().addIpToBlackList("192.168.0.*");
-SQLiteStudioService.instance().addIpToWhiteList("192.168.0.14");
+LetosService.instance().addIpToBlackList("192.168.0.*");
+LetosService.instance().addIpToWhiteList("192.168.0.14");
 ```
 
 The white list has a precedence over the black list. You can deny everybody and allow only your machine with:
 
 ``` java
-SQLiteStudioService.instance().addIpToBlackList("*");
-SQLiteStudioService.instance().addIpToWhiteList("192.168.0.14"); // my IP
+LetosService.instance().addIpToBlackList("*");
+LetosService.instance().addIpToWhiteList("192.168.0.14"); // my IP
 ```
 
 **Securing access with password:**
 
 ``` java
-SQLiteStudioService.instance().setPassword("super_secret!!!");
+LetosService.instance().setPassword("super_secret!!!");
 ```
 
 This is the password you will need to provide in the "Remote access password" field when adding this Android database in Letos.
