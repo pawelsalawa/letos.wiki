@@ -20,9 +20,9 @@ The AAR file
 
 Starting with plugin version 1.2.0 (shipped with Letos (formerly SQLiteStudio) 3.0.8 or newer) you can get aar file by simply selecting from menu **"Tools" -&gt; "Get android connector AAR file"** - you will be asked for directory where to store the aar file. That's it. You can grab it and add to your Android project.
 
-Alternatively you can get it from Maven Central as your project's dependency: `org.letos:letosremote`
+Alternatively you can get it from [Maven Central](https://repo.maven.apache.org/maven2/org/letos/letosremote/) as your project's dependency: `org.letos:letosremote`
 
-Source code for the aar (GPLv3) can found at: https://github.com/pawelsalawa/letos-android - https://repo.maven.apache.org/maven2/org/letos/letosremote/
+Source code for the aar (GPLv3) can found at: https://github.com/pawelsalawa/letos-android
 
 How it looks and how to use it?
 -------------------------------
