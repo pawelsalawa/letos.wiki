@@ -22,8 +22,6 @@ Starting with plugin version 1.2.0 (shipped with Letos (formerly SQLiteStudio) 3
 
 Source code for the aar (GPLv3) can found at: https://github.com/pawelsalawa/letos-android
 
-*Below statement is obsolete and applies only to plugin version 1.1.x (shipped with Letos (formerly SQLiteStudio) 3.0.7 and older):*
-
 The aar file that is mentioned several times in this document can be downloaded either from Maven Central (`org.letos:letosremote`), or directly from Letos with DbAndroid plugin loaded (in Tools menu there will be option to get aar file).
 
 How it looks and how to use it?
