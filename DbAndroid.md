@@ -22,7 +22,7 @@ Starting with plugin version 1.2.0 (shipped with Letos (formerly SQLiteStudio) 3
 
 Alternatively you can get it from Maven Central as your project's dependency: `org.letos:letosremote`
 
-Source code for the aar (GPLv3) can found at: https://github.com/pawelsalawa/letos-android
+Source code for the aar (GPLv3) can found at: https://github.com/pawelsalawa/letos-android - https://repo.maven.apache.org/maven2/org/letos/letosremote/
 
 How it looks and how to use it?
 -------------------------------
