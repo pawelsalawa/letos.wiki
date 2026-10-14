@@ -1,1 +1,1 @@
-# [User Manual](User_Manual).
+# [User Manual](User_Manual)
