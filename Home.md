@@ -1,8 +1,6 @@
-# User Manual
+# [Open Letos User Manual](User_Manual)
 
-## [Open Letos User Manual](User_Manual)
-
-### Legacy, outdated manual
+#### Or are you looking for a legacy, outdated manual?
 
 <details>
 <summary>Click to expand</summary>
