@@ -50,7 +50,7 @@ cmake --install .
 These are some notable options (used for official builds) that you can pass to the initial `cmake` call (the one where you pass path to `Letos` or `Plugins` directory):
 - `-DCUSTOM_SQLITE3=/path/to/sqlite/library` (both cmake projects) - this is useful if you use downloaded SQLite library as mentioned in the prerequisities
 - `-DCMAKE_INSTALL_PREFIX=/your/desired/installation/path` (both cmake projects)
-- `-DWITH_PORTABLE=1` (both cmake projects)
+- `-DWITH_UNIX_FAV=1` (both cmake projects)
 - `-DWITH_UPDATER=1` (core app only)
 - `-DWITH_ALL_PLUGINS=1` (plugins only)
 - `-DWITH_DYNAMIC_PYTHON=1` (plugins only)
